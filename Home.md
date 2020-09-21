@@ -8,10 +8,10 @@ We recommend following the Getting Started with EasyGA before moving on to editi
 
 Follow these steps and you should be up and running with Genetic Algorithm Robot in no time!
 
-1. Get started guide from the [Getting Started Guide](#)
-2. How to add your own functions to change EasyGA [Change EasyGA](#)
-3. Examples [Examples](#)
-4. Sharing your software as a Package [Share EasyGA](#)
+1. Get started guide from the: [Getting Started Guide](#)
+2. How to add your own functions to: [Change EasyGA](#)
+3. Useful project: [Examples](#)
+4. Sharing your software as a Package: [Share EasyGA](#)
 
 ### Getting involved
 
