@@ -1,4 +1,4 @@
-# How to navigate and display your built genetic algorithm
+# Creating and displaying in the EasyGA framework
 
 
 ### How to show the current population
