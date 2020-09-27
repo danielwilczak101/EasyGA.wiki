@@ -4,7 +4,11 @@ If you run into any issues, [please let us know!](https://github.com/danielwilcz
 
 ### Getting started
 Use the getting started guide: [Getting Started Guide](https://github.com/danielwilczak101/EasyGA/wiki/Getting-Started-Guide) link:
-Main subsections:
+Main subsections: grhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh
+
+### Getting started:
+Use the getting started guide: [Getting Started Guide](https://github.com/danielwilczak101/EasyGA/wiki/Getting-Started-Guide) link.
+Main subsections: 
 
 ### Reference for all the setup functionality:
 Use the [Setup functionality](https://github.com/danielwilczak101/EasyGA/wiki/Setup-functionality) link.
