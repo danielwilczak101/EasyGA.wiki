@@ -10,7 +10,7 @@ Use the getting started guide: [Getting Started Guide](https://github.com/daniel
 * section 
 
 ### Reference for all the setup functionality:
-Use the [Setup functionality](https://github.com/danielwilczak101/EasyGA/wiki/Setup-functionality) link.
+Use the [Setup functionality](https://github.com/danielwilczak101/EasyGA/wiki/Setup-functionality) link. To learn about all the different ways you can change the setup configuration of EasyGA.
 * Reference
 * each
 * sub
