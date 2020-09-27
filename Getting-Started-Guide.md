@@ -36,6 +36,9 @@ ga.evolve()
 
 # Print out the finished population
 ga.population.print_all()
+```
 
 ### Output
+```bash
 Put output here
+```
