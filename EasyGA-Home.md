@@ -4,7 +4,6 @@ If you run into any issues, [please let us know!](https://github.com/danielwilcz
 
 ### Getting started:
 Use the getting started guide: [Getting Started Guide](https://github.com/danielwilczak101/EasyGA/wiki/Getting-Started-Guide) link.
-
 * Reference
 * each
 * sub
