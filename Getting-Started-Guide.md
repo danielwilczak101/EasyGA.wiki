@@ -21,4 +21,46 @@
 
 # Initialization
 
-* Once EasyGA has been imported into your project
+* Once EasyGA has been imported into your project, it's just a few lines of code to initialize your 'ga'
+* First, you must create your 'ga' object with something like:
+
+> `ga = EasyGA.GA()`
+* Next, you must create a 'population', 'chromosome', and 'gene' for your ga
+
+> `population = ga.make_population()`
+
+> `chromosome = ga.make_chromosome()`
+
+> `first_gene = ga.make_gene(10)`
+
+> `second_gene = ga.make_gene(20)`
+
+* Next, you must add the genes to the chromosome and the chromosome to the population
+
+> `chromosome.add_gene(first_gene)`
+
+> `chromosome.add_gene(second_gene)`
+
+> `population.add_chromosome(chromosome)`
+
+* That's it, your 'ga' is now set-up to be manipulated. You can print out your results to confirm it worked:
+
+> `print(first_gene)`
+
+> `print(second_gene)`
+
+> `print(population)`
+
+> `population.print_all()`
+
+* The results should look like this:
+
+[10]
+
+[20]
+
+[10][20]
+
+Current population:
+
+Chromosome - 0 [10][20] / Fitness = None
