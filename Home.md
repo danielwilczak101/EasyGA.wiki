@@ -3,16 +3,16 @@ WE NEED A GOOD DESCRIPTION OF WHAT EASY GA IS HERE
 If you run into any issues, [please let us know!](https://github.com/danielwilczak101/EasyGA/issues)
 
 ### Getting started
-1. Get started guide from the: [Getting Started Guide](URL HERE)
+Use the getting started guide: [Getting Started Guide](URL HERE)
 
-### Reference for all the setup functionality:
-1. TEXT TO EXPLAIN: [Getting Started Guide](URL HERE)
+### References for all the setup functionality:
+TEXT TO EXPLAIN: [Getting Started Guide](URL HERE)
 
-### Refrence to all the print out options:
-1. TEXT TO EXPLAIN: [Getting Started Guide](URL HERE)
+### References to all the print out options:
+TEXT TO EXPLAIN: [Getting Started Guide](URL HERE)
 
 ### Examples
-1. Example Name: [Getting Started Guide](URL HERE)
+Example Name: [Getting Started Guide](URL HERE)
 
 
 #### Getting involved
