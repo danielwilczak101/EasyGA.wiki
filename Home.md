@@ -6,11 +6,11 @@ If you run into any issues, [please let us know!](https://github.com/danielwilcz
 Use the getting started guide: [Getting Started Guide](https://github.com/danielwilczak101/EasyGA/wiki/Getting-Started-Guide):
 Main subsections:
 
-### References for all the setup functionality :
+### Reference for all the setup functionality:
 Use the [Setup functionality](https://github.com/danielwilczak101/EasyGA/wiki/Setup-functionality) link.
 Main subsections: 
 
-### References to all the 
+### Reference for print out options: 
 Use the [print out options](https://github.com/danielwilczak101/EasyGA/wiki/Print-out-options) link.
 Main subsections: 
 
