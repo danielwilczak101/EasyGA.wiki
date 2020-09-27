@@ -2,13 +2,6 @@ WE NEED A GOOD DESCRIPTION OF WHAT EASY GA IS HERE
 
 If you run into any issues, [please let us know!](https://github.com/danielwilczak101/EasyGA/issues)
 
-### Getting started
-Use the getting started guide: [Getting Started Guide](https://github.com/danielwilczak101/EasyGA/wiki/Getting-Started-Guide) link.
-* Reference
-* each
-* sub
-* section 
-
 ### Getting started:
 Use the getting started guide: [Getting Started Guide](https://github.com/danielwilczak101/EasyGA/wiki/Getting-Started-Guide) link.
 
