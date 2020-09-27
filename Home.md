@@ -15,7 +15,7 @@ Use the [print out options](https://github.com/danielwilczak101/EasyGA/wiki/Prin
 Main subsections: 
 
 
-### [Examples](URL HERE): 
+### [Examples](https://github.com/danielwilczak101/EasyGA/wiki/Examples): 
 Example Names: 
 
 
