@@ -10,10 +10,10 @@ Here you can learn all about the basics of getting started with EasyGA.
 
 ### [Setup functionality](https://github.com/danielwilczak101/EasyGA/wiki/Setup-functionality)
 Here you can learn about all the different ways you can change the setup configuration of EasyGA.
-* Reference
-* each
-* sub
-* section 
+* [Example](https://github.com/danielwilczak101/EasyGA/wiki/Setup-functionality#example)
+* [Fitness Function](https://github.com/danielwilczak101/EasyGA/wiki/Setup-functionality#fitness-function)
+* [Chromosome Implementation](https://github.com/danielwilczak101/EasyGA/wiki/Setup-functionality#chromosome-implementation)
+* [Editing Parameters](https://github.com/danielwilczak101/EasyGA/wiki/Setup-functionality#editing-parameters)
 
 ### [Print out options](https://github.com/danielwilczak101/EasyGA/wiki/Print-out-options) 
 Here you can learn about all the different ways you change the output of your genetic algorithm while its running.
