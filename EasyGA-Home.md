@@ -17,7 +17,7 @@ Use the [Setup functionality](https://github.com/danielwilczak101/EasyGA/wiki/Se
 * section 
 
 ### Reference for print out options: 
-Use the [print out options](https://github.com/danielwilczak101/EasyGA/wiki/Print-out-options) link to learn about all the different way you change the output of your genetic algorithm while its running.
+Use the [Print out options](https://github.com/danielwilczak101/EasyGA/wiki/Print-out-options) link to learn about all the different way you change the output of your genetic algorithm while its running.
 * Reference
 * each
 * sub
