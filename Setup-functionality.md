@@ -57,20 +57,8 @@ Then set the ga.fitness_impl to your function:
 ```python
 ga.fitness_impl = user_def_fitness
 ```
-## Editing Parameters
-Also there are plenty of other parameters in EasyGA that can be altered for additional functionality:
 
-```python
-ga.chromosome_impl
-ga.gene_impl
-ga.generations
-ga.chromosome_length
-ga.population_size
-ga.mutation_rate
-ga.self_initialization_impl
-```
-
-## Chromosome Domain
+## Chromosome Implementation
 You can specify a specific and different gene domain for each gene in a chromosome by creating a user function and assigning it to the ga.chromosome_impl:
 
 ```python
@@ -93,4 +81,16 @@ ga.gene = [random.randrange, 1, 100]
 # OR
 
 ga.gene = [random.choice, 22, "up", "down"]
+```
+
+## Editing Parameters
+Also there are plenty of other parameters in EasyGA that can be altered for additional functionality:
+
+```python
+ga.gene_impl
+ga.generations
+ga.chromosome_length
+ga.population_size
+ga.mutation_rate
+ga.self_initialization_impl
 ```
