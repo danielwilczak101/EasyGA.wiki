@@ -1,27 +1,28 @@
-Welcome to the Genetic Algorithm Robot! Here you can find everything you need to get up and running with GA Robot.
+WE NEED A GOOD DESCRIPTION OF WHAT EASY GA IS HERE
 
 If you run into any issues, [please let us know!](https://github.com/danielwilczak101/EasyGA/issues)
 
 ### Getting started
+1. Get started guide from the: [Getting Started Guide](URL HERE)
 
-We recommend following the Getting Started with EasyGA before moving on to editing the project code. This will make sure you are familiar with the EasyGA standard functions and layout.
+### Reference for all the setup functionality:
+1. TEXT TO EXPLAIN: [Getting Started Guide](URL HERE)
 
-Follow these steps and you should be up and running with Genetic Algorithm Robot in no time!
+### Refrence to all the print out options:
+1. TEXT TO EXPLAIN: [Getting Started Guide](URL HERE)
 
-1. Get started guide from the: [Getting Started Guide](#)
-2. How to add your own functions to: [Change EasyGA](#)
-3. Useful project: [Examples](#)
-4. Sharing your software as a Package: [Share EasyGA](#)
+### Examples
+1. Example Name: [Getting Started Guide](URL HERE)
 
-### Getting involved
 
+#### Getting involved
 If you think you've created a good feature to add to the standard EasyGA library. Thats great! We have a development thread.
 
-* Develop your function
-* Share your package to the devel branch
+1. Develop to functions to become part of the standard library: [Getting Started Guide](URL HERE)
+2. Have an example you want to show off. Great. Lets add it to the example list:[Add to example list](URL HERE)
 
-### Useful stuff
-
+### Library Problems
+1. Does the library have a bug? Start an issue in the issue thread:[Issues](https://github.com/danielwilczak101/EasyGA/issues)
     
 
 
