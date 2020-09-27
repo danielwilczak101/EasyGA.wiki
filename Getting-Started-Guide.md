@@ -12,3 +12,13 @@
 * Once pip is installed, you can run the following line in the terminal to install EasyGA:
 
 > $ pip install EasyGA
+
+# Importing EasyGA
+
+* Importing EasyGA into your .py file is as easy as adding the following line of code to the top of the file:
+
+> `import EasyGA`
+
+# Initialization
+
+* Once EasyGA has been imported into your project
