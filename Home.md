@@ -4,23 +4,39 @@ If you run into any issues, [please let us know!](https://github.com/danielwilcz
 
 ### Getting started
 Use the getting started guide: [Getting Started Guide](https://github.com/danielwilczak101/EasyGA/wiki/Getting-Started-Guide) link.
-Main subsections: grhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh
+* Reference
+* each
+* sub
+* section 
 
 ### Getting started:
 Use the getting started guide: [Getting Started Guide](https://github.com/danielwilczak101/EasyGA/wiki/Getting-Started-Guide) link.
-Main subsections: 
+
+* Reference
+* each
+* sub
+* section 
 
 ### Reference for all the setup functionality:
 Use the [Setup functionality](https://github.com/danielwilczak101/EasyGA/wiki/Setup-functionality) link.
-Main subsections: 
+* Reference
+* each
+* sub
+* section 
 
 ### Reference for print out options: 
 Use the [print out options](https://github.com/danielwilczak101/EasyGA/wiki/Print-out-options) link.
-Main subsections: 
+* Reference
+* each
+* sub
+* section 
 
 
 ### [Examples](https://github.com/danielwilczak101/EasyGA/wiki/Examples): 
-Example Names: 
+* Reference
+* each
+* sub
+* section 
 
 
 #### Getting involved
