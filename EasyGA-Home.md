@@ -10,14 +10,14 @@ Use the getting started guide: [Getting Started Guide](https://github.com/daniel
 * section 
 
 ### Reference for all the setup functionality:
-Use the [Setup functionality](https://github.com/danielwilczak101/EasyGA/wiki/Setup-functionality) link. To learn about all the different ways you can change the setup configuration of EasyGA.
+Use the [Setup functionality](https://github.com/danielwilczak101/EasyGA/wiki/Setup-functionality) link to learn about all the different ways you can change the setup configuration of EasyGA.
 * Reference
 * each
 * sub
 * section 
 
 ### Reference for print out options: 
-Use the [print out options](https://github.com/danielwilczak101/EasyGA/wiki/Print-out-options) link.
+Use the [print out options](https://github.com/danielwilczak101/EasyGA/wiki/Print-out-options) link to learn about all the different way you change the output of your genetic algorithm while its running.
 * Reference
 * each
 * sub
@@ -25,6 +25,7 @@ Use the [print out options](https://github.com/danielwilczak101/EasyGA/wiki/Prin
 
 
 ### [Examples](https://github.com/danielwilczak101/EasyGA/wiki/Examples): 
+Lets see some examples of EasyGA being used. Every user will have a different approach with the power of EasyGA. 
 * Reference
 * each
 * sub
