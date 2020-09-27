@@ -6,7 +6,7 @@ Here you can learn all about the basics of getting started with EasyGA.
 * Downloading Python
 * Pip Installing
 * Importing EasyGA
-* Initialization
+* EasyGA Example
 
 ### [Setup functionality](https://github.com/danielwilczak101/EasyGA/wiki/Setup-functionality)
 Here you can learn about all the different ways you can change the setup configuration of EasyGA.
