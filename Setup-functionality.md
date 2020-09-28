@@ -1,4 +1,4 @@
-#### All genes the same rnage 
+### All genes the same range 
 Here is an example that optimizes the number of "up"s in a chromosome
 
 ```python
