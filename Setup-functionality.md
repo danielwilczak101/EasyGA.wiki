@@ -8,8 +8,8 @@ import random
 # Create the Genetic algorithm
 ga = EasyGA.GA()
 
-ga.generations = 10
-ga.population_size = 10
+
+ga.population_size = 5
 ga.chromosome_length = 5
 ga.gene_impl = [random.randint,1,10]
 
@@ -19,7 +19,12 @@ ga.initialize_population()
 #### Output
 
 ```bash
-
+Current population:
+Chromosome - 0 [7][3][6] / Fitness = None
+Chromosome - 1 [10][9][2] / Fitness = None
+Chromosome - 2 [6][6][10] / Fitness = None
+Chromosome - 3 [5][2][5] / Fitness = None
+Chromosome - 4 [8][7][3] / Fitness = None
 ```
 
 
