@@ -53,9 +53,9 @@ Using the random.randint function that is built into the random library that com
 ```
 
 ### Set every gene differently
-**THE CHROMOSOME_LENGTH MUST BE THE SAME AS CHROMOSOME INSTRUCTION OR IT WILL NOT WORK.**
+**<<THE CHROMOSOME_LENGTH MUST BE THE SAME AS CHROMOSOME INSTRUCTION OR IT WILL NOT WORK.>>**
 Good thing we got that out of the way. But if you want to use this method to setup every gene in your chromosome then the ga.chromosome_length
-must be set to the same size as the instruction you give in your function.
+must be set to the same size as the instructions you given in your function.
 ```python
 import EasyGA
 import random
