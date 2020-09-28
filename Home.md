@@ -18,10 +18,7 @@ Here you can learn about all the different ways you can change the setup configu
 
 ### [Print out options](https://github.com/danielwilczak101/EasyGA/wiki/Print-out-options) 
 Here you can learn about all the different ways you change the output of your genetic algorithm while its running.
-* Reference
-* each
-* sub
-* section 
+* Work in Progress
 
 
 ### [Examples](https://github.com/danielwilczak101/EasyGA/wiki/Examples) 
