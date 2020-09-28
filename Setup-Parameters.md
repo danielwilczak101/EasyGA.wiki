@@ -1,4 +1,3 @@
-# Setup Parameters 
 EXPLAIN WHAT THIS PAGE IS ALL ABOUT HERE
 * Size Parameters
 * Gene,Chromosome Setup
