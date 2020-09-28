@@ -8,12 +8,13 @@ Here you can learn all about the basics of getting started with EasyGA.
 * [Importing EasyGA](https://github.com/danielwilczak101/EasyGA/wiki/Getting-Started-Guide#Importing-EasyGA)
 * [EasyGA Example](https://github.com/danielwilczak101/EasyGA/wiki/Getting-Started-Guide#EasyGA-Example)
 
-### [Setup functionality](https://github.com/danielwilczak101/EasyGA/wiki/Setup-functionality)
+### [Setup Paramaters](https://github.com/danielwilczak101/EasyGA/wiki/Setup-Parameters)
 Here you can learn about all the different ways you can change the setup configuration of EasyGA.
-* [Example](https://github.com/danielwilczak101/EasyGA/wiki/Setup-functionality#example)
-* [Fitness Function](https://github.com/danielwilczak101/EasyGA/wiki/Setup-functionality#fitness-function)
-* [Chromosome Implementation](https://github.com/danielwilczak101/EasyGA/wiki/Setup-functionality#chromosome-implementation)
-* [Editing Parameters](https://github.com/danielwilczak101/EasyGA/wiki/Setup-functionality#editing-parameters)
+* [Size Parameters](https://github.com/danielwilczak101/EasyGA/wiki/Setup-Parameters#Size-Parameters)
+* [Gene,Chromosome Setup](https://github.com/danielwilczak101/EasyGA/wiki/Setup-Parameters#GeneChromosome-Setup)
+  * [Setting up Genes with One Function](https://github.com/danielwilczak101/EasyGA/wiki/Setup-Parameters#set-all-genes-with-one-function)
+  * [Setting up Every Gene Differently](https://github.com/danielwilczak101/EasyGA/wiki/Setup-Parameters#set-every-gene-differently)
+* [Fitness Function](https://github.com/danielwilczak101/EasyGA/wiki/Setup-Parameters#Fitness-Function)
 
 ### [Print out options](https://github.com/danielwilczak101/EasyGA/wiki/Print-out-options) 
 Here you can learn about all the different ways you change the output of your genetic algorithm while its running.
