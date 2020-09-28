@@ -1,5 +1,5 @@
 ### All genes the same range 
-Here is an example that optimizes the number of "up"s in a chromosome
+Here is an example that all genes are integers between 1,10 
 
 ```python
 import EasyGA
