@@ -1,4 +1,4 @@
-## Example
+#### All genes the same rnage 
 Here is an example that optimizes the number of "up"s in a chromosome
 
 ```python
