@@ -2,6 +2,8 @@
 EXPLAIN WHAT THIS PAGE IS ALL ABOUT HERE
 * Size Parameters
 * Gene,Chromosome Setup
+ * Set all genes with one function 
+ * Set every gene differently
 * Fitness Function
 * Evolve Function
 * Setup changes
