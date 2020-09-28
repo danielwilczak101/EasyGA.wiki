@@ -3,10 +3,10 @@ EasyGA is a python package designed to provide an easy-to-use Genetic Algorithm.
 
 ### [Getting Started Guide](https://github.com/danielwilczak101/EasyGA/wiki/Getting-Started-Guide)
 Here you can learn all about the basics of getting started with EasyGA.
-* Downloading Python
-* Pip Installing
-* Importing EasyGA
-* EasyGA Example
+* [Downloading Python](https://github.com/danielwilczak101/EasyGA/wiki/Getting-Started-Guide#Downloading-Python)
+* [Pip Installing](https://github.com/danielwilczak101/EasyGA/wiki/Getting-Started-Guide#Pip-Installing)
+* [Importing EasyGA](https://github.com/danielwilczak101/EasyGA/wiki/Getting-Started-Guide#Importing-EasyGA)
+* [EasyGA Example](https://github.com/danielwilczak101/EasyGA/wiki/Getting-Started-Guide#EasyGA-Example)
 
 ### [Setup functionality](https://github.com/danielwilczak101/EasyGA/wiki/Setup-functionality)
 Here you can learn about all the different ways you can change the setup configuration of EasyGA.
