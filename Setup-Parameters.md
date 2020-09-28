@@ -44,7 +44,7 @@ Chromosome - 3 [10][10][5][5][2] / Fitness = None
 Chromosome - 4 [2][8][2][3][1] / Fitness = None
 ```
 
-Using the random.randint function that is built into the random library that comes installed with EasyGA if you didnt have it already. There is alot of different types of functions but here are some commonly used functions. A full list can be found [here](https://www.w3schools.com/python/module_random.asp)
+Using the random.randint function that is built into the random library that comes installed with EasyGA. There is a lot of different types of functions but here are some commonly used functions. A full list can be found [here](https://www.w3schools.com/python/module_random.asp).
 
 ```Python
 [random.randint,1,10] # For random integers
