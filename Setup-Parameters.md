@@ -1,7 +1,7 @@
 EXPLAIN WHAT THIS PAGE IS ALL ABOUT HERE
 * Size Parameters
 * Gene,Chromosome Setup
-  * Set all genes with one function 
+  * [Set all genes with one function](https://github.com/danielwilczak101/EasyGA/wiki/Setup-Parameters#set-every-gene-differently) 
   * [Set every gene differently](https://github.com/danielwilczak101/EasyGA/wiki/Setup-Parameters#set-every-gene-differently)
 * Fitness Function
 * Evolve Function
