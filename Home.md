@@ -26,10 +26,10 @@ Here you can learn about all the different ways you change the output of your ge
 
 ### [Examples](https://github.com/danielwilczak101/EasyGA/wiki/Examples) 
 Here you can see some examples of EasyGA being used. Every user will have a different approach with the power of EasyGA. 
-* Reference
-* each
-* sub
-* section 
+* [Example 1](https://github.com/danielwilczak101/EasyGA/wiki/Examples#example-1)
+* [Example 2](https://github.com/danielwilczak101/EasyGA/wiki/Examples#example-2)
+* [Example 3](https://github.com/danielwilczak101/EasyGA/wiki/Examples#example-3)
+* [Creating and Displaying in EasyGA](https://github.com/danielwilczak101/EasyGA/wiki/Examples#creating-and-displaying-in-the-easyga-framework) 
 
 
 #### Getting involved
