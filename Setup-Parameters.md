@@ -1,4 +1,5 @@
-EXPLAIN WHAT THIS PAGE IS ALL ABOUT HERE
+Here you can learn about all the different ways you can change the setup configuration of EasyGA.
+
 * [Size Parameters](https://github.com/danielwilczak101/EasyGA/wiki/Setup-Parameters#size-parameters)
 * [Gene, Chromosome Setup](https://github.com/danielwilczak101/EasyGA/wiki/Setup-Parameters#genechromosome-setup)
   * [Set all genes with one function](https://github.com/danielwilczak101/EasyGA/wiki/Setup-Parameters#set-every-gene-differently) 
