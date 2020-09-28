@@ -7,14 +7,14 @@ EXPLAIN WHAT THIS PAGE IS ALL ABOUT HERE
 * Evolve Function
 * Setup changes
 
-### Size Parameters
+## Size Parameters
 Its as easy as setting two parameters inside of EasyGA for size.
 ```Python
 ga.chromosome_length = 5
 ga.population_size = 5
 ```
 
-### Gene,Chromosome Setup
+## Gene,Chromosome Setup
 
 #### Set all genes with one function 
 
@@ -52,8 +52,47 @@ Using the random.randint function that is built into the random library that com
 [random.choice,["up","down","left","right"]] # Picking randomly from list
 ```
 
+#### Set every gene differently
+**THE CHROMOSOME_LENGTH MUST BE THE SAME AS CHROMOSOME INSTRUCTION OR IT WILL NOT WORK.**
+Good thing we got that out of the way. But if you want to use this method to setup every gene in your chromosome then the ga.chromosome_length
+must be set to the same size as the instruction you give in your function.
+```python
+import EasyGA
+import random
+# Create the Genetic algorithm
+ga = EasyGA.GA()
 
-### Fitness Function
+ga.chromosome_length = 3
+
+def user_chromosome_function(gene_index):
+    """Each gene index is assosiated to its index in the chromosome"""
+    chromosome = [
+    # Gene instructions set here
+    random.randrange(1,100),
+    random.uniform(10,5),
+    random.choice(["up","down"])
+    ]
+    return chromosome[gene_index]
+
+# If the user wants to use a domain
+ga.chromosome_impl = user_chromosome_function
+
+ga.initialize_population()
+
+ga.population.print_all()
+```
+#### Output
+```bash
+Current population:
+Chromosome - 0 [85][7.632493478662621][down] / Fitness = None
+Chromosome - 1 [8][9.905464668334629][up] / Fitness = None
+Chromosome - 2 [81][8.435680849828561][down] / Fitness = None
+Chromosome - 3 [38][9.202502253247028][up] / Fitness = None
+Chromosome - 4 [84][9.879736238497566][up] / Fitness = None
+```
+
+
+## Fitness Function
 You can easily change the fitness function to any function you want, just define a user function:
 
 ```python
@@ -66,38 +105,5 @@ Then set the ga.fitness_impl to your function:
 ga.fitness_impl = user_def_fitness
 ```
 
-## Chromosome Implementation
-You can specify a specific and different gene domain for each gene in a chromosome by creating a user function and assigning it to the ga.chromosome_impl:
 
-```python
-def user_gene_domain(gene_index):
-    """Each gene index is assosiated to its index in the chromosome"""
-    chromosome = [
-    random.randrange(1,100),
-    random.uniform(10,5),
-    random.choice(["up","down"])
-    ]
-    return chromosome[gene_index]
 
-ga.chromosome_impl = user_create_chromosome
-```
-You can also specify a general domain for every gene in a chromosome:
-
-```python
-ga.gene_impl = [random.randrange, 1, 100]
-
-# OR
-
-ga.gene_impl = [random.choice,["up","down"]]
-```
-
-## Editing Parameters
-Also there are plenty of other parameters in EasyGA that can be altered for additional functionality:
-
-```python
-ga.gene_impl
-ga.generations
-ga.chromosome_length
-ga.population_size
-ga.mutation_rate
-```
