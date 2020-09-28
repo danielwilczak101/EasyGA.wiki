@@ -7,8 +7,18 @@ EXPLAIN WHAT THIS PAGE IS ALL ABOUT HERE
 * Evolve Function
 * Setup changes
 
-### All genes the same range 
-Here is an example that all genes are integers between 1,10 
+### Size Parameters
+Its as easy as setting two parameters inside of EasyGA for size.
+```Python
+ga.chromosome_length = 5
+ga.population_size = 5
+```
+
+### Gene,Chromosome Setup
+
+#### Set all genes with one function 
+
+Here is an example that all genes are random integers between 1,10. 
 
 ```python
 import EasyGA
@@ -20,7 +30,6 @@ ga = EasyGA.GA()
 ga.population_size = 5
 ga.chromosome_length = 5
 ga.gene_impl = [random.randint,1,10]
-
 
 ga.initialize_population()
 ```
@@ -35,6 +44,11 @@ Chromosome - 3 [10][10][5][5][2] / Fitness = None
 Chromosome - 4 [2][8][2][3][1] / Fitness = None
 ```
 
+Using the random.randint function that is built into the random library that comes installed with EasyGA if you didnt have it already. There is alot of different types of functions but here are some commonly used functions. A full list can be found [here](https://www.w3schools.com/python/module_random.asp)
+
+[random.randint,1,10] // For random integers
+[random.uniform,1.0,10.0] For random floats
+[random.choice,["up","down","left","right"]] // Picking randomly from list
 
 
 ### Fitness Function
