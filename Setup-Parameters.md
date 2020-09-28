@@ -1,9 +1,9 @@
 EXPLAIN WHAT THIS PAGE IS ALL ABOUT HERE
-* [Size Parameters] (https://github.com/danielwilczak101/EasyGA/wiki/Setup-Parameters#size-parameters)
+* [Size Parameters](https://github.com/danielwilczak101/EasyGA/wiki/Setup-Parameters#size-parameters)
 * [Gene, Chromosome Setup](https://github.com/danielwilczak101/EasyGA/wiki/Setup-Parameters#genechromosome-setup)
   * [Set all genes with one function](https://github.com/danielwilczak101/EasyGA/wiki/Setup-Parameters#set-every-gene-differently) 
   * [Set every gene differently](https://github.com/danielwilczak101/EasyGA/wiki/Setup-Parameters#set-every-gene-differently)
-* Fitness Function
+* [Fitness Function](https://github.com/danielwilczak101/EasyGA/wiki/Setup-Parameters#fitness-function)
 * Evolve Function
 * Setup changes
 
