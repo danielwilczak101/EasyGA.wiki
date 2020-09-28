@@ -1,3 +1,11 @@
+# Setup Parameters 
+EXPLAIN WHAT THIS PAGE IS ALL ABOUT HERE
+* Size Parameters
+* Gene,Chromosome Setup
+* Fitness Function
+* Evolve Function
+* Setup changes
+
 ### All genes the same range 
 Here is an example that all genes are integers between 1,10 
 
