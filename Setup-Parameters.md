@@ -46,9 +46,11 @@ Chromosome - 4 [2][8][2][3][1] / Fitness = None
 
 Using the random.randint function that is built into the random library that comes installed with EasyGA if you didnt have it already. There is alot of different types of functions but here are some commonly used functions. A full list can be found [here](https://www.w3schools.com/python/module_random.asp)
 
-[random.randint,1,10] // For random integers
-[random.uniform,1.0,10.0] For random floats
-[random.choice,["up","down","left","right"]] // Picking randomly from list
+```Python
+[random.randint,1,10] # For random integers
+[random.uniform,1.0,10.0] # For random floats
+[random.choice,["up","down","left","right"]] # Picking randomly from list
+```
 
 
 ### Fitness Function
