@@ -17,9 +17,9 @@ Here you can learn about all the different ways you can change the setup configu
 * [Fitness Function](https://github.com/danielwilczak101/EasyGA/wiki/Setup-Parameters#Fitness-Function)
 
 ### [Function Modifications]
-selection - flags parents
-crossover - crosses parents (and reconstructs population accordingly?)
-mutation - mutates individuals randomly
+selection - flags parents  
+crossover - crosses parents (and reconstructs population accordingly?)  
+mutation - mutates individuals randomly  
 
 ### [Running Options](https://github.com/danielwilczak101/EasyGA/wiki/Print-out-options) 
 Here you can learn about all the different ways you change the output of your genetic algorithm while its running.
