@@ -17,6 +17,7 @@ Here you can learn about all the different ways you can change the setup configu
 * [Fitness Function](https://github.com/danielwilczak101/EasyGA/wiki/Setup-Parameters#Fitness-Function)
 
 ### [GA Optimization Methods](https://github.com/danielwilczak101/EasyGA/wiki/GA-Optimization-Methods)
+References for EasyGA pre-packaged methods for use in your genetic algorithm and how to build your own. 
 * [Parent Selection](https://github.com/danielwilczak101/EasyGA/wiki/Function-Modifications#parent-selection)
 * [Survivor Selection](https://github.com/danielwilczak101/EasyGA/wiki/Function-Modifications#survivor-selection)
 * [Crossover](https://github.com/danielwilczak101/EasyGA/wiki/Function-Modifications#crossover)
