@@ -16,10 +16,11 @@ Here you can learn about all the different ways you can change the setup configu
   * [Setting up Every Gene Differently](https://github.com/danielwilczak101/EasyGA/wiki/Setup-Parameters#set-every-gene-differently)
 * [Fitness Function](https://github.com/danielwilczak101/EasyGA/wiki/Setup-Parameters#Fitness-Function)
 
-### [Function Modifications]
-selection - flags parents  
-crossover - crosses parents (and reconstructs population accordingly?)  
-mutation - mutates individuals randomly  
+### [Function Modifications](https://github.com/danielwilczak101/EasyGA/wiki/Function-Modifications)
+[Parent Selection](https://github.com/danielwilczak101/EasyGA/wiki/Function-Modifications#parent-selection)
+[Survivor Selection](https://github.com/danielwilczak101/EasyGA/wiki/Function-Modifications#survivor-selection)
+[Crossover](https://github.com/danielwilczak101/EasyGA/wiki/Function-Modifications#crossover)
+[Mutation](https://github.com/danielwilczak101/EasyGA/wiki/Function-Modifications#mutation)
 
 ### [Running Options](https://github.com/danielwilczak101/EasyGA/wiki/Print-out-options) 
 Here you can learn about all the different ways you change the output of your genetic algorithm while its running.
