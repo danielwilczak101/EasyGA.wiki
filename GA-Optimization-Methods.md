@@ -1,6 +1,11 @@
 # Parent Selection
 Parent selection chooses the best chromosomes to move on to the next generation. 
 
+```python
+ga.parent_selection_impl = ga.Parent_Selection.Tournament.with_replacement
+ga.parent_selection_impl = ga.Parent_Selection.Roulette.roulette_selection
+```
+
 EasyGA has a few built-in implementations of this method under Parent_Selection:
 ### Tournament Selection
 Tournament Selection runs multiple tournaments between chromosomes, where the winners have the best fitness. These chromosomes are selected for the next generation.
