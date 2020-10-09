@@ -1,3 +1,5 @@
+PUT THE SMALL NAVIGATION HERE TO MAKE IT EASIER TO JUMP TO THAT SECTION
+
 # Parent Selection
 Parent selection chooses the best chromosomes to move on to the next generation. 
 
