@@ -1,6 +1,6 @@
-Reference how the built in functions works to build your own.
+**Reference how the built in functions works to build your own.**
 
-# Parent Selection
+## Parent Selection
 Parent selection chooses the best chromosomes to move on to the next generation. 
 
 ### Tournament with replacement
@@ -62,9 +62,9 @@ def roulette_selection(ga):
 ```
 
 
-# Survivor Selection
+## Survivor Selection
 
-# Crossover
+## Crossover
 
-# Mutation
+## Mutation
 
