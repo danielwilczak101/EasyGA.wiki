@@ -6,7 +6,7 @@ EasyGA has a few built-in implementations of this method under Parent_Selection:
 Tournament Selection runs multiple tournaments between chromosomes, where the winners have the best fitness. These chromosomes are selected for the next generation.
 
 
-You can set it as the '.parent_selection_impl' with 'Parent_Selection.Tournament.with_replacement'
+You can set it as the '.parent_selection_impl' with 'Parent_Selection.Tournament.with_replacement' (with_replacement is a variation of tournament)
 ```python
 ga.parent_selection_impl = ga.Parent_Selection.Tournament.with_replacement
 ```
