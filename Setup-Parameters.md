@@ -32,7 +32,7 @@ ga.population_size = 5
 ga.chromosome_length = 5
 ga.gene_impl = [random.randint,1,10]
 
-ga.initialize_population()
+ga.evolve()
 ```
 #### Output
 
@@ -78,7 +78,7 @@ def user_chromosome_function(gene_index):
 # If the user wants to use a domain
 ga.chromosome_impl = user_chromosome_function
 
-ga.initialize_population()
+ga.eveolve()
 
 ga.population.print_all()
 ```
