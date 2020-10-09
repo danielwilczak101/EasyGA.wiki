@@ -28,11 +28,14 @@ import random
 # Create the Genetic algorithm
 ga = EasyGA.GA()
 
-ga.population_size = 5
+ga.population_size = 3
 ga.chromosome_length = 5
+ga.generation_goal =  5
 ga.gene_impl = [random.randint,1,10]
 
 ga.evolve()
+
+ga.population.print_all()
 ```
 #### Output
 
