@@ -1,4 +1,4 @@
-## Parent Selection
+# Parent Selection
 Parent selection chooses the best chromosomes to move on to the next generation. 
 
 EasyGA has a few built-in implementations of this method under Parent_Selection:
@@ -24,8 +24,8 @@ You can set it as the '.parent_selection_impl' with 'Parent_Selection.Roulette.r
 ```python
 ga.parent_selection_impl = ga.Parent_Selection.Roulette.roulette_selection
 ```
-## Survivor Selection
+# Survivor Selection
 
-## Crossover
+# Crossover
 
-## Mutation
+# Mutation
