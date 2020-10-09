@@ -4,7 +4,7 @@ Reference how the built in functions works to build your own.
 Parent selection chooses the best chromosomes to move on to the next generation. 
 
 ### Tournament with replacement
-EXPLAIN WHAT THIS USES TO WORK
+EXPLAIN WHAT THIS FUNCTION IS DOING IN PLAIN ENGLISH
 ```python
 ga.parent_selection_impl = ga.Parent_Selection.Tournament.with_replacement
 ```
