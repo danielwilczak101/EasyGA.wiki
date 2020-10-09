@@ -1,4 +1,4 @@
-**Reference how the built in functions works to build your own.**
+Reference how the built in functions works to build your own.
 
 ## Parent Selection
 Parent selection chooses the best chromosomes to move on to the next generation. 
