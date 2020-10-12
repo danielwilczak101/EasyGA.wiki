@@ -19,7 +19,7 @@ Here you can learn about all the different ways you can change the setup configu
   * [Setting up Every Gene Differently](https://github.com/danielwilczak101/EasyGA/wiki/Setup-Parameters#set-every-gene-differently)
 * [Fitness Function](https://github.com/danielwilczak101/EasyGA/wiki/Setup-Parameters#Fitness-Function)
 
-### [How to use the Built in Optimization Methods](https://github.com/danielwilczak101/EasyGA/wiki/GA-Optimization-Methods)
+### [How to use the Built in Optimization Methods](https://github.com/danielwilczak101/EasyGA/wiki/Code-for-GA-Optimization)
 References for EasyGA pre-packaged methods for use in your genetic algorithm and how to build your own. 
 
 * [Initialization](#)
@@ -30,7 +30,7 @@ References for EasyGA pre-packaged methods for use in your genetic algorithm and
 * [Termination Point](#)
 * [Build Your Own](#)
 
-### [Code for built in Optimization Methods](https://github.com/danielwilczak101/EasyGA/wiki/GA-Optimization-Refrences)
+### [Code for built in Optimization Methods](https://github.com/danielwilczak101/EasyGA/wiki/Using-Built-In-GA-Optimization-Methods)
 How the built in methods work in EasyGA.
 
 * [Initialization](https://github.com/danielwilczak101/EasyGA/wiki/GA-Optimization-Refrences#initialization)
