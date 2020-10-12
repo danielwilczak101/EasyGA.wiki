@@ -24,10 +24,13 @@ References for EasyGA pre-packaged methods for use in your genetic algorithm and
 
 * [Initialization](#)
 * [Parent Selection](#)
+  * [Tournament Selection](#)
+  * [Roulette Selection](#)
 * [Survivor Selection](#)
 * [Crossover](#)
 * [Mutation](#)
 * [Termination Point](#)
+  * [Generation Based](#)
 * [Build Your Own](#)
 
 
