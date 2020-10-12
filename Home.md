@@ -23,7 +23,7 @@ References for EasyGA pre-packaged methods for use in your genetic algorithm and
 * [Crossover](https://github.com/danielwilczak101/EasyGA/wiki/Function-Modifications#crossover)
 * [Mutation](https://github.com/danielwilczak101/EasyGA/wiki/Function-Modifications#mutation)
 
-###[GA Optimization References](https://github.com/danielwilczak101/EasyGA/wiki/GA-Optimization-Refrences)
+### [GA Optimization References](https://github.com/danielwilczak101/EasyGA/wiki/GA-Optimization-Refrences)
 How the built in function work in EasyGA.
 [Initialization](https://github.com/danielwilczak101/EasyGA/wiki/GA-Optimization-Refrences#initialization)
 * [Random Initialization](https://github.com/danielwilczak101/EasyGA/wiki/GA-Optimization-Refrences#random-initialization)
