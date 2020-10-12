@@ -2,26 +2,30 @@ Reference how the built in functions works to build your own.
 
 [Initialization](https://github.com/danielwilczak101/EasyGA/wiki/GA-Optimization-Refrences#initialization)
 * [Random Initialization](https://github.com/danielwilczak101/EasyGA/wiki/GA-Optimization-Refrences#random-initialization)
+
 [Parent Selection](https://github.com/danielwilczak101/EasyGA/wiki/GA-Optimization-Refrences#parent-selection)
 * [Tournament with replacement](https://github.com/danielwilczak101/EasyGA/wiki/GA-Optimization-Refrences#tournament-with-replacement)
 * [Roulette parent selection](https://github.com/danielwilczak101/EasyGA/wiki/GA-Optimization-Refrences#roulette-parent-selection)
 
 [Survivor Selection](https://github.com/danielwilczak101/EasyGA/wiki/GA-Optimization-Refrences#survivor-selection)
+
 [Crossover](https://github.com/danielwilczak101/EasyGA/wiki/GA-Optimization-Refrences#crossover)
+
 [Mutation](https://github.com/danielwilczak101/EasyGA/wiki/GA-Optimization-Refrences#mutation)
+
+[Termination Point]()
 
 # Initialization
 The method that the initial population is made from.
 
 ### Random Initialization
+Takes the initialization inputs and choreographs them to output the type of population with the given parameters.
 ```python
 self.initialization_impl = Initialization_Methods.random_initialization
 ```
 Code:
 ```python
 def random_initialization(ga):
-        """Takes the initialization inputs and choregraphs them to output the type of population with the given parameters."""
-
         # Create the population object
         population = create_population()
 
@@ -112,3 +116,39 @@ def roulette_selection(ga):
 # Crossover
 
 # Mutation
+
+# Termination Point
+These function are used to end the genetic algorithm at a given point.
+
+### Generation Based
+Generation based approach to terminate when the goal generation has been reached
+```python
+self.termination_impl = Termination_Methods.generation_based
+```
+Code:
+```python
+# A flag used to see if the generation has been met.
+        status = True
+        # If the current generation is greater then the goal send false to the flag.
+        if(ga.current_generation > ga.generation_goal):
+            status = False
+        return status
+```
+
+### Fitness Based
+Fitness based approach to terminate when the goal fitness has been reached
+```python
+self.termination_impl = Termination_Methods.fitness_based
+```
+Code:
+```python
+def fitness_based(ga):
+        status = True
+        if ga.population == None:
+            return status
+        for i in range(len(ga.population.get_all_chromosomes())):
+            if(ga.population.get_all_chromosomes()[i].fitness >= ga.fitness_goal):
+                status = False
+                break
+        return status
+```
