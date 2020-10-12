@@ -13,6 +13,8 @@ Reference how the built in functions works to build your own.
 
 [Mutation](https://github.com/danielwilczak101/EasyGA/wiki/GA-Optimization-Refrences#mutation)
 
+[Termination Point]()
+
 # Initialization
 The method that the initial population is made from.
 
@@ -114,3 +116,21 @@ def roulette_selection(ga):
 # Crossover
 
 # Mutation
+
+# Termination Point
+These function are used to end the genetic algorithm at a given point.
+
+### Fitness Based
+Generation based approach to terminate when the goal generation has been reache
+```python
+self.termination_impl = Termination_Methods.generation_based
+```
+Code:
+```python
+# A flag used to see if the generation has been met.
+        status = True
+        # If the current generation is greater then the goal send false to the flag.
+        if(ga.current_generation > ga.generation_goal):
+            status = False
+        return status
+```
