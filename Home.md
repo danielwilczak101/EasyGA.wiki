@@ -27,7 +27,7 @@ References for EasyGA pre-packaged methods for use in your genetic algorithm and
 * [Termination Point](#)
 * [Build Your Own](#)
 
-### [GA Optimization References](https://github.com/danielwilczak101/EasyGA/wiki/GA-Optimization-Refrences)
+### [Built in GA Optimization References](https://github.com/danielwilczak101/EasyGA/wiki/GA-Optimization-Refrences)
 How the built in function work in EasyGA.
 
 * [Initialization](https://github.com/danielwilczak101/EasyGA/wiki/GA-Optimization-Refrences#initialization)
