@@ -13,7 +13,10 @@ Reference how the built in functions works to build your own.
 
 [Mutation](https://github.com/danielwilczak101/EasyGA/wiki/GA-Optimization-Refrences#mutation)
 
-[Termination Point]()
+[Termination Point](https://github.com/danielwilczak101/EasyGA/wiki/GA-Optimization-Refrences#termination-point)
+
+* [Generation Based](https://github.com/danielwilczak101/EasyGA/wiki/GA-Optimization-Refrences#generation-based)
+* [Fitness Based](https://github.com/danielwilczak101/EasyGA/wiki/GA-Optimization-Refrences#fitness-based)
 
 # Initialization
 The method that the initial population is made from.
