@@ -22,16 +22,16 @@ Here you can learn about all the different ways you can change the setup configu
 ### [How to use the Built in Optimization Methods](https://github.com/danielwilczak101/EasyGA/wiki/Using-Built-In-GA-Optimization-Methods)
 References for EasyGA pre-packaged methods for use in your genetic algorithm and how to build your own. 
 
-* [Initialization](#)
-* [Parent Selection](#)
-  * [Tournament Selection](#)
-  * [Roulette Selection](#)
-* [Survivor Selection](#)
-* [Crossover](#)
-* [Mutation](#)
-* [Termination Point](#)
-  * [Generation Based](#)
-* [Build Your Own](#)
+* [Initialization](https://github.com/danielwilczak101/EasyGA/wiki/Using-Built-In-GA-Optimization-Methods#initialization)
+* [Parent Selection](https://github.com/danielwilczak101/EasyGA/wiki/Using-Built-In-GA-Optimization-Methods#parent-selection)
+  * [Tournament Selection](https://github.com/danielwilczak101/EasyGA/wiki/Using-Built-In-GA-Optimization-Methods#tournament-selection)
+  * [Roulette Selection](https://github.com/danielwilczak101/EasyGA/wiki/Using-Built-In-GA-Optimization-Methods#roulette-selection)
+* [Crossover](https://github.com/danielwilczak101/EasyGA/wiki/Using-Built-In-GA-Optimization-Methods#crossover)
+* [Mutation](https://github.com/danielwilczak101/EasyGA/wiki/Using-Built-In-GA-Optimization-Methods#mutation)
+* [Survivor Selection](https://github.com/danielwilczak101/EasyGA/wiki/Using-Built-In-GA-Optimization-Methods#survivor-selection)
+* [Termination Point](https://github.com/danielwilczak101/EasyGA/wiki/Using-Built-In-GA-Optimization-Methods#termination-point)
+  * [Generation Based](https://github.com/danielwilczak101/EasyGA/wiki/Using-Built-In-GA-Optimization-Methods#generation-based)
+* [Build Your Own](https://github.com/danielwilczak101/EasyGA/wiki/Using-Built-In-GA-Optimization-Methods#build-your-own)
 
 
 
