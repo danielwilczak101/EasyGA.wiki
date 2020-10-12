@@ -91,11 +91,11 @@ ga.evolve()
 # Print the current population
 ga.population.print_all()
 ```
-# Survivor Selection
-
 # Crossover
 
 # Mutation
+
+# Survivor Selection
 
 # Termination Point
 These function are used to end the genetic algorithm at a given point.
