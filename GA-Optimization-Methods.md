@@ -94,8 +94,8 @@ ga.population.print_all()
 # Termination Point
 These function are used to end the genetic algorithm at a given point.
 
-### Fitness Based
-Takes the initialization inputs and choreographs them to output the type of population with the given parameters.
+### Generation based
+The default used in EasyGA is generation based so no function is required to be called.
 ```python
 self.termination_impl = Termination_Methods.generation_based
 ```
