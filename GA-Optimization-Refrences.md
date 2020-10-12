@@ -5,6 +5,7 @@ Reference how the built in functions works to build your own.
 [Parent Selection](https://github.com/danielwilczak101/EasyGA/wiki/GA-Optimization-Refrences#parent-selection)
 * [Tournament with replacement](https://github.com/danielwilczak101/EasyGA/wiki/GA-Optimization-Refrences#tournament-with-replacement)
 * [Roulette parent selection](https://github.com/danielwilczak101/EasyGA/wiki/GA-Optimization-Refrences#roulette-parent-selection)
+
 [Survivor Selection](https://github.com/danielwilczak101/EasyGA/wiki/GA-Optimization-Refrences#survivor-selection)
 [Crossover](https://github.com/danielwilczak101/EasyGA/wiki/GA-Optimization-Refrences#crossover)
 [Mutation](https://github.com/danielwilczak101/EasyGA/wiki/GA-Optimization-Refrences#mutation)
