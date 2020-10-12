@@ -17,13 +17,13 @@ Reference how the built in functions works to build your own.
 The method that the initial population is made from.
 
 ### Random Initialization
+Takes the initialization inputs and choreographs them to output the type of population with the given parameters.
 ```python
 self.initialization_impl = Initialization_Methods.random_initialization
 ```
 Code:
 ```python
 def random_initialization(ga):
-        """Takes the initialization inputs and choregraphs them to output the type of population with the given parameters."""
 
         # Create the population object
         population = create_population()
