@@ -90,3 +90,27 @@ ga.population.print_all()
 # Crossover
 
 # Mutation
+
+# Termination Point
+These function are used to end the genetic algorithm at a given point.
+
+### Fitness Based
+Takes the initialization inputs and choreographs them to output the type of population with the given parameters.
+```python
+self.termination_impl = Termination_Methods.generation_based
+```
+Code:
+```python
+import EasyGA
+import random
+
+# Create the Genetic algorithm
+ga = EasyGA.GA()
+
+# End at generation 100
+ga.generation_goal =  100
+
+ga.evolve()
+
+ga.population.print_all()
+```
