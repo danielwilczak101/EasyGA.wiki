@@ -142,6 +142,7 @@ self.termination_impl = Termination_Methods.fitness_based
 ```
 Code:
 ```python
+def fitness_based(ga):
         status = True
         if ga.population == None:
             return status
