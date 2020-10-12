@@ -1,10 +1,13 @@
-[Initialization](https://github.com/danielwilczak101/EasyGA/wiki/Using-Built-In-GA-Optimization-Methods#initialization) - How the initial population is created.  
-[Parent Selection](https://github.com/danielwilczak101/EasyGA/wiki/Using-Built-In-GA-Optimization-Methods#parent-selection) - How the parents are selected for crossover.  
-[Crossover](https://github.com/danielwilczak101/EasyGA/wiki/Using-Built-In-GA-Optimization-Methods#crossover) - How the parents genes should be crossed to create offspring.    
-[Mutation](https://github.com/danielwilczak101/EasyGA/wiki/Using-Built-In-GA-Optimization-Methods#mutation) - How chromosomes are mutated during the generation.  
-[Survivor Selection](https://github.com/danielwilczak101/EasyGA/wiki/Using-Built-In-GA-Optimization-Methods#survivor-selection) - Selecting which chromosomes should be passed to the next population regardless of parent selection.      
-[Termination Point](https://github.com/danielwilczak101/EasyGA/wiki/Using-Built-In-GA-Optimization-Methods#termination-point) - When should the process of evolution end.    
-[Build Your Own](https://github.com/danielwilczak101/EasyGA/wiki/Using-Built-In-GA-Optimization-Methods#build-your-own) - How to create your own function that can be embed into EasyGA 
+* [Initialization](https://github.com/danielwilczak101/EasyGA/wiki/Using-Built-In-GA-Optimization-Methods#initialization) - How the initial population is created.  
+* [Parent Selection](https://github.com/danielwilczak101/EasyGA/wiki/Using-Built-In-GA-Optimization-Methods#parent-selection) - How the parents are selected for crossover.  
+  * [Tournament Selection](https://github.com/danielwilczak101/EasyGA/wiki/Using-Built-In-GA-Optimization-Methods#tournament-selection) 
+  * [Roulette Selection](https://github.com/danielwilczak101/EasyGA/wiki/Using-Built-In-GA-Optimization-Methods#roulette-selection) 
+* [Crossover](https://github.com/danielwilczak101/EasyGA/wiki/Using-Built-In-GA-Optimization-Methods#crossover) - How the parents genes should be crossed to create offspring.    
+* [Mutation](https://github.com/danielwilczak101/EasyGA/wiki/Using-Built-In-GA-Optimization-Methods#mutation) - How chromosomes are mutated during the generation.  
+* [Survivor Selection](https://github.com/danielwilczak101/EasyGA/wiki/Using-Built-In-GA-Optimization-Methods#survivor-selection) - Selecting which chromosomes should be passed to the next population regardless of parent selection.      
+* [Termination Point](https://github.com/danielwilczak101/EasyGA/wiki/Using-Built-In-GA-Optimization-Methods#termination-point) - When should the process of evolution end.
+  * [Generation Based](https://github.com/danielwilczak101/EasyGA/wiki/Using-Built-In-GA-Optimization-Methods#generation-based)    
+* [Build Your Own](https://github.com/danielwilczak101/EasyGA/wiki/Using-Built-In-GA-Optimization-Methods#build-your-own) - How to create your own function that can be embed into EasyGA 
 
 # Initialization
 This is the method that the initial population is made from.
