@@ -12,7 +12,7 @@ Reference how the built in functions works to build your own.
 [Mutation](https://github.com/danielwilczak101/EasyGA/wiki/GA-Optimization-Refrences#mutation)
 
 [Survivor Selection](https://github.com/danielwilczak101/EasyGA/wiki/GA-Optimization-Refrences#survivor-selection)
-* [Remove Worst](#)
+* [Remove Worst](#)  
 [Termination Point](https://github.com/danielwilczak101/EasyGA/wiki/GA-Optimization-Refrences#termination-point)
 
 * [Generation Based](https://github.com/danielwilczak101/EasyGA/wiki/GA-Optimization-Refrences#generation-based)
