@@ -16,7 +16,7 @@ Here you can learn about all the different ways you can change the setup configu
   * [Setting up Every Gene Differently](https://github.com/danielwilczak101/EasyGA/wiki/Setup-Parameters#set-every-gene-differently)
 * [Fitness Function](https://github.com/danielwilczak101/EasyGA/wiki/Setup-Parameters#Fitness-Function)
 
-### [GA Optimization Methods](https://github.com/danielwilczak101/EasyGA/wiki/GA-Optimization-Methods)
+### [How to use the Built in Optimization Methods](https://github.com/danielwilczak101/EasyGA/wiki/GA-Optimization-Methods)
 References for EasyGA pre-packaged methods for use in your genetic algorithm and how to build your own. 
 
 * [Initialization](#)
