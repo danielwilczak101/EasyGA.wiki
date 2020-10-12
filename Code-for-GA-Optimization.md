@@ -1,12 +1,16 @@
 Reference how the built in functions works to build your own.
 
 [Initialization](https://github.com/danielwilczak101/EasyGA/wiki/GA-Optimization-Refrences#initialization)
-* [Random Initialization](https://github.com/danielwilczak101/EasyGA/wiki/GA-Optimization-Refrences#random-initialization)  
+* [Random Initialization](https://github.com/danielwilczak101/EasyGA/wiki/GA-Optimization-Refrences#random-initialization) 
+ 
 [Parent Selection](https://github.com/danielwilczak101/EasyGA/wiki/GA-Optimization-Refrences#parent-selection)
 * [Tournament with replacement](https://github.com/danielwilczak101/EasyGA/wiki/GA-Optimization-Refrences#tournament-with-replacement)
 * [Roulette parent selection](https://github.com/danielwilczak101/EasyGA/wiki/GA-Optimization-Refrences#roulette-parent-selection)  
+
 [Crossover](https://github.com/danielwilczak101/EasyGA/wiki/GA-Optimization-Refrences#crossover)  
+
 [Mutation](https://github.com/danielwilczak101/EasyGA/wiki/GA-Optimization-Refrences#mutation)  
+
 [Survivor Selection](https://github.com/danielwilczak101/EasyGA/wiki/GA-Optimization-Refrences#survivor-selection)
 * [Remove Worst](#)  
 [Termination Point](https://github.com/danielwilczak101/EasyGA/wiki/GA-Optimization-Refrences#termination-point)  
