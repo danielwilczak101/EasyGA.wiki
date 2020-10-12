@@ -23,6 +23,27 @@ References for EasyGA pre-packaged methods for use in your genetic algorithm and
 * [Crossover](https://github.com/danielwilczak101/EasyGA/wiki/Function-Modifications#crossover)
 * [Mutation](https://github.com/danielwilczak101/EasyGA/wiki/Function-Modifications#mutation)
 
+###[GA Optimization References](https://github.com/danielwilczak101/EasyGA/wiki/GA-Optimization-Refrences)
+How the built in function work in EasyGA.
+[Initialization](https://github.com/danielwilczak101/EasyGA/wiki/GA-Optimization-Refrences#initialization)
+* [Random Initialization](https://github.com/danielwilczak101/EasyGA/wiki/GA-Optimization-Refrences#random-initialization)
+
+[Parent Selection](https://github.com/danielwilczak101/EasyGA/wiki/GA-Optimization-Refrences#parent-selection)
+* [Tournament with replacement](https://github.com/danielwilczak101/EasyGA/wiki/GA-Optimization-Refrences#tournament-with-replacement)
+* [Roulette parent selection](https://github.com/danielwilczak101/EasyGA/wiki/GA-Optimization-Refrences#roulette-parent-selection)
+
+[Survivor Selection](https://github.com/danielwilczak101/EasyGA/wiki/GA-Optimization-Refrences#survivor-selection)
+
+[Crossover](https://github.com/danielwilczak101/EasyGA/wiki/GA-Optimization-Refrences#crossover)
+
+[Mutation](https://github.com/danielwilczak101/EasyGA/wiki/GA-Optimization-Refrences#mutation)
+
+[Termination Point](https://github.com/danielwilczak101/EasyGA/wiki/GA-Optimization-Refrences#termination-point)
+
+* [Generation Based](https://github.com/danielwilczak101/EasyGA/wiki/GA-Optimization-Refrences#generation-based)
+* [Fitness Based](https://github.com/danielwilczak101/EasyGA/wiki/GA-Optimization-Refrences#fitness-based)
+
+
 ### [Running Options](https://github.com/danielwilczak101/EasyGA/wiki/Print-out-options) 
 Here you can learn about all the different ways you change the output of your genetic algorithm while its running.
 * Work in Progress
