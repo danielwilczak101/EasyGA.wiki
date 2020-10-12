@@ -4,7 +4,7 @@
 [Crossover](https://github.com/danielwilczak101/EasyGA/wiki/GA-Optimization-Methods#crossover)  
 [Mutation](https://github.com/danielwilczak101/EasyGA/wiki/GA-Optimization-Methods#mutation)  
 [Termination Point](https://github.com/danielwilczak101/EasyGA/wiki/GA-Optimization-Methods#termination-point)  
-[Build Your Own](#)  
+[Build Your Own](https://github.com/danielwilczak101/EasyGA/wiki/GA-Optimization-Methods#build-your-own)  
 
 # Initialization
 This is the method that the initial population is made from.
