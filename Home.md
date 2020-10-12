@@ -30,22 +30,6 @@ References for EasyGA pre-packaged methods for use in your genetic algorithm and
 * [Termination Point](#)
 * [Build Your Own](#)
 
-### [Code for built in Optimization Methods](https://github.com/danielwilczak101/EasyGA/wiki/Code-for-GA-Optimization)
-How the built in methods work in EasyGA.
-
-* [Initialization](https://github.com/danielwilczak101/EasyGA/wiki/GA-Optimization-Refrences#initialization)
-* [Parent Selection](https://github.com/danielwilczak101/EasyGA/wiki/GA-Optimization-Refrences#parent-selection)
-* [Survivor Selection](https://github.com/danielwilczak101/EasyGA/wiki/GA-Optimization-Refrences#survivor-selection)
-* [Crossover](https://github.com/danielwilczak101/EasyGA/wiki/GA-Optimization-Refrences#crossover)
-* [Mutation](https://github.com/danielwilczak101/EasyGA/wiki/GA-Optimization-Refrences#mutation)
-* [Termination Point](https://github.com/danielwilczak101/EasyGA/wiki/GA-Optimization-Refrences#termination-point)
-
-### [Examples](https://github.com/danielwilczak101/EasyGA/wiki/Examples) 
-Here you can see some examples of EasyGA being used. Every user will have a different approach with the power of EasyGA. 
-* [Example 1](https://github.com/danielwilczak101/EasyGA/wiki/Examples#example-1)
-* [Example 2](https://github.com/danielwilczak101/EasyGA/wiki/Examples#example-2)
-* [Example 3](https://github.com/danielwilczak101/EasyGA/wiki/Examples#example-3)
-* [Creating and Displaying in EasyGA](https://github.com/danielwilczak101/EasyGA/wiki/Examples#creating-and-displaying-in-the-easyga-framework) 
 
 
 #### Getting involved
