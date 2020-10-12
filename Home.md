@@ -28,7 +28,7 @@ References for EasyGA pre-packaged methods for use in your genetic algorithm and
 * [Build Your Own](#)
 
 ### [Code for built in Optimization Methods](https://github.com/danielwilczak101/EasyGA/wiki/GA-Optimization-Refrences)
-How the built in function work in EasyGA.
+How the built in methods work in EasyGA.
 
 * [Initialization](https://github.com/danielwilczak101/EasyGA/wiki/GA-Optimization-Refrences#initialization)
 * [Parent Selection](https://github.com/danielwilczak101/EasyGA/wiki/GA-Optimization-Refrences#parent-selection)
