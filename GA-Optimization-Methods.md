@@ -1,9 +1,9 @@
-[Initialization](#)  
-[Parent Selection](#)  
-[Survivor Selection](#)  
-[Crossover](#)  
-[Mutation](#)  
-[Termination Point](#)  
+[Initialization](https://github.com/danielwilczak101/EasyGA/wiki/GA-Optimization-Methods#initialization)  
+[Parent Selection](https://github.com/danielwilczak101/EasyGA/wiki/GA-Optimization-Methods#parent-selection)  
+[Survivor Selection](https://github.com/danielwilczak101/EasyGA/wiki/GA-Optimization-Methods#survivor-selection)  
+[Crossover](https://github.com/danielwilczak101/EasyGA/wiki/GA-Optimization-Methods#crossover)  
+[Mutation](https://github.com/danielwilczak101/EasyGA/wiki/GA-Optimization-Methods#mutation)  
+[Termination Point](https://github.com/danielwilczak101/EasyGA/wiki/GA-Optimization-Methods#termination-point)  
 [Build Your Own](#)  
 
 # Initialization
@@ -120,3 +120,5 @@ ga.evolve()
 
 ga.population.print_all()
 ```
+# Build your own
+Explain how to build your own functions here.
