@@ -11,6 +11,9 @@ Here you can learn all about the basics of getting started with EasyGA.
 ### [Setup Paramaters](https://github.com/danielwilczak101/EasyGA/wiki/Setup-Parameters)
 Here you can learn about all the different ways you can change the setup configuration of EasyGA.
 * [Size Parameters](https://github.com/danielwilczak101/EasyGA/wiki/Setup-Parameters#Size-Parameters)
+  * [Population Size](#)
+  * [Chromosome Length](#)
+  * [Generation / Fitness Termination Point](#)
 * [Gene,Chromosome Setup](https://github.com/danielwilczak101/EasyGA/wiki/Setup-Parameters#GeneChromosome-Setup)
   * [Setting up Genes with One Function](https://github.com/danielwilczak101/EasyGA/wiki/Setup-Parameters#set-all-genes-with-one-function)
   * [Setting up Every Gene Differently](https://github.com/danielwilczak101/EasyGA/wiki/Setup-Parameters#set-every-gene-differently)
