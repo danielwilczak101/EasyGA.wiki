@@ -25,6 +25,7 @@ References for EasyGA pre-packaged methods for use in your genetic algorithm and
 
 ### [GA Optimization References](https://github.com/danielwilczak101/EasyGA/wiki/GA-Optimization-Refrences)
 How the built in function work in EasyGA.
+
 [Initialization](https://github.com/danielwilczak101/EasyGA/wiki/GA-Optimization-Refrences#initialization)
 * [Random Initialization](https://github.com/danielwilczak101/EasyGA/wiki/GA-Optimization-Refrences#random-initialization)
 
