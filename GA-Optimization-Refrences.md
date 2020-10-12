@@ -24,7 +24,6 @@ self.initialization_impl = Initialization_Methods.random_initialization
 Code:
 ```python
 def random_initialization(ga):
-
         # Create the population object
         population = create_population()
 
