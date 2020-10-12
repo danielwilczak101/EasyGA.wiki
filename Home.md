@@ -18,10 +18,14 @@ Here you can learn about all the different ways you can change the setup configu
 
 ### [GA Optimization Methods](https://github.com/danielwilczak101/EasyGA/wiki/GA-Optimization-Methods)
 References for EasyGA pre-packaged methods for use in your genetic algorithm and how to build your own. 
-* [Parent Selection](https://github.com/danielwilczak101/EasyGA/wiki/Function-Modifications#parent-selection)
-* [Survivor Selection](https://github.com/danielwilczak101/EasyGA/wiki/Function-Modifications#survivor-selection)
-* [Crossover](https://github.com/danielwilczak101/EasyGA/wiki/Function-Modifications#crossover)
-* [Mutation](https://github.com/danielwilczak101/EasyGA/wiki/Function-Modifications#mutation)
+
+* [Initialization](#)
+* [Parent Selection](#)
+* [Survivor Selection](#)
+* [Crossover](#)
+* [Mutation](#)
+* [Termination Point](#)
+* [Build Your Own](#)
 
 ### [GA Optimization References](https://github.com/danielwilczak101/EasyGA/wiki/GA-Optimization-Refrences)
 How the built in function work in EasyGA.
@@ -32,11 +36,6 @@ How the built in function work in EasyGA.
 * [Crossover](https://github.com/danielwilczak101/EasyGA/wiki/GA-Optimization-Refrences#crossover)
 * [Mutation](https://github.com/danielwilczak101/EasyGA/wiki/GA-Optimization-Refrences#mutation)
 * [Termination Point](https://github.com/danielwilczak101/EasyGA/wiki/GA-Optimization-Refrences#termination-point)
-
-### [Running Options](https://github.com/danielwilczak101/EasyGA/wiki/Print-out-options) 
-Here you can learn about all the different ways you change the output of your genetic algorithm while its running.
-* Work in Progress
-
 
 ### [Examples](https://github.com/danielwilczak101/EasyGA/wiki/Examples) 
 Here you can see some examples of EasyGA being used. Every user will have a different approach with the power of EasyGA. 
