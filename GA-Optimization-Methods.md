@@ -1,4 +1,10 @@
-PUT THE SMALL NAVIGATION HERE TO MAKE IT EASIER TO JUMP TO THAT SECTION
+[Initialization](#)
+[Parent Selection](#)
+[Survivor Selection](#)
+[Crossover](#)
+[Mutation](#)
+[Termination Point](#)
+[Build Your Own](#)
 
 # Initialization
 This is the method that the initial population is made from.
