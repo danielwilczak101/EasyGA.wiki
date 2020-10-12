@@ -1,7 +1,43 @@
 Reference how the built in functions works to build your own.
 
+
+# Initialization
+The method that the initial population is made from.
+
+### Random Initialization
+```python
+self.initialization_impl = Initialization_Methods.random_initialization
+```
+Code:
+```python
+def random_initialization(ga):
+        """Takes the initialization inputs and choregraphs them to output the type of population with the given parameters."""
+
+        # Create the population object
+        population = create_population()
+
+        # Fill the population with chromosomes
+        for i in range(ga.population_size):
+            chromosome = create_chromosome()
+            #Fill the Chromosome with genes
+            for j in range(ga.chromosome_length):
+                # Using the chromosome_impl to set every index inside of the chromosome
+                if ga.chromosome_impl != None:
+                    # Each chromosome location is specified with its own function
+                    chromosome.add_gene(create_gene(ga.chromosome_impl(j)))
+                    # Will break if chromosome_length != len(lists) in domain
+                elif ga.gene_impl != None:
+                    function = ga.gene_impl[0]
+                    chromosome.add_gene(create_gene(function(*ga.gene_impl[1:])))
+                else:
+                    #Exit because either were not specified
+                    print("You did not specify any initialization constraints.")
+            population.add_chromosome(chromosome)
+        return population
+```
+
 # Parent Selection
-Parent selection chooses the best chromosomes to move on to the next generation. 
+Parent selection chooses the best chromosomes to move on to the next generation.
 
 ### Tournament with replacement
 EXPLAIN WHAT THIS FUNCTION IS DOING IN PLAIN ENGLISH
@@ -16,12 +52,12 @@ def with_replacement(ga):
         tournament_size = 5
     # Probability used for determining if a chromosome should enter the mating pool.
     selection_probability = ga.selection_probability
-    
+
     # Repeat tournaments until the mating pool is large enough.
     while (len(ga.population.mating_pool) < len(ga.population.get_all_chromosomes())*ga.parent_ratio):
         # Generate a random tournament group and sort by fitness.
         tournament_group = ga.sort_by_best_fitness([random.choice(ga.population.get_all_chromosomes()) for n in range(tournament_size)])
-        
+
         # For each chromosome, add it to the mating pool based on its rank in the tournament.
         for index in range(tournament_size):
             # Probability required is selection_probability * (1-selection_probability) ^ (tournament_size-index+1)
@@ -38,7 +74,7 @@ Roulette selection works based off of how strong the fitness is of the chromosom
 ga.parent_selection_impl = ga.Parent_Selection.Roulette.roulette_selection
 ```
 Code:
-```python 
+```python
 def roulette_selection(ga):
     total_fitness = sum(ga.population.chromosome_list[i].get_fitness() for i in range(len(ga.population.chromosome_list)))
     rel_fitnesses = []
@@ -46,7 +82,7 @@ def roulette_selection(ga):
     for chromosome in ga.population.chromosome_list:
         if (total_fitness != 0):
             rel_fitnesses.append(float(chromosome.fitness)/total_fitness)
-    
+
     probability = [sum(rel_fitnesses[:i+1]) for i in range(len(rel_fitnesses))]
 
     while (len(ga.population.mating_pool) < len(ga.population.get_all_chromosomes())*ga.parent_ratio):
@@ -67,4 +103,3 @@ def roulette_selection(ga):
 # Crossover
 
 # Mutation
-
