@@ -1,7 +1,31 @@
 PUT THE SMALL NAVIGATION HERE TO MAKE IT EASIER TO JUMP TO THAT SECTION
 
+# Initialization
+This is the method that the initial population is made from.
+
+```python
+self.initialization_impl = Initialization_Methods.random_initialization
+```
+
+Example:
+```python
+import EasyGA
+import random
+
+
+# Create the Genetic algorithm
+ga = EasyGA.GA()
+
+# Initialization function.
+self.initialization_impl = Initialization_Methods.random_initialization
+
+# Run Everything
+ga.evolve()
+```
+
+
 # Parent Selection
-Parent selection chooses the best chromosomes to move on to the next generation. 
+Parent selection chooses the best chromosomes to move on to the next generation.
 
 ```python
 ga.parent_selection_impl = ga.Parent_Selection.Tournament.with_replacement
@@ -26,7 +50,7 @@ import random
 # Create the Genetic algorithm
 ga = EasyGA.GA()
 
-# Tournament implementation 
+# Tournament implementation
 ga.parent_selection_impl = ga.Parent_Selection.Tournament.with_replacement
 
 # Run Everything
@@ -52,7 +76,7 @@ import random
 # Create the Genetic algorithm
 ga = EasyGA.GA()
 
-# Tournament implementation 
+# Tournament implementation
 ga.parent_selection_impl = ga.Parent_Selection.Roulette.roulette_selection
 
 # Run Everything
