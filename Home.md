@@ -14,13 +14,13 @@ Here you can learn about all the different ways you can change the setup configu
   * [Population Size](#)
   * [Chromosome Length](#)
   * [Generation / Fitness Termination Point](#)
-* [Gene,Chromosome Setup](https://github.com/danielwilczak101/EasyGA/wiki/Setup-Parameters#GeneChromosome-Setup)
+* [Gene, Chromosome Setup](https://github.com/danielwilczak101/EasyGA/wiki/Setup-Parameters#GeneChromosome-Setup)
   * [Setting up Genes with One Function](https://github.com/danielwilczak101/EasyGA/wiki/Setup-Parameters#set-all-genes-with-one-function)
   * [Setting up Every Gene Differently](https://github.com/danielwilczak101/EasyGA/wiki/Setup-Parameters#set-every-gene-differently)
 * [Fitness Function](https://github.com/danielwilczak101/EasyGA/wiki/Setup-Parameters#Fitness-Function)
 
-### [How to use the Built in Optimization Methods](https://github.com/danielwilczak101/EasyGA/wiki/Using-Built-In-GA-Optimization-Methods)
-References for EasyGA pre-packaged methods for use in your genetic algorithm and how to build your own. 
+### [How to use the Built In Optimization Methods](https://github.com/danielwilczak101/EasyGA/wiki/Using-Built-In-GA-Optimization-Methods)
+References for Built In Optimization methods for use in your genetic algorithm, and information for how to build your own. 
 
 * [Initialization](https://github.com/danielwilczak101/EasyGA/wiki/Using-Built-In-GA-Optimization-Methods#initialization)
 * [Parent Selection](https://github.com/danielwilczak101/EasyGA/wiki/Using-Built-In-GA-Optimization-Methods#parent-selection)
@@ -39,7 +39,7 @@ References for EasyGA pre-packaged methods for use in your genetic algorithm and
 If you think you've created a good feature to add to the standard EasyGA library. That's great! We have a development thread.
 
 1. Develop to functions to become part of the standard library: [Standard library](#)
-2. Have an example you want to show off. Great. Let's add it to the example list:[Add example list](#)
+2. Have an example you want to show off. Great. Let's add it to the example list: [Add example list](#)
 
 #### Issues Thread
 1. Have you run into a bug, or have some other sort of problem? Start an issue thread here! [Issues](https://github.com/danielwilczak101/EasyGA/issues)
