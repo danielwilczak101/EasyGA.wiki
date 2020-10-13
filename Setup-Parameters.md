@@ -3,6 +3,7 @@ Here you can learn about all the different ways you can change the setup configu
 * [Size Parameters](https://github.com/danielwilczak101/EasyGA/wiki/Setup-Parameters#size-parameters)
   * [Size Parameters]()
   * [Generation or Fitness amount]()
+  * [Selection Parameters]()
 * [Gene, Chromosome Setup](https://github.com/danielwilczak101/EasyGA/wiki/Setup-Parameters#genechromosome-setup)
   * [Set all genes with one function](https://github.com/danielwilczak101/EasyGA/wiki/Setup-Parameters#set-every-gene-differently) 
   * [Set every gene differently](https://github.com/danielwilczak101/EasyGA/wiki/Setup-Parameters#set-every-gene-differently)
@@ -11,13 +12,27 @@ Here you can learn about all the different ways you can change the setup configu
 * Setup changes
 
 ## Size Parameters
-Its as easy as setting two parameters inside of EasyGA for size.
+It's as easy as setting two parameters inside of EasyGA for size.
 ```Python
 ga.chromosome_length = 5
 ga.population_size = 5
 ```
 
-## Gene,Chromosome Setup
+## Generation or Fitness Amount
+There are a couple of parameters that affect the generations and fitness.
+```Python
+ga.generation_goal = 100
+ga.target_fitness_type = 'maximum'
+```
+
+## Selection Parameters
+There are a couple of parameters that can affect the Selection process.
+```Python
+ga.parent_ratio = 0.1
+ga.selection_probability = 0.95
+```
+
+## Gene, Chromosome Setup
 
 ### Set all genes with one function 
 
