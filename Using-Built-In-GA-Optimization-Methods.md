@@ -13,7 +13,7 @@
 This is the method that the initial population is made from.
 
 ```python
-self.initialization_impl = Initialization_Methods.random_initialization
+self.initialization_impl = EasyGA.Initialization_Methods.random_initialization
 ```
 
 Example:
