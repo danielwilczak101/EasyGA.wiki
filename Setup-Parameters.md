@@ -77,6 +77,9 @@ ga.gene_impl = lambda: random.choice(["up","down","left","right"]) # Picking ran
 **THE CHROMOSOME_LENGTH MUST BE THE SAME AS CHROMOSOME INSTRUCTION OR IT WILL NOT WORK.**
 Good thing we got that out of the way. But if you want to use this method to setup every gene in your chromosome then the ga.chromosome_length
 must be set to the same size as the instructions you given in your function.
+
+#### With functions
+Chromosomes can be created using functions quite easily.
 ```python
 import EasyGA
 import random
@@ -104,6 +107,30 @@ ga.eveolve()
 
 ga.population.print_all()
 ```
+#### With lambdas
+If the user is familiar with lambdas, they may also be used.
+```python
+import EasyGA
+import random
+# Create the Genetic algorithm
+ga = EasyGA.GA()
+
+ga.chromosome_length = 3
+
+# If the user wants to construct whole chromosomes
+# simultaneously, or not all genes are created the
+# same way.
+ga.chromosome_impl = lambda: [
+    random.randrange(1,100),
+    random.uniform(10,5),
+    random.choice(["up","down"])
+]
+
+ga.eveolve()
+
+ga.population.print_all()
+```
+
 #### Output
 ```bash
 Current population:
