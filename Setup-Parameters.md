@@ -48,7 +48,7 @@ ga = EasyGA.GA()
 ga.population_size = 3
 ga.chromosome_length = 5
 ga.generation_goal =  5
-ga.gene_impl = [random.randint,1,10]
+ga.gene_impl = lambda: random.randint(1, 10)
 
 ga.evolve()
 
@@ -68,9 +68,9 @@ Chromosome - 4 [2][8][2][3][1] / Fitness = None
 Using the random.randint function that is built into the random library that comes installed with EasyGA. There is a lot of different types of functions but here are some commonly used functions. [A full list can be found here](https://www.w3schools.com/python/module_random.asp).
 
 ```Python
-[random.randint,1,10] # For random integers
-[random.uniform,1.0,10.0] # For random floats
-[random.choice,["up","down","left","right"]] # Picking randomly from list
+ga.gene_impl = lambda: random.randint(1, 10) # For random integers
+ga.gene_impl = lambda: random.uniform(1, 10) # For random floats
+ga.gene_impl = lambda: random.choice(["up","down","left","right"]) # Picking randomly from list
 ```
 
 ### Set every gene differently
@@ -85,17 +85,19 @@ ga = EasyGA.GA()
 
 ga.chromosome_length = 3
 
-def user_chromosome_function(gene_index):
-    """Each gene index is assosiated to its index in the chromosome"""
-    chromosome = [
-    # Gene instructions set here
-    random.randrange(1,100),
-    random.uniform(10,5),
-    random.choice(["up","down"])
+def user_chromosome_function():
+    """Return a list of data representing a chromosome"""
+    chromosome_data = [
+        # Gene instructions set here
+        random.randrange(1,100),
+        random.uniform(10,5),
+        random.choice(["up","down"])
     ]
-    return chromosome[gene_index]
+    return chromosome_data
 
-# If the user wants to use a domain
+# If the user wants to construct whole chromosomes
+# simultaneously, or not all genes are created the
+# same way.
 ga.chromosome_impl = user_chromosome_function
 
 ga.eveolve()
