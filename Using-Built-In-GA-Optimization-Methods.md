@@ -48,7 +48,7 @@ Rank selection chooses parents based on their fitness ranking in the population.
 Tournament selection is one type of rank selection. Tournament selection runs multiple tournaments between chromosomes, where the winners have the best fitness. These chromosomes are selected for the next generation.
 
 
-Set `ga.parent_selection_impl` with `Parent_Selection.Rank.tournament` **(tournament selection is a type of rank selection)**
+Set `ga.parent_selection_impl` with `Parent_Selection.Rank.tournament`
 ```python
 ga.parent_selection_impl = EasyGA.Parent_Selectio.Rank.tournament
 ```
