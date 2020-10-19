@@ -1,7 +1,7 @@
 * [Initialization](https://github.com/danielwilczak101/EasyGA/wiki/Using-Built-In-GA-Optimization-Methods#initialization) - How the initial population is created.  
 * [Parent Selection](https://github.com/danielwilczak101/EasyGA/wiki/Using-Built-In-GA-Optimization-Methods#parent-selection) - How the parents are selected for crossover.  
-  * [Tournament Selection](https://github.com/danielwilczak101/EasyGA/wiki/Using-Built-In-GA-Optimization-Methods#tournament-selection) 
-  * [Roulette Selection](https://github.com/danielwilczak101/EasyGA/wiki/Using-Built-In-GA-Optimization-Methods#roulette-selection) 
+  * [Rank Selection](https://github.com/danielwilczak101/EasyGA/wiki/Using-Built-In-GA-Optimization-Methods#rank-selection) 
+  * [Fitness Selection](https://github.com/danielwilczak101/EasyGA/wiki/Using-Built-In-GA-Optimization-Methods#fitness-selection) 
 * [Crossover](https://github.com/danielwilczak101/EasyGA/wiki/Using-Built-In-GA-Optimization-Methods#crossover) - How the parents genes should be crossed to create offspring.    
 * [Mutation](https://github.com/danielwilczak101/EasyGA/wiki/Using-Built-In-GA-Optimization-Methods#mutation) - How chromosomes are mutated during the generation.  
 * [Survivor Selection](https://github.com/danielwilczak101/EasyGA/wiki/Using-Built-In-GA-Optimization-Methods#survivor-selection) - Selecting which chromosomes should be passed to the next population regardless of parent selection.      
@@ -37,18 +37,20 @@ ga.evolve()
 Parent selection chooses the best chromosomes to move on to the next generation.
 
 ```python
-ga.parent_selection_impl = EasyGA.Parent_Selection.Tournament.with_replacement
-ga.parent_selection_impl = EasyGA.Parent_Selection.Roulette.roulette_selection
+ga.parent_selection_impl = EasyGA.Parent_Selection.Rank.tournament
+ga.parent_selection_impl = EasyGA.Parent_Selection.Fitness.roulette
 ```
 
-EasyGA has a few built-in implementations of this method under Parent_Selection:
-### Tournament Selection
-Tournament Selection runs multiple tournaments between chromosomes, where the winners have the best fitness. These chromosomes are selected for the next generation.
+EasyGA has a few built-in implementations of this method under `Parent_Selection`:
+### Rank Selection
+Rank selection chooses parents based on their fitness ranking in the population. The best chromosome has some chance of becoming a parent, then the second best chromosome has a smaller chance of becoming a parent, etc.
+
+Tournament selection is one type of rank selection. Tournament selection runs multiple tournaments between chromosomes, where the winners have the best fitness. These chromosomes are selected for the next generation.
 
 
-Set 'ga.parent_selection_impl' with 'Parent_Selection.Tournament.with_replacement' **(with_replacement is a variation of tournament)**
+Set `ga.parent_selection_impl` with `Parent_Selection.Rank.tournament` **(tournament selection is a type of rank selection)**
 ```python
-ga.parent_selection_impl = EasyGA.Parent_Selection.Tournament.with_replacement
+ga.parent_selection_impl = EasyGA.Parent_Selectio.Rank.tournament
 ```
 Example:
 ```python
@@ -59,8 +61,8 @@ import random
 # Create the Genetic algorithm
 ga = EasyGA.GA()
 
-# Tournament implementation
-ga.parent_selection_impl = EasyGA.Parent_Selection.Tournament.with_replacement
+# Rank implementation
+ga.parent_selection_impl = EasyGA.Parent_Selection.Rank.tournament
 
 # Run Everything
 ga.evolve()
@@ -68,12 +70,14 @@ ga.evolve()
 # Print the current population
 ga.population.print_all()
 ```
-### Roulette Selection
-Roulette Selection assigns each chromosome a relative probability based on their fitnesses. Then randomly selects one based on their probability.
+### Fitness Selection
+Fitness selection chooses parents based on their fitness values. For example, if chromosome A has double the fitness of chromosome B, it might be selected as a parent twice as often.
 
-You can set it as the '.parent_selection_impl' with 'Parent_Selection.Roulette.roulette_selection'
+Roulette selection is one type of fitness selection. Roulette selection assigns each chromosome a relative probability based on their fitness values. Then randomly selects one based on their probability.
+
+You can set it as the `.parent_selection_impl` with `Parent_Selection.Fitness.roulette`
 ```python
-ga.parent_selection_impl = EasyGA.Parent_Selection.Roulette.roulette_selection
+ga.parent_selection_impl = EasyGA.Parent_Selection.Fitness.roulette
 ```
 
 Example:
@@ -86,7 +90,7 @@ import random
 ga = EasyGA.GA()
 
 # Tournament implementation
-ga.parent_selection_impl = EasyGA.Parent_Selection.Roulette.roulette_selection
+ga.parent_selection_impl = EasyGA.Parent_Selection.Fitness.roulette
 
 # Run Everything
 ga.evolve()
