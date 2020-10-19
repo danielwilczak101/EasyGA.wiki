@@ -4,7 +4,7 @@ Here you can learn about all the different ways you can change the setup configu
   * [Size Parameters]()
   * [Generation or Fitness amount]()
   * [Selection Parameters]()
-* [Gene, Chromosome Setup](https://github.com/danielwilczak101/EasyGA/wiki/Setup-Parameters#gene,-chromosome-setup)
+* [Gene Chromosome Setup](https://github.com/danielwilczak101/EasyGA/wiki/Setup-Parameters#gene-chromosome-setup)
   * [Set all genes with one function](https://github.com/danielwilczak101/EasyGA/wiki/Setup-Parameters#set-all-genes-with-one-function) 
   * [Set every gene differently](https://github.com/danielwilczak101/EasyGA/wiki/Setup-Parameters#set-every-gene-differently)
 * [Fitness Function](https://github.com/danielwilczak101/EasyGA/wiki/Setup-Parameters#fitness-function)
@@ -32,7 +32,7 @@ ga.parent_ratio = 0.1
 ga.selection_probability = 0.95
 ```
 
-## Gene, Chromosome Setup
+## Gene Chromosome Setup
 
 ### Set all genes with one function 
 
