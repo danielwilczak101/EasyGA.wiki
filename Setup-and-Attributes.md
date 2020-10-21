@@ -20,9 +20,9 @@ There are 7 variables that control the initialization of the GA.
 ga.chromosome_length   = 10           # Number of genes per chromosome
 ga.population_size     = 10           # Number of chromosomes per gene
 ga.chromosome_impl     = None         # Used if each gene contains different data types or ranges
-ga.gene_impl           = lambda: random.randint(1, 10)  # used if each gene contains the same data types and range
-ga.population          = None         # The population of chromosomes
-ga.target_fitness_type = 'maximum'    # whether the ga should maximize or minimize the fitness
+ga.gene_impl           = lambda: random.randint(1, 10)  # Each gene contains the same data types and range
+ga.population          = None         # Starting population variable
+ga.target_fitness_type = 'maximum'    # Whether the ga should maximize or minimize the fitness
 ga.update_fitness      = True         # boolean for whether the ga should update the fitness
 ```
 
