@@ -6,8 +6,8 @@ All the changeable attributes belong to the class "Attributes" under "terminatio
   * [Termination Variables](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#termination-variables)
   * [Mutation Variables](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#mutation-variables)
 * [Gene / Chromosome Setup](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#gene--chromosome-setup)
-  * [Set all genes with one function](https://github.com/danielwilczak101/EasyGA/wiki/Setup-Parameters#set-all-genes-with-one-function) 
-  * [Set every gene differently](https://github.com/danielwilczak101/EasyGA/wiki/Setup-Parameters#set-every-gene-differently)
+  * [Set all genes with one function](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#set-all-genes-with-the-same-data-typerange) 
+  * [Set every gene differently](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#set-all-genes-with-different-data-typesranges)
 * [Fitness Function](https://github.com/danielwilczak101/EasyGA/wiki/Setup-Parameters#fitness-function)
 
 # Attributes
