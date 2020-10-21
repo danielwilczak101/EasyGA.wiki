@@ -13,7 +13,7 @@ All the changeable attributes belong to the class "Attributes" under "terminatio
   * [Set every gene differently](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#set-all-genes-with-different-data-typesranges)
 * [Fitness Function](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#fitness-function)
 
-# Default Attributes
+# Attributes
 ## Initialization Variables
 There are 7 variables that control the initialization of the GA.
 ```Python
