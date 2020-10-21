@@ -5,6 +5,9 @@ All the changeable attributes belong to the class "Attributes" under "terminatio
   * [Selection Variables](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#selection-variables)
   * [Termination Variables](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#termination-variables)
   * [Mutation Variables](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#mutation-variables)
+* [Implementation Structure]()
+  * [Setup Structure]()
+  * [Genetic Algorithm Structure]()
 * [Gene / Chromosome Setup](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#gene--chromosome-setup)
   * [Set all genes with one function](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#set-all-genes-with-the-same-data-typerange) 
   * [Set every gene differently](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#set-all-genes-with-different-data-typesranges)
@@ -45,6 +48,10 @@ There is 1 variable that affects the mutation process.
 ```Python
 ga.mutation_rate = 0.10                               # the ratio of genes that will be mutated each generation
 ```
+# Implementation Structure
+## Setup Structure
+
+## Genetic Algorithm Structure
 
 # Gene / Chromosome Setup
 
