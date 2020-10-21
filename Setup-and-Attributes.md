@@ -46,7 +46,7 @@ ga.fitness_goal       = 9    # Target fitness the GA will run to before terminat
 ## Mutation Variables
 There is 1 variable that affects the mutation process.
 ```Python
-ga.mutation_rate = 0.10  # Ratio of genes that will be mutated each generation
+ga.mutation_rate = 0.10      # Ratio of genes that will be mutated each generation
 ```
 # Implementation Structure
 ## Setup Structure
