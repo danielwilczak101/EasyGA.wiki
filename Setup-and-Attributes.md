@@ -17,36 +17,36 @@ All the changeable attributes belong to the class "Attributes" under "terminatio
 ## Initialization Variables
 There are 7 variables that control the initialization of the GA.
 ```Python
-ga.chromosome_length   = 10                             # the number of genes per chromosome
-ga.population_size     = 10                             # the number of chromosomes per gene
-ga.chromosome_impl     = None                           # to be used if each gene contains different data types or ranges
-ga.gene_impl           = lambda: random.randint(1, 10)  # to be used if each gene contains the same data types or ranges
-ga.population          = None                           # the population of chromosomes
-ga.target_fitness_type = 'maximum'                      # whether the ga should maximize or minimize the fitness
-ga.update_fitness      = True                           # boolean for whether the ga should update the fitness
+ga.chromosome_length   = 10                 # the number of genes per chromosome
+ga.population_size     = 10                 # the number of chromosomes per gene
+ga.chromosome_impl     = None               # used if each gene contains different data types or ranges
+ga.gene_impl           = lambda: random.randint(1, 10)  # used if each gene contains the same data types or ranges
+ga.population          = None               # the population of chromosomes
+ga.target_fitness_type = 'maximum'          # whether the ga should maximize or minimize the fitness
+ga.update_fitness      = True               # boolean for whether the ga should update the fitness
 ```
 
 ## Selection Variables
 There are 3 variables that affect the selection process.
 ```Python
-ga.parent_ratio          = 0.1                          # the ratio of chromosomes that will be selected (1.0 = 1 parent for every chromosome in pop.)
-ga.selection_probability = 0.75                         # the probability that a selected chromosome will be added to the next generation
-ga.tournament_size_ratio = 0.1                          # the ratio of chromosomes that will be selected for tournament_selection
+ga.parent_ratio          = 0.1              # the ratio of chromosomes that will be selected (1.0 = 1 parent for every chromosome in pop.)
+ga.selection_probability = 0.75             # the probability that a selected chromosome will be added to the next generation
+ga.tournament_size_ratio = 0.1              # the ratio of chromosomes that will be selected for tournament_selection
 ```
 
 ## Termination Variables
 There are 4 variables that affect the termination process.
 ```Python
-ga.current_generation = 0                             # a number that represents the current generation
-ga.current_fitness    = 0                             # a number that represents the current fitness
-ga.generation_goal    = 15                            # the number of generations the GA will run to before terminating
-ga.fitness_goal       = 9                             # the target fitness the GA will run to before terminating
+ga.current_generation = 0                    # a number that represents the current generation
+ga.current_fitness    = 0                    # a number that represents the current fitness
+ga.generation_goal    = 15                   # the number of generations the GA will run to before terminating
+ga.fitness_goal       = 9                    # the target fitness the GA will run to before terminating
 ```
 
 ## Mutation Variables
 There is 1 variable that affects the mutation process.
 ```Python
-ga.mutation_rate = 0.10                               # the ratio of genes that will be mutated each generation
+ga.mutation_rate = 0.10                      # the ratio of genes that will be mutated each generation
 ```
 # Implementation Structure
 ## Setup Structure
