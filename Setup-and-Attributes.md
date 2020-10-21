@@ -17,8 +17,8 @@ All the changeable attributes belong to the class "Attributes" under "terminatio
 ## Initialization Variables
 There are 7 variables that control the initialization of the GA.
 ```Python
-ga.chromosome_length   = 10           # The number of genes per chromosome
-ga.population_size     = 10           # The number of chromosomes per gene
+ga.chromosome_length   = 10           # Number of genes per chromosome
+ga.population_size     = 10           # Number of chromosomes per gene
 ga.chromosome_impl     = None         # Used if each gene contains different data types or ranges
 ga.gene_impl           = lambda: random.randint(1, 10)  # used if each gene contains the same data types and range
 ga.population          = None         # The population of chromosomes
