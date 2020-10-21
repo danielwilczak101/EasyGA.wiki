@@ -37,16 +37,16 @@ ga.tournament_size_ratio = 0.1   # Ratio of chromosomes that will be selected fo
 ## Termination Variables
 There are 4 variables that affect the termination process.
 ```Python
-ga.current_generation = 0             # a number that represents the current generation
-ga.current_fitness    = 0             # a number that represents the current fitness
-ga.generation_goal    = 15            # the number of generations the GA will run to before terminating
-ga.fitness_goal       = 9             # the target fitness the GA will run to before terminating
+ga.current_generation = 0    # Number that represents the current generation
+ga.current_fitness    = 0    # Number that represents the current fitness
+ga.generation_goal    = 15   # Number of generations the GA will run to before terminating
+ga.fitness_goal       = 9    # Target fitness the GA will run to before terminating
 ```
 
 ## Mutation Variables
 There is 1 variable that affects the mutation process.
 ```Python
-ga.mutation_rate = 0.10              # the ratio of genes that will be mutated each generation
+ga.mutation_rate = 0.10  # Ratio of genes that will be mutated each generation
 ```
 # Implementation Structure
 ## Setup Structure
