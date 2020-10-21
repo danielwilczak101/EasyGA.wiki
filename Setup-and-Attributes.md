@@ -1,9 +1,10 @@
-Here you can learn about all the different ways you can change the setup configuration of EasyGA.
+All the changeable attributes belong to the class "Attributes" under "termination_point". Here you can learn about all the different ways you can change the setup configuration of EasyGA. 
 
-* [Size Parameters](https://github.com/danielwilczak101/EasyGA/wiki/Setup-Parameters#size-parameters)
-  * [Size Parameters]()
-  * [Generation or Fitness amount]()
-  * [Selection Parameters]()
+* [Attributes]()
+  * [Initialization Variables]()
+  * [Selection Variables]()
+  * [Termination Variables]()
+  * [Mutation Variables]()
 * [Gene Chromosome Setup](https://github.com/danielwilczak101/EasyGA/wiki/Setup-Parameters#gene-chromosome-setup)
   * [Set all genes with one function](https://github.com/danielwilczak101/EasyGA/wiki/Setup-Parameters#set-all-genes-with-one-function) 
   * [Set every gene differently](https://github.com/danielwilczak101/EasyGA/wiki/Setup-Parameters#set-every-gene-differently)
@@ -11,30 +12,45 @@ Here you can learn about all the different ways you can change the setup configu
 * Evolve Function
 * Setup changes
 
-## Size Parameters
-It's as easy as setting two parameters inside of EasyGA for size.
+# Attributes
+## Initialization Variables
+There are 7 variables that control the initialization of the GA.
 ```Python
-ga.chromosome_length = 5
-ga.population_size = 5
+ga.chromosome_length   = 10                             # the number of genes per chromosome
+ga.population_size     = 10                             # the number of chromosomes per gene
+ga.chromosome_impl     = None                           # to be used if each gene contains different data types or ranges
+ga.gene_impl           = lambda: random.randint(1, 10)  # to be used if each gene contains the same data types or ranges
+ga.population          = None                           # the population of chromosomes
+ga.target_fitness_type = 'maximum'                      # whether the ga should maximize or minimize the fitness
+ga.update_fitness      = True                           # boolean for whether the ga should update the fitness
 ```
 
-## Generation or Fitness Amount
-There are a couple of parameters that affect the generations and fitness.
+## Selection Variables
+There are 3 variables that affect the selection process.
 ```Python
-ga.generation_goal = 100
-ga.target_fitness_type = 'maximum'
+ga.parent_ratio          = 0.1                          # the ratio of chromosomes that will be selected (1.0 = 1 parent for every chromosome in pop.)
+ga.selection_probability = 0.75                         # the probability that a selected chromosome will be added to the next generation
+ga.tournament_size_ratio = 0.1                          # the ratio of chromosomes that will be selected for tournament_selection
 ```
 
-## Selection Parameters
-There are a couple of parameters that can affect the Selection process.
+## Termination Variables
+There are 4 variables that affect the termination process.
 ```Python
-ga.parent_ratio = 0.1
-ga.selection_probability = 0.95
+ga.current_generation = 0                             # a number that represents the current generation
+ga.current_fitness    = 0                             # a number that represents the current fitness
+ga.generation_goal    = 15                            # the number of generations the GA will run to before terminating
+ga.fitness_goal       = 9                             # the target fitness the GA will run to before terminating
 ```
 
-## Gene Chromosome Setup
+## Mutation Variables
+There is 1 variable that affects the mutation process.
+```Python
+ga.mutation_rate = 0.10                               # the ratio of genes that will be mutated each generation
+```
 
-### Set all genes with one function 
+# Gene / Chromosome Setup
+
+## Set all genes with the same data type/range 
 
 Here is an example that all genes are random integers between 1,10. 
 
@@ -54,7 +70,7 @@ ga.evolve()
 
 ga.population.print_all()
 ```
-#### Output
+### Output
 
 ```bash
 Current population:
@@ -73,12 +89,12 @@ ga.gene_impl = lambda: random.uniform(1, 10) # For random floats
 ga.gene_impl = lambda: random.choice(["up","down","left","right"]) # Picking randomly from list
 ```
 
-### Set every gene differently
-**THE CHROMOSOME_LENGTH MUST BE THE SAME AS CHROMOSOME INSTRUCTION OR IT WILL NOT WORK.**
-Good thing we got that out of the way. But if you want to use this method to setup every gene in your chromosome then the ga.chromosome_length
-must be set to the same size as the instructions you given in your function.
+## Set all genes with different data types/ranges
+One thing to specify is that **the chromosome_length must be the same as chromosome instruction or it will not work.**
+If you want to use this method to set up every gene in your chromosome, then the ga.chromosome_length
+must be set to the same size as the instructions you give in your function.
 
-#### With functions
+### With functions
 Chromosomes can be created using functions quite easily.
 ```python
 import EasyGA
@@ -107,7 +123,7 @@ ga.eveolve()
 
 ga.population.print_all()
 ```
-#### With lambdas
+### With lambdas
 If the user is familiar with lambdas, they may also be used.
 ```python
 import EasyGA
@@ -131,7 +147,7 @@ ga.eveolve()
 ga.population.print_all()
 ```
 
-#### Output
+### Output
 ```bash
 Current population:
 Chromosome - 0 [85][7.632493478662621][down] / Fitness = None
