@@ -1,10 +1,10 @@
 All the changeable attributes belong to the class "Attributes" under "termination_point". Here you can learn about all the different ways you can change the setup configuration of EasyGA. 
 
-* [Attributes]()
-  * [Initialization Variables]()
-  * [Selection Variables]()
-  * [Termination Variables]()
-  * [Mutation Variables]()
+* [Attributes](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#attributes)
+  * [Initialization Variables](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#initialization-variables)
+  * [Selection Variables](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#selection-variables)
+  * [Termination Variables](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#termination-variables)
+  * [Mutation Variables](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#mutation-variables)
 * [Gene Chromosome Setup](https://github.com/danielwilczak101/EasyGA/wiki/Setup-Parameters#gene-chromosome-setup)
   * [Set all genes with one function](https://github.com/danielwilczak101/EasyGA/wiki/Setup-Parameters#set-all-genes-with-one-function) 
   * [Set every gene differently](https://github.com/danielwilczak101/EasyGA/wiki/Setup-Parameters#set-every-gene-differently)
