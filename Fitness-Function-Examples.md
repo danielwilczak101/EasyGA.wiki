@@ -22,7 +22,20 @@ def is_it_5(chromosome):
                 
         return fitness
 ```
-Is it 5 - Output
+Full Example:
+```py
+# Create the Genetic algorithm
+ga = EasyGA.GA()
+
+ga.gene_impl = lambda: random.randint(0, 10)
+
+ga.evolve()
+
+print(f"Current Generation: {ga.current_generation}")
+ga.population.print_all()
+```
+
+Output
 ```bash
 Current population:
 Chromosome - 0 [5][4][10][7][7][6][9][6][4][5] / Fitness = 2
