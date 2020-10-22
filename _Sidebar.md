@@ -2,7 +2,7 @@
   * [Getting Started Guide](https://github.com/danielwilczak101/EasyGA/wiki/Getting-Started-Guide)
   * [Setup And Attributes](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes)
     * [Attributes](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#attributes)
-    * [Gene / Chromosome Setup](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#gene--chromosome-setup)
+    * [Gene / Chromosome](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#gene--chromosome-setup)
     * [Fitness Function](https://github.com/danielwilczak101/EasyGA/wiki/Setup-Parameters#Fitness-Function)
   * [Fitness Function Examples](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Roadmap)
   * [Optimization Methods - Uses](https://github.com/danielwilczak101/EasyGA/wiki/Using-Built-In-GA-Optimization-Methods)
