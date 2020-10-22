@@ -11,7 +11,7 @@
   * [Parent Selection](https://github.com/danielwilczak101/EasyGA/wiki/Parent-Selection)
   * [Crossover](*)
   * [Mutation](*)
-  * [Survivor Selection](*)
+  * [Survivor Selection](https://github.com/danielwilczak101/EasyGA/wiki/Survivor-Selection)
   * [Termination Point](https://github.com/danielwilczak101/EasyGA/wiki/Termination-Point)
 * [Optimization Methods - Code](https://github.com/danielwilczak101/EasyGA/wiki/Code-for-GA-Optimization)
 * [Full Examples](https://github.com/danielwilczak101/EasyGA/wiki/Full-Examples)
