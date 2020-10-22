@@ -5,7 +5,6 @@
   * [Gene / Chromosome](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#gene--chromosome-setup)
   * [Fitness Function](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#fitness-function)
   * [Implementation structure](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#implementation-structure)
-* [Fitness Function Examples](https://github.com/danielwilczak101/EasyGA/wiki/Fitness-Function-Examples)
 ### Optimization Methods
   * [Initialization](https://github.com/danielwilczak101/EasyGA/wiki/Initialization)
   * [Parent Selection](https://github.com/danielwilczak101/EasyGA/wiki/Parent-Selection)
@@ -14,4 +13,5 @@
   * [Survivor Selection](https://github.com/danielwilczak101/EasyGA/wiki/Survivor-Selection)
   * [Termination Point](https://github.com/danielwilczak101/EasyGA/wiki/Termination-Point)
 ### Examples
+* [Fitness Function Examples](https://github.com/danielwilczak101/EasyGA/wiki/Fitness-Function-Examples)
 * [Full Examples](https://github.com/danielwilczak101/EasyGA/wiki/Full-Examples)
