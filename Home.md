@@ -3,7 +3,6 @@
 # What is EasyGA
 EasyGA is a python package designed to provide an easy-to-use Genetic Algorithm. The package is designed to work right out of the box, while also allowing the user to customize features as they see fit. 
 
-
 ### [Getting Started Guide](https://github.com/danielwilczak101/EasyGA/wiki/Getting-Started-Guide)
 Here you can learn all about the basics of getting started with EasyGA.
 * [Downloading Python](https://github.com/danielwilczak101/EasyGA/wiki/Getting-Started-Guide#Downloading-Python)
@@ -13,17 +12,6 @@ Here you can learn all about the basics of getting started with EasyGA.
 
 ### [Setup and Attributes](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes)
 Here you can learn about all the different ways you can change the setup configuration of EasyGA.
-* [Attributes](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#attributes)
-  * [Initialization Variables](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#initialization-variables)
-  * [Selection Variables](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#selection-variables)
-  * [Termination Variable](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#termination-variables)
-  * [Mutation Variables](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#mutation-variables)
-* [Gene, Chromosome Setup](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#gene--chromosome-setup)
-  * [Setting up Genes with Same Data Type/Range](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#set-all-genes-with-the-same-data-typerange)
-  * [Setting up Genes with Different Data Type/Range](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#set-all-genes-with-different-data-typesranges)
-    * [With Functions](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#with-functions)
-    * [With Lambdas](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#with-lambdas)
-* [Fitness Function](https://github.com/danielwilczak101/EasyGA/wiki/Setup-Parameters#Fitness-Function)
 
 ### [How to use the Built In Optimization Methods](https://github.com/danielwilczak101/EasyGA/wiki/Using-Built-In-GA-Optimization-Methods)
 References for Built In Optimization methods for use in your genetic algorithm, and information for how to build your own. 
