@@ -12,6 +12,7 @@ All the changeable attributes belong to the class "Attributes" under "terminatio
   * [Set all genes with one function](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#set-all-genes-with-the-same-data-typerange) 
   * [Set every gene differently](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#set-all-genes-with-different-data-typesranges)
 * [Fitness Function](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#fitness-function)
+  * [Target Fitness Type](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#target-fitness-type)
 
 # Attributes
 ## Initialization Variables
@@ -176,5 +177,22 @@ Then set the ga.fitness_impl to your function:
 ga.fitness_impl = user_def_fitness
 ```
 
+### Target Fitness Type
+EasyGA can either minimize or maximize the fitness depending on the target fitness type.
 
+If the fitness is to be minimized, then set it using any of the following:
+
+```python
+ga.target_fitness_type = 'min'
+ga.target_fitness_type = 'minimise'
+ga.target_fitness_type = 'minimize'
+```
+
+If the fitness is to be maximized, which is also the default setting, then use any of the following:
+
+```python
+ga.target_fitness_type = 'max'
+ga.target_fitness_type = 'maximise'
+ga.target_fitness_type = 'maximize'
+```
 
