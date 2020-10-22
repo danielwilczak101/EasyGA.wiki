@@ -31,8 +31,10 @@ import EasyGA
 # Create the Genetic algorithm
 ga = EasyGA.GA()
 
+# Evolve the genetic algorithm
 ga.evolve()
 
+# Print your default genetic algorithm
 print(f"Current Generation: {ga.current_generation}")
 ga.population.print_all()
 
