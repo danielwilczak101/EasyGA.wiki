@@ -1,5 +1,6 @@
 
 ## [Home](https://github.com/danielwilczak101/EasyGA/wiki)
+### EasyGA
 * [Getting Started Guide](https://github.com/danielwilczak101/EasyGA/wiki/Getting-Started-Guide)
 * [Setup And Attributes](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes)
   * [Attributes](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#attributes)
