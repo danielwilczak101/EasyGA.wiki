@@ -17,11 +17,7 @@ All the changeable attributes belong to the class "Attributes" under "terminatio
 # Attributes
 ## Initialization Variables
 <img src="https://github.com/danielwilczak101/EasyGA/blob/master/images/initilization_attributes.jpg" width="900px">
-There are 4 variables that control the initialization of the GA. For example of how to use chromosome or gene implantation look at the
-
- [gene/chromosome Setup](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#gene--chromosome-setup) .
-
-[A full list can be found here](https://www.w3schools.com/python/module_random.asp)
+There are 4 variables that control the initialization of the GA. For example of how to use chromosome or gene implantation look at the [gene/chromosome setup](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#gene--chromosome-setup) .
 
 ```Python
 ga.chromosome_length   = 10           # Number of genes per chromosome
