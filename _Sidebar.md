@@ -4,6 +4,7 @@
   * [Attributes](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#attributes)
   * [Gene / Chromosome](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#gene--chromosome-setup)
   * [Fitness Function](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#fitness-function)
+  * [Implementation structure](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#implementation-structure)
 * [Fitness Function Examples](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Roadmap)
 * [Optimization Methods - Uses](https://github.com/danielwilczak101/EasyGA/wiki/Using-Built-In-GA-Optimization-Methods)
 * [Optimization Methods - Code](https://github.com/danielwilczak101/EasyGA/wiki/Code-for-GA-Optimization)
