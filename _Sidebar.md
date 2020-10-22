@@ -12,6 +12,6 @@
   * [Crossover](*)
   * [Mutation](*)
   * [Survivor Selection](*)
-  * [Termination Point](*)
+  * [Termination Point](https://github.com/danielwilczak101/EasyGA/wiki/Termination-Point)
 * [Optimization Methods - Code](https://github.com/danielwilczak101/EasyGA/wiki/Code-for-GA-Optimization)
 * [Full Examples](https://github.com/danielwilczak101/EasyGA/wiki/Full-Examples)
