@@ -18,6 +18,7 @@ All the changeable attributes belong to the class "Attributes" under "terminatio
 ## Initialization Variables
 <img src="https://github.com/danielwilczak101/EasyGA/blob/master/images/initilization_attributes.jpg" width="900px">
 There are 4 variables that control the initialization of the GA.
+
 ```Python
 ga.chromosome_length   = 10           # Number of genes per chromosome
 ga.population_size     = 10           # Number of chromosomes per gene
