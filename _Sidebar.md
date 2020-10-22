@@ -7,5 +7,6 @@
   * [Implementation structure](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#implementation-structure)
 * [Fitness Function Examples](https://github.com/danielwilczak101/EasyGA/wiki/Fitness-Function-Examples)
 * [Optimization Methods - Uses](https://github.com/danielwilczak101/EasyGA/wiki/Using-Built-In-GA-Optimization-Methods)
+  * [Initialization](https://github.com/danielwilczak101/EasyGA/wiki/Initialization)
 * [Optimization Methods - Code](https://github.com/danielwilczak101/EasyGA/wiki/Code-for-GA-Optimization)
 * [Full Examples](https://github.com/danielwilczak101/EasyGA/wiki/Full-Examples)
