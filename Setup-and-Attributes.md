@@ -16,15 +16,14 @@ All the changeable attributes belong to the class "Attributes" under "terminatio
 
 # Attributes
 ## Initialization Variables
+
+
 There are 7 variables that control the initialization of the GA.
 ```Python
 ga.chromosome_length   = 10           # Number of genes per chromosome
 ga.population_size     = 10           # Number of chromosomes per gene
 ga.chromosome_impl     = None         # Used if each gene contains different data types or ranges
 ga.gene_impl           = lambda: random.randint(1, 10)  # Each gene contains the same data types and range
-ga.population          = None         # Starting population variable
-ga.target_fitness_type = 'maximum'    # Whether the ga should maximize or minimize the fitness
-ga.update_fitness      = True         # boolean for whether the ga should update the fitness
 ```
 
 ## Selection Variables
@@ -42,6 +41,7 @@ ga.current_generation = 0    # Number that represents the current generation
 ga.current_fitness    = 0    # Number that represents the current fitness
 ga.generation_goal    = 15   # Number of generations the GA will run to before terminating
 ga.fitness_goal       = 9    # Target fitness the GA will run to before terminating
+ga.target_fitness_type = 'maximum'    # Whether the ga should maximize or minimize the fitness
 ```
 
 ## Mutation Variables
@@ -49,6 +49,14 @@ There is 1 variable that affects the mutation process.
 ```Python
 ga.mutation_rate = 0.10      # Ratio of genes that will be mutated each generation
 ```
+
+## Misc Variables
+These attributes don't fall under any category but allow fro some functionality inside of EasyGA
+```Python
+ga.update_fitness      = True         # boolean for whether the ga should update the fitness
+ga.population          = None         # Starting population variable
+```
+
 # Implementation Structure
 ## Setup Structure
 
