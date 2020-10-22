@@ -45,7 +45,7 @@ Fitness function
 ga.fitness_function_impl = lambda chromosome: sum(gene.get_value() for gene in chromosome.get_gene_list())
 ```
 Full Example
-```
+```py
 # Create 25 chromosomes each with 10 genes
 ga.population_size = 25
 ga.chromosome_length = 10
