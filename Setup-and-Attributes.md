@@ -1,19 +1,5 @@
 All the changeable attributes belong to the class "Attributes" under "termination_point". Here you can learn about all the different ways you can change the setup configuration of EasyGA. 
 
-* [Attributes](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#attributes)
-  * [Initialization Variables](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#initialization-variables)
-  * [Selection Variables](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#selection-variables)
-  * [Termination Variables](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#termination-variables)
-  * [Mutation Variables](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#mutation-variables)
-* [Implementation Structure](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#implementation-structure)
-  * [Setup Structure](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#setup-structure)
-  * [Genetic Algorithm Structure](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#genetic-algorithm-structure)
-* [Gene / Chromosome Setup](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#gene--chromosome-setup)
-  * [Set all genes with one function](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#set-all-genes-with-the-same-data-typerange) 
-  * [Set every gene differently](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#set-all-genes-with-different-data-typesranges)
-* [Fitness Function](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#fitness-function)
-  * [Target Fitness Type](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#target-fitness-type)
-
 # Attributes
 ## Initialization Variables
 <img src="https://github.com/danielwilczak101/EasyGA/blob/master/images/initilization_attributes.jpg" width="900px">
