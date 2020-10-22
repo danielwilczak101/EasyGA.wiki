@@ -1,4 +1,4 @@
-### Initialization
+## Initialization
 This is the method that the initial population is made from.
 
 ```python
@@ -20,3 +20,6 @@ self.initialization_impl = EasyGA.Initialization_Methods.random_initialization
 # Run Everything
 ga.evolve()
 ```
+
+## Build your own
+Explain how to build your own functions here.
