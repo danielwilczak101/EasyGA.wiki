@@ -31,7 +31,7 @@ ga.gene_impl           = lambda: random.randint(1, 10)  # Each gene contains the
 There are 3 variables that affect the selection process.
 ```Python
 ga.parent_ratio          = 0.1   # Ratio of chromosomes to be selected (1.0 = 1 parent for every chromosome in pop.)
-ga.selection_probability = 0.75  # Probability that a selected chromosome will be added to the next generation
+ga.selection_probability = 0.75  # Probability that the best selected chromosome will be selected as a parent
 ga.tournament_size_ratio = 0.1   # Ratio of chromosomes that will be selected for tournament_selection
 ```
 
@@ -129,7 +129,7 @@ def user_chromosome_function():
 # same way.
 ga.chromosome_impl = user_chromosome_function
 
-ga.eveolve()
+ga.evolve()
 
 ga.population.print_all()
 ```
