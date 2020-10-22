@@ -1,4 +1,4 @@
-# Parent Selection
+## Parent Selection
 Parent selection chooses the best chromosomes to move on to the next generation.
 
 ```python
@@ -64,3 +64,5 @@ ga.evolve()
 ga.population.print_all()
 ```
 
+## Build your own
+Explain how to build your own functions here.
