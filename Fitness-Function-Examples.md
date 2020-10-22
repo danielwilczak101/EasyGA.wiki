@@ -37,13 +37,12 @@ ga.population.print_all()
 
 Output
 ```bash
+Current Generation: 15
 Current population:
-Chromosome - 0 [5][4][10][7][7][6][9][6][4][5] / Fitness = 2
-Chromosome - 1 [5][4][10][7][7][6][7][6][4][5] / Fitness = 2
-Chromosome - 2 [5][4][10][7][7][6][9][6][4][5] / Fitness = 2
-Chromosome - 3 [5][4][10][7][7][6][9][6][4][5] / Fitness = 2
-Chromosome - 4 [5][4][10][7][7][6][9][6][4][5] / Fitness = 2
-Chromosome - 5 [5][4][10][7][7][6][9][6][4][5] / Fitness = 2
+Chromosome - 0 [10][5][9][5][5][3][9][4][5][3] / Fitness = 4
+Chromosome - 1 [10][5][9][5][5][3][9][4][5][3] / Fitness = 4
+Chromosome - 2 [10][5][9][5][5][3][9][9][5][3] / Fitness = 4
+Chromosome - 3 [10][5][9][5][5][3][9][4][5][3] / Fitness = 4
 ```
 
 
