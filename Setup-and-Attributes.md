@@ -57,11 +57,6 @@ ga.update_fitness      = True         # boolean for whether the ga should update
 ga.population          = None         # Starting population variable
 ```
 
-# Implementation Structure
-## Setup Structure
-
-## Genetic Algorithm Structure
-
 # Gene / Chromosome Setup
 
 ## Set all genes with the same data type/range 
@@ -204,3 +199,7 @@ ga.target_fitness_type = 'maximise'
 ga.target_fitness_type = 'maximize'
 ```
 
+# Implementation Structure
+## Setup Structure
+
+## Genetic Algorithm Structure
