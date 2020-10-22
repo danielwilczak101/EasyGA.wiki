@@ -22,7 +22,7 @@ def is_it_5(chromosome):
                 
         return fitness
 ```
-#### Output
+Is it 5 - Output
 ```bash
 Current population:
 Chromosome - 0 [5][4][10][7][7][6][9][6][4][5] / Fitness = 2
