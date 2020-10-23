@@ -1,4 +1,4 @@
-All the changeable attributes belong to the class "Attributes" under "termination_point". Here you can learn about all the different ways you can change the setup configuration of EasyGA. 
+Here you can learn about all the different ways you can change the setup configuration of EasyGA. 
 
 # Attributes
 ## Initialization Variables
