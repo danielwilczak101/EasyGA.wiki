@@ -6,7 +6,7 @@
   * [Attributes](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#attributes)
   * [Gene / Chromosome](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#gene--chromosome-setup)
   * [Fitness Function](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#fitness-function)
-  * [Run Options](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#implementation-structure)
+  * [Ways to Run](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#implementation-structure)
 ### Optimization Methods
   * [Initialization](https://github.com/danielwilczak101/EasyGA/wiki/Initialization)
   * [Parent Selection](https://github.com/danielwilczak101/EasyGA/wiki/Parent-Selection)
