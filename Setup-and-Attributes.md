@@ -16,7 +16,7 @@ ga.gene_impl           = lambda: random.randint(1, 10)  # Each gene contains the
 ## Selection Variables
 There are 3 variables that affect the selection process.
 ```Python
-ga.parent_ratio          = 0.1   # Ratio of chromosomes to be selected (1.0 = 1 parent for every chromosome in pop.)
+ga.parent_ratio          = 0.1   # Ratio of chromosomes selected (1.0 = 1 parent for every chromosome in pop.)
 ga.selection_probability = 0.75  # Probability that the best selected chromosome will be selected as a parent
 ga.tournament_size_ratio = 0.1   # Ratio of chromosomes that will be selected for tournament_selection
 ```
