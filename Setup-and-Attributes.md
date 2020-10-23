@@ -199,7 +199,7 @@ import EasyGA
 ga = EasyGA.GA()
 
 while ga.active():
-    # Evolve only a sectian number of generations
+    # Evolve only a certain number of generations
     ga.evolve_generation(5)
     # Print the current generation
     ga.print_generation()
