@@ -263,4 +263,3 @@ ga.print_generation()  # Print the current generation
 ga.print_best()        # Print the best chromosome in the population
 ga.print_population()  # Print the current population
 ```
-```
