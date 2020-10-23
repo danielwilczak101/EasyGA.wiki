@@ -186,7 +186,7 @@ ga.target_fitness_type = 'maximise'
 ga.target_fitness_type = 'maximize'
 ```
 
-# Implementation Structure
-## Setup Structure
+# Ways to Run your Genetic Algorithm
+## Evolve()
 
-## Genetic Algorithm Structure
+## while ga.active():
