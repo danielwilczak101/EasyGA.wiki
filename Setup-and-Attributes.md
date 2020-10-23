@@ -190,3 +190,38 @@ ga.target_fitness_type = 'maximize'
 ## Evolve()
 
 ## while ga.active():
+While ga.active() allows a user to not run the entire genetic algorithm at once but step by step and print or change anything within the termination window.
+
+```Python
+import EasyGA
+
+# Create the Genetic algorithm
+ga = EasyGA.GA()
+
+while ga.active():
+    # Evolve only a sectian number of generations
+    ga.evolve_generation(5)
+    # Print the current generation
+    ga.print_generation()
+    # Print the best chromosome from that generations population
+    ga.print_best()
+    # If you want to show each population
+    #ga.print_population()
+    # To divide the print to make it easier to look at
+    print('-'*75)
+```
+#### Output
+```bash
+Current Generation 	: 5
+Best Chromosome 	: [7][6][5][1][7][5][2][5][7][7]
+Best Fitness    	: 3
+---------------------------------------------------------------------------
+Current Generation 	: 10
+Best Chromosome 	: [7][6][5][1][7][5][2][5][2][7]
+Best Fitness    	: 3
+---------------------------------------------------------------------------
+Current Generation 	: 15
+Best Chromosome 	: [7][6][5][2][7][5][2][5][7][5]
+Best Fitness    	: 4
+---------------------------------------------------------------------------
+```
