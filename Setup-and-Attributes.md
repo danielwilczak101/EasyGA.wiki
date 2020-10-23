@@ -203,7 +203,7 @@ ga.print_generation()
 ga.print_population()
 ```
 #### Output
-```
+```bash
 Current Generation      : 15
 Current population:
 Chromosome - 0 [7][4][4][5][3][5][5][8][3][7] / Fitness = 3
