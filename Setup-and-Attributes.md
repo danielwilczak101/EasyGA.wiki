@@ -187,7 +187,36 @@ ga.target_fitness_type = 'maximize'
 ```
 
 # Ways to Run your Genetic Algorithm
-## Evolve()
+## ga.evolve()
+ga.evolve is the the easiest method to run the full genetic algorithm from start to the termination point. Of course this example only runs the default GA attributes so if you want to change them check out the [attributes section](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#attributes).
+```Python
+import EasyGA
+
+# Create the Genetic algorithm
+ga = EasyGA.GA()
+
+# Evolve the whole genetic algorithm until termination has been reached
+ga.evolve()
+
+# Print out the current generation and the population
+ga.print_generation()
+ga.print_population()
+```
+#### Output
+```
+Current Generation      : 15
+Current population:
+Chromosome - 0 [7][4][4][5][3][5][5][8][3][7] / Fitness = 3
+Chromosome - 1 [7][4][4][5][3][5][5][8][3][7] / Fitness = 3
+Chromosome - 2 [7][4][4][5][3][5][5][8][3][7] / Fitness = 3
+Chromosome - 3 [7][4][4][5][3][5][5][8][3][7] / Fitness = 3
+Chromosome - 4 [7][2][4][5][3][5][5][8][3][7] / Fitness = 3
+Chromosome - 5 [7][2][4][5][3][5][5][8][3][7] / Fitness = 3
+Chromosome - 6 [5][8][8][6][10][10][5][7][2][7] / Fitness = 2
+Chromosome - 7 [5][8][8][6][10][10][5][7][2][7] / Fitness = 2
+Chromosome - 8 [5][8][8][6][10][10][5][7][2][7] / Fitness = 2
+Chromosome - 9 [7][2][8][10][3][5][5][8][1][7] / Fitness = 2
+```
 
 ## while ga.active():
 While ga.active() allows a user to not run the entire genetic algorithm at once but step by step and print or change anything within the termination window.
