@@ -35,8 +35,8 @@ ga = EasyGA.GA()
 ga.evolve()
 
 # Print your default genetic algorithm
-print(f"Current Generation: {ga.current_generation}")
-ga.population.print_all()
+ga.print_generation()
+ga.print_population()
 
 ```
 
