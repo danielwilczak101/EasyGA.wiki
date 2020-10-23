@@ -10,7 +10,6 @@
   * [Ways to Print](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#ways-to-print)
 ### Optimization Methods
   * [Overview](https://github.com/danielwilczak101/EasyGA/wiki/Initialization)
-  <br/>
   * [Initialization](https://github.com/danielwilczak101/EasyGA/wiki/Initialization)
   * [Parent Selection](https://github.com/danielwilczak101/EasyGA/wiki/Parent-Selection)
   * [Crossover](*)
