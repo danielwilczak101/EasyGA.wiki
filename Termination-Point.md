@@ -57,5 +57,8 @@ def fitness_based(ga):
         return status
 ```
 
+### Maximize Fitness
+### Minimize Fitness
+
 ## Build your own
 Explain how to build your own functions here.
