@@ -13,7 +13,7 @@ Here you can learn all about the basics of getting started with EasyGA.
 ### [Setup and Attributes](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes)
 Here you can learn about all the different ways you can change the setup configuration of EasyGA.
 
-### [How to use the Built In Optimization Methods](https://github.com/danielwilczak101/EasyGA/wiki/Using-Built-In-GA-Optimization-Methods)
+### [How to use the Built In Methods](https://github.com/danielwilczak101/EasyGA/wiki/Using-Built-In-GA-Optimization-Methods)
 References for Built In Optimization methods for use in your genetic algorithm, and information for how to build your own. 
 
 #### Getting involved
