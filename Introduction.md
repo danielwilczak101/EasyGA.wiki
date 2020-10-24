@@ -1,0 +1,1 @@
+Here is an introduction to the the built in functions and how they work.
