@@ -9,7 +9,7 @@
   * [Ways to Run](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#ways-to-run-your-genetic-algorithm)
   * [Ways to Print](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#ways-to-print)
 ### Built-in Methods
-  * [Introduction](https://github.com/danielwilczak101/EasyGA/wiki/Introduction)
+  * [Introduction](https://github.com/danielwilczak101/EasyGA/wiki/Built-in-Introduction)
   * [Initialization](https://github.com/danielwilczak101/EasyGA/wiki/Initialization)
   * [Parent Selection](https://github.com/danielwilczak101/EasyGA/wiki/Parent-Selection)
   * [Crossover](*)
