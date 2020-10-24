@@ -12,6 +12,7 @@ ga.population_size     = 10           # Number of chromosomes per gene
 ga.chromosome_impl     = None         # Used if each gene contains different data types or ranges
 ga.gene_impl           = lambda: random.randint(1, 10)  # Each gene contains the same data types and range
 ```
+A user can only use ga.chromosome_impl or ga.gene_impl. Using both at the same time will not work.
 
 ## Selection Variables
 There are 3 variables that affect the selection process.
