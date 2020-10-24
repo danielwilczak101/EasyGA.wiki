@@ -13,7 +13,7 @@
   * [Initialization](https://github.com/danielwilczak101/EasyGA/wiki/Initialization)
   * [Parent Selection](https://github.com/danielwilczak101/EasyGA/wiki/Parent-Selection)
   * [Crossover](https://github.com/danielwilczak101/EasyGA/wiki/Crossover)
-  * [Mutation](*)
+  * [Mutation](https://github.com/danielwilczak101/EasyGA/wiki/Mutation)
   * [Survivor Selection](https://github.com/danielwilczak101/EasyGA/wiki/Survivor-Selection)
   * [Termination Point](https://github.com/danielwilczak101/EasyGA/wiki/Termination-Point)
 ### Examples
