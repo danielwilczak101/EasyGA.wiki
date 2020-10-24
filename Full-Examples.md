@@ -1,2 +1,2 @@
-Here you can see examples of creators using EasyGA
+Here you can see examples of creators using EasyGA.
 
