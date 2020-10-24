@@ -8,8 +8,8 @@
   * [Fitness Function](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#fitness-function)
   * [Ways to Run](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#ways-to-run-your-genetic-algorithm)
   * [Ways to Print](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#ways-to-print)
-### Optimization Methods
-  * [Overview](https://github.com/danielwilczak101/EasyGA/wiki/Overview)
+### Builtin Methods
+  * [Introduction](https://github.com/danielwilczak101/EasyGA/wiki/Overview)
   * [Initialization](https://github.com/danielwilczak101/EasyGA/wiki/Initialization)
   * [Parent Selection](https://github.com/danielwilczak101/EasyGA/wiki/Parent-Selection)
   * [Crossover](*)
