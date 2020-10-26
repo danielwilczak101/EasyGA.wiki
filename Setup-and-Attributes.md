@@ -69,7 +69,8 @@ ga.gene_impl = lambda: random.randint(1, 10)
 
 ga.evolve()
 
-ga.population.print_all()
+# Print out the current population
+ga.print_population()
 ```
 ### Output
 
@@ -122,7 +123,8 @@ ga.chromosome_impl = user_chromosome_function
 
 ga.evolve()
 
-ga.population.print_all()
+# Print out the current population
+ga.print_population()
 ```
 ### With lambdas
 If the user is familiar with lambdas, they may also be used.
