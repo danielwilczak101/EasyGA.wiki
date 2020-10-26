@@ -151,12 +151,13 @@ ga.population.print_all()
 
 ### Output
 ```bash
+Current Generation 	: 15
 Current population:
-Chromosome - 0 [85][7.632493478662621][down] / Fitness = None
-Chromosome - 1 [8][9.905464668334629][up] / Fitness = None
-Chromosome - 2 [81][8.435680849828561][down] / Fitness = None
-Chromosome - 3 [38][9.202502253247028][up] / Fitness = None
-Chromosome - 4 [84][9.879736238497566][up] / Fitness = None
+Chromosome - 0 [67][7.361292809106457][down] / Fitness = 0
+Chromosome - 1 [67][7.361292809106457][down] / Fitness = 0
+Chromosome - 2 [67][7.361292809106457][down] / Fitness = 0
+Chromosome - 3 [67][7.361292809106457][down] / Fitness = 0
+Chromosome - 4 [67][7.361292809106457][down] / Fitness = 0
 ```
 
 
