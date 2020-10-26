@@ -146,14 +146,12 @@ ga.chromosome_impl = lambda: [
 
 ga.evolve()
 
-# Print out the current generation and the population
-ga.print_generation()
+# Print out the current population
 ga.print_population()
 ```
 
 ### Output
 ```bash
-Current Generation 	: 15
 Current population:
 Chromosome - 0 [67][7.361292809106457][down] / Fitness = 0
 Chromosome - 1 [67][7.361292809106457][down] / Fitness = 0
