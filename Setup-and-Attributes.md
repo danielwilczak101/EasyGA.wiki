@@ -11,7 +11,7 @@ There are 4 variables that control the initialization of the GA.
 ga.chromosome_length   = 10           # Number of genes per chromosome
 ga.population_size     = 10           # Number of chromosomes per gene
 ```
-To create the genes inside of a chromosome use the ga.chromosome_impl and ga.gene_impl. For examples of how to use chromosome or gene implantation look at the gene/chromosome setup.  [Link](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#gene--chromosome-setup). 
+To create the genes inside of a chromosome use the ga.chromosome_impl and ga.gene_impl. For examples of how to use chromosome or gene implementation look at the gene/chromosome setup.  [Link](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#gene--chromosome-setup). 
 ```Python
 ga.chromosome_impl     = None         # Used if each gene contains different data types or ranges
 ga.gene_impl           = lambda: random.randint(1, 10)  # Each gene contains the same data types and range
