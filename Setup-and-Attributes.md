@@ -91,7 +91,7 @@ ga.gene_impl = lambda: random.choice(["up","down","left","right"]) # Picking ran
 ```
 
 ## ga.chromosome_impl:
-To set every gene with a different functions then using ga.chromosome_impl will solve this problem. 
+To set every gene with different functions then using ga.chromosome_impl will solve this problem. 
 <img src="https://github.com/danielwilczak101/EasyGA/blob/master/images/chromosome_impl.jpg" width="900px">
 One thing to specify is that **the chromosome_length must be the same as chromosome instruction or it will not work.**
 
