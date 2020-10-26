@@ -50,11 +50,10 @@ ga.population          = None         # Starting population variable
 ```
 
 # Gene / Chromosome Setup
+Here you can find how to set the genes using either ga.gene_impl or ga.chromosome_impl
 
-## Set all genes with the same data type/range 
-
-Here is an example that all genes are random integers between 1,10. 
-
+## ga.gene_impl
+The use of ga.gene_impl is if you want to set all the genes with one function. Here is an example that all genes with random integers between 1,10. 
 ```python
 import EasyGA
 import random
@@ -83,7 +82,7 @@ Chromosome - 3 [10][10][5][5][2] / Fitness = None
 Chromosome - 4 [2][8][2][3][1] / Fitness = None
 ```
 
-Using the random.randint function that is built into the random library that comes installed with EasyGA. There is a lot of different types of functions but here are some commonly used functions. [A full list can be found here](https://www.w3schools.com/python/module_random.asp).
+Using the random.randint function is built into the standard python library. EasyGA can accept any type of function. There is a lot of different types of functions but here are some commonly used functions. [A full list can be found here](https://www.w3schools.com/python/module_random.asp).
 
 ```Python
 ga.gene_impl = lambda: random.randint(1, 10) # For random integers
@@ -91,10 +90,10 @@ ga.gene_impl = lambda: random.uniform(1, 10) # For random floats
 ga.gene_impl = lambda: random.choice(["up","down","left","right"]) # Picking randomly from list
 ```
 
-## Set all genes with different data types/ranges
-One thing to specify is that **the chromosome_length must be the same as chromosome instruction or it will not work.**
-If you want to use this method to set up every gene in your chromosome, then the ga.chromosome_length
-must be set to the same size as the instructions you give in your function.
+## ga.chromosome_impl:
+<img src="https://github.com/danielwilczak101/EasyGA/blob/master/images/chromosome_impl.jpg" width="900px">
+To set every gene with a different functions then using ga.chromosome_impl will solve this problem .One thing to specify is that **the chromosome_length must be the same as chromosome instruction or it will not work.**
+
 
 ### With functions
 Chromosomes can be created using functions quite easily.
@@ -270,14 +269,4 @@ Functions that allow you to print the different parts of the population, chromos
 ga.print_generation()  # Print the current generation
 ga.print_best()        # Print the best chromosome in the population
 ga.print_population()  # Print the current population
-```
-
-```Python
-ga.chromosome_impl = lambda: [
-    random.choice(hats),
-    random.choice(skins),
-    random.choice(pets)
-]
-
-ga.chromosome_length = 3
 ```
