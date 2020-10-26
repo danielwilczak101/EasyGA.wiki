@@ -279,5 +279,5 @@ ga.print_population()  # Print the current population
 
 ```Python
 ga.gene_impl = lambda: random.choice([red,blue,orange,green])
-chromosome_length = 3
+ga.chromosome_length = 3
 ```
