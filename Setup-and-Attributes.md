@@ -95,7 +95,32 @@ To set every gene with a different functions then using ga.chromosome_impl will 
 <img src="https://github.com/danielwilczak101/EasyGA/blob/master/images/chromosome_impl.jpg" width="900px">
 One thing to specify is that **the chromosome_length must be the same as chromosome instruction or it will not work.**
 
-### With functions
+#### Using lambdas
+If the user is familiar with lambdas, they may also be used.
+```python
+import EasyGA
+import random
+# Create the Genetic algorithm
+ga = EasyGA.GA()
+
+ga.chromosome_length = 3
+
+# If the user wants to construct whole chromosomes
+# simultaneously, or not all genes are created the
+# same way.
+ga.chromosome_impl = lambda: [
+    random.randrange(1,100),
+    random.uniform(10,5),
+    random.choice(["up","down"])
+]
+
+ga.evolve()
+
+# Print out the current population
+ga.print_population()
+```
+
+#### Using functions
 Chromosomes can be created using functions quite easily.
 ```python
 import EasyGA
@@ -125,30 +150,7 @@ ga.evolve()
 # Print out the current population
 ga.print_population()
 ```
-### With lambdas
-If the user is familiar with lambdas, they may also be used.
-```python
-import EasyGA
-import random
-# Create the Genetic algorithm
-ga = EasyGA.GA()
 
-ga.chromosome_length = 3
-
-# If the user wants to construct whole chromosomes
-# simultaneously, or not all genes are created the
-# same way.
-ga.chromosome_impl = lambda: [
-    random.randrange(1,100),
-    random.uniform(10,5),
-    random.choice(["up","down"])
-]
-
-ga.evolve()
-
-# Print out the current population
-ga.print_population()
-```
 
 ### Output
 ```bash
@@ -161,7 +163,7 @@ Chromosome - 4 [67][7.361292809106457][down] / Fitness = 0
 ```
 
 
-## Fitness Function
+# Fitness Function
 You can easily change the fitness function to any function you want, just define a user function:
 
 ```python
