@@ -144,9 +144,11 @@ ga.chromosome_impl = lambda: [
     random.choice(["up","down"])
 ]
 
-ga.eveolve()
+ga.evolve()
 
-ga.population.print_all()
+# Print out the current generation and the population
+ga.print_generation()
+ga.print_population()
 ```
 
 ### Output
