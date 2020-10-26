@@ -2,16 +2,21 @@ Here you can learn about all the different ways you can change the setup configu
 
 # Attributes
 ## Initialization Variables
-<img src="https://github.com/danielwilczak101/EasyGA/blob/master/images/initilization_attributes.jpg" width="900px">
 
-There are 4 variables that control the initialization of the GA. For example of how to use chromosome or gene implantation look at the gene/chromosome setup.  [Link](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#gene--chromosome-setup).  
+There are 4 variables that control the initialization of the GA.
+
+<img src="https://github.com/danielwilczak101/EasyGA/blob/master/images/c_length_p_size.jpg" width="900px">
 
 ```Python
 ga.chromosome_length   = 10           # Number of genes per chromosome
 ga.population_size     = 10           # Number of chromosomes per gene
+```
+To create the gene inside of a chromosome use the ga.chromosome_impl and ga.gene_impl. For examples of how to use chromosome or gene implantation look at the gene/chromosome setup.  [Link](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#gene--chromosome-setup). 
+```Python
 ga.chromosome_impl     = None         # Used if each gene contains different data types or ranges
 ga.gene_impl           = lambda: random.randint(1, 10)  # Each gene contains the same data types and range
 ```
+
 A user can only use ga.chromosome_impl or ga.gene_impl. Using both at the same time will not work.
 
 ## Selection Variables
