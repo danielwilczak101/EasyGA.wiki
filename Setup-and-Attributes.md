@@ -171,7 +171,7 @@ Chromosome - 5 [93][5.68751532740186][down] / Fitness = 0
 
 
 # Fitness Function
-You can easily change the fitness function to any function you want, just define a user function:
+You can easily change the fitness function to any function you want. A list of example fitness functions can be found [here](https://github.com/danielwilczak101/EasyGA/wiki/Fitness-Function-Examples). To define a user function:
 
 ```python
 def user_def_fitness(chromosome):
