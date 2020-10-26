@@ -55,7 +55,7 @@ Here you can find how to set the genes using either ga.gene_impl or ga.chromosom
 ## ga.gene_impl
 The use of ga.gene_impl is if you want to set all the genes with one function. 
 
-<img src="https://github.com/danielwilczak101/EasyGA/blob/master/images/c_length_p_size.jpg" width="900px">
+<img src="https://github.com/danielwilczak101/EasyGA/blob/master/images/gene_impl.jpg" width="900px">
 
 Here is an example that all genes with random integers between 1,10. 
 ```python
@@ -275,9 +275,4 @@ Functions that allow you to print the different parts of the population, chromos
 ga.print_generation()  # Print the current generation
 ga.print_best()        # Print the best chromosome in the population
 ga.print_population()  # Print the current population
-```
-
-```Python
-ga.gene_impl = lambda: random.choice([red,blue,orange,green])
-ga.chromosome_length = 3
 ```
