@@ -108,6 +108,7 @@ import random
 ga = EasyGA.GA()
 
 ga.chromosome_length = 3
+ga.generation_goal = 0
 
 # If the user wants to construct whole chromosomes
 # simultaneously, or not all genes are created the
@@ -133,6 +134,7 @@ import random
 ga = EasyGA.GA()
 
 ga.chromosome_length = 3
+ga.generation_goal = 0
 
 def user_chromosome_function():
     """Return a list of data representing a chromosome"""
@@ -159,11 +161,12 @@ ga.print_population()
 ### Output
 ```bash
 Current population:
-Chromosome - 0 [67][7.361292809106457][down] / Fitness = 0
-Chromosome - 1 [67][7.361292809106457][down] / Fitness = 0
-Chromosome - 2 [67][7.361292809106457][down] / Fitness = 0
-Chromosome - 3 [67][7.361292809106457][down] / Fitness = 0
-Chromosome - 4 [67][7.361292809106457][down] / Fitness = 0
+Chromosome - 0 [49][9.500000665533763][up] / Fitness = 0
+Chromosome - 1 [50][7.367734655276749][down] / Fitness = 0
+Chromosome - 2 [39][8.602711219698001][down] / Fitness = 0
+Chromosome - 3 [19][8.503058596284955][down] / Fitness = 0
+Chromosome - 4 [16][9.62605366279468][up] / Fitness = 0
+Chromosome - 5 [93][5.68751532740186][down] / Fitness = 0
 ```
 
 
