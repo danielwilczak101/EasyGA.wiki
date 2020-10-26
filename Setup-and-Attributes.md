@@ -278,7 +278,5 @@ ga.print_population()  # Print the current population
 ```
 
 ```Python
-ga.chromosome_impl = lambda: [
-    random.choice([hat,skin,pet])
-]
+ga.gene_impl = lambda: random.choice([hat,skin,pet])
 ```
