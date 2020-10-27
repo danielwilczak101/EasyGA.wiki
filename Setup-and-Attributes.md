@@ -3,20 +3,19 @@ Here you can learn about all the different ways you can change the setup configu
 # Attributes
 ## Initialization Variables
 
-There are 4 variables that control the initialization of the GA.
-
-<img src="https://github.com/danielwilczak101/EasyGA/blob/master/images/c_length_p_size.jpg" width="900px">
-
+There are 2 variables that control the size of the GA.
 ```Python
 ga.chromosome_length   = 10           # Number of genes per chromosome
 ga.population_size     = 10           # Number of chromosomes per gene
 ```
-To create the genes inside of a chromosome use the [ga.gene_impl](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#gagene_impl) and [ga.chromosome_impl](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#gachromosome_impl). For examples of how to use chromosome or gene implementation look at the gene/chromosome setup.  [Link](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#gene--chromosome-setup). 
+<img src="https://github.com/danielwilczak101/EasyGA/blob/master/images/c_length_p_size.jpg" width="900px">
+
+There are 2 others to control the gene initialization. To create the genes inside of a chromosome use **either** the [ga.gene_impl](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#gagene_impl) **or** [ga.chromosome_impl](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#gachromosome_impl). For examples of how to use chromosome or gene implementation look at the [gene/chromosome setup](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#gene--chromosome-setup). **It is worth noting only one can be used at a time.**
+
 ```Python
 ga.chromosome_impl     = None         # Used if each gene contains different data types or ranges
 ga.gene_impl           = lambda: random.randint(1, 10)  # Each gene contains the same data types and range
 ```
-It is worth noting only one can be used at a time.
 
 ## Selection Variables
 There are 3 variables that affect the selection process.
@@ -27,7 +26,7 @@ ga.tournament_size_ratio = 0.1   # Ratio of chromosomes that will be selected fo
 ```
 
 ## Termination Variables
-There are 4 variables that affect the termination process.
+There are 5 variables that affect the termination process.
 ```Python
 ga.current_generation = 0    # Number that represents the current generation
 ga.current_fitness    = 0    # Number that represents the current fitness
@@ -53,7 +52,7 @@ ga.population          = None         # Starting population variable
 Here you can find how to set the genes using either ga.gene_impl or ga.chromosome_impl
 
 ## ga.gene_impl
-The use of ga.gene_impl is if you want to set all the genes with one function. 
+ga.gene_impl is used if you want to set all the genes to the same range with one function. 
 
 <img src="https://github.com/danielwilczak101/EasyGA/blob/master/images/gene_impl.jpg" width="900px">
 
@@ -95,8 +94,9 @@ ga.gene_impl = lambda: random.choice(["up","down","left","right"]) # Picking ran
 ```
 
 ## ga.chromosome_impl:
-To set every gene with different functions then using ga.chromosome_impl will solve this problem. 
+ga.chromosome_impl is used if you want to set each gene to a different range. 
 <img src="https://github.com/danielwilczak101/EasyGA/blob/master/images/chromosome_impl.jpg" width="900px">
+
 One thing to specify is that **the chromosome_length must be the same as chromosome instruction or it will not work.**
 
 #### Using lambdas
