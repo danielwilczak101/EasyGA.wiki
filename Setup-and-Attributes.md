@@ -8,7 +8,7 @@ There are 2 variables that control the size of the GA.
 ga.chromosome_length   = 10           # Number of genes per chromosome
 ga.population_size     = 10           # Number of chromosomes per gene
 ```
-<img src="https://github.com/danielwilczak101/EasyGA/blob/master/images/c_length_p_size.jpg" width="900px">
+<img src="https://github.com/danielwilczak101/EasyGA/blob/media/images/c_length_p_size.jpg" width="900px">
 
 To create the genes inside of a chromosome use **either** the [ga.gene_impl](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#gagene_impl) **or** [ga.chromosome_impl](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#gachromosome_impl). For examples of how to use chromosome or gene implementation look at the [gene/chromosome setup](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#gene--chromosome-setup). **It is worth noting only one can be used at a time.**
 
@@ -54,7 +54,7 @@ Here you can find how to set the genes using either ga.gene_impl or ga.chromosom
 ## ga.gene_impl
 ga.gene_impl is used if you want to set all the genes to the same range with one function. 
 
-<img src="https://github.com/danielwilczak101/EasyGA/blob/master/images/gene_impl.jpg" width="900px">
+<img src="https://github.com/danielwilczak101/EasyGA/blob/media/images/gene_impl.jpg" width="900px">
 
 Here is an example that all genes with random integers between 1,10. 
 ```python
@@ -95,7 +95,7 @@ ga.gene_impl = lambda: random.choice(["up","down","left","right"]) # Picking ran
 
 ## ga.chromosome_impl:
 ga.chromosome_impl is used if you want to set each gene to a different range. 
-<img src="https://github.com/danielwilczak101/EasyGA/blob/master/images/chromosome_impl.jpg" width="900px">
+<img src="https://github.com/danielwilczak101/EasyGA/blob/media/images/chromosome_impl.jpg" width="900px">
 
 One thing to specify is that **the chromosome_length must be the same as chromosome instruction or it will not work.**
 
