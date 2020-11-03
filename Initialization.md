@@ -2,7 +2,7 @@
 This is the method that the initial population is made from.
 
 ```python
-self.initialization_impl = EasyGA.Initialization_Methods.random_initialization
+ga.initialization_impl = EasyGA.Initialization_Methods.random_initialization
 ```
 
 Example:
@@ -15,7 +15,7 @@ import random
 ga = EasyGA.GA()
 
 # Initialization function.
-self.initialization_impl = EasyGA.Initialization_Methods.random_initialization
+ga.initialization_impl = EasyGA.Initialization_Methods.random_initialization
 
 # Run Everything
 ga.evolve()
