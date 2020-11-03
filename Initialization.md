@@ -25,7 +25,7 @@ ga.evolve()
 ### Random Initialization
 Takes the initialization inputs and choreographs them to output the type of population with the given parameters.
 ```python
-self.initialization_impl = Initialization_Methods.random_initialization
+self.initialization_impl = EasyGA.Initialization_Methods.random_initialization
 ```
 Code:
 ```python
