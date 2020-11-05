@@ -24,6 +24,7 @@ ga.population.print_all()
 ```
 
 ### Maximize Fitness
+Maximizing is the default for EasyGA.
 Example:
 ```python
 import EasyGA
@@ -40,6 +41,7 @@ ga.evolve()
 ga.population.print_all()
 ```
 ### Minimize Fitness
+*** Minimizing the termination does not mean that your fitness function will start picking the "worst" or lowest scoring. That is the job of the fitness function itself. A good example of how to do this can be found here on the [minimize fitness function example](https://github.com/danielwilczak101/EasyGA/wiki/Fitness-Function-Examples#minimize-the-fitness-sum).
 Example:
 ```python
 import EasyGA
