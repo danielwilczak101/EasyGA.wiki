@@ -18,7 +18,7 @@
   * [Termination Point](https://github.com/danielwilczak101/EasyGA/wiki/Termination-Point)
 
 ### Data
-  * [Storing Data](#)
+  * [Store / Access Data](#)
   * [Graph Data](#)
 
 ### Examples
