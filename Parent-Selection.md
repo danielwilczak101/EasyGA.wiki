@@ -16,7 +16,7 @@ Tournament selection is one type of rank selection. Tournament selection runs mu
 
 Set `ga.parent_selection_impl` with `Parent_Selection.Rank.tournament`
 ```python
-ga.parent_selection_impl = EasyGA.Parent_Selectio.Rank.tournament
+ga.parent_selection_impl = EasyGA.Parent_Selection.Rank.tournament
 ```
 Example:
 ```python
