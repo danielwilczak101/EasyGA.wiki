@@ -18,8 +18,8 @@
   * [Termination Point](https://github.com/danielwilczak101/EasyGA/wiki/Termination-Point)
 
 ### Data
-  * [Store / Access Data](#)
-  * [Graph Data](#)
+  * [Store / Access Data](https://github.com/danielwilczak101/EasyGA/wiki/Store---Access-Data)
+  * [Graph Data](https://github.com/danielwilczak101/EasyGA/wiki/Graph-Data)
 
 ### Examples
 * [Fitness Function Examples](https://github.com/danielwilczak101/EasyGA/wiki/Fitness-Function-Examples)
