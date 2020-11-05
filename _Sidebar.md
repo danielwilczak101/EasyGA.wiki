@@ -16,6 +16,11 @@
   * [Mutation](https://github.com/danielwilczak101/EasyGA/wiki/Mutation)
   * [Survivor Selection](https://github.com/danielwilczak101/EasyGA/wiki/Survivor-Selection)
   * [Termination Point](https://github.com/danielwilczak101/EasyGA/wiki/Termination-Point)
+
+### Data
+  * [Storing Data](#)
+  * [Graph Data](#)
+
 ### Examples
 * [Fitness Function Examples](https://github.com/danielwilczak101/EasyGA/wiki/Fitness-Function-Examples)
 * [Full Examples](https://github.com/danielwilczak101/EasyGA/wiki/Full-Examples)
