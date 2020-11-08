@@ -20,7 +20,9 @@ Text and image here
 ### Change style and size
 How each function has its ability to graph with different styles and sizes
 
+```Python
 ga.lowest_value_chromosome("bar",[6,6]) 
+```
 
 **Style of graph:**
 ```bash
