@@ -1,1 +1,30 @@
-TBA
+Here you can find all the different methods to graph the progress of your genetic algorithm.
+
+### Functions to graph
+Explain what this section is all about
+
+```Python
+ga.graph.generation_total_fitness()
+```
+Text and image here
+```Python
+ga.graph.highest_value_chromosome() 
+```
+Text and image here
+
+```Python
+ga.lowest_value_chromosome() 
+```
+Text and image here
+
+### Change style and size
+How each function has its ability to graph with different styles and sizes
+
+ga.lowest_value_chromosome("bar",[6,6]) 
+
+**Style of graph:**
+```bash
+"bar"
+"line"
+"scatter"
+```
