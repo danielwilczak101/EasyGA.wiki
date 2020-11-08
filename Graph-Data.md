@@ -9,7 +9,7 @@ ga.graph.generation_total_fitness()
 
 
 #### Graphing lowest value chromosome:
-<br />
+
 <img height="300px" align="left" src="https://github.com/danielwilczak101/EasyGA/blob/media/images/lowest_chromosome_value.png" />
 
 ```Python
@@ -24,7 +24,7 @@ Lowest value chromosome is used to show the lowest value chromosome of each gene
 <br />
 
 #### Graphing lowest value chromosome:
-&nbsp;
+
 <img height="300px" align="left" src="https://github.com/danielwilczak101/EasyGA/blob/media/images/lowest_chromosome_value.png" />
 
 ```Python
