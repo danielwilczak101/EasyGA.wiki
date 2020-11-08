@@ -39,7 +39,8 @@ Lowest value chromosome is used to show the lowest value chromosome of each gene
 <br />
 <br />
 <br />
-
+<br />
+<br />
 
 ### Change style and size
 How each function has its ability to graph with different styles and sizes
