@@ -1,7 +1,7 @@
 Here you can find all the different methods to graph the progress of your genetic algorithm.
 
 ### Functions to graph
-Explain what this section is all about
+Graphing is based on the matplotlib framework. The graph data is pulled using prebuilt database functions that can be found on the [Store / Access page](https://github.com/danielwilczak101/EasyGA/wiki/Store---Access-Data).
 
 
 #### Graphing all generations total fitness:
