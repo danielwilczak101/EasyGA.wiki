@@ -15,15 +15,19 @@ Explain what this section is all about
 ga.graph.generation_total_fitness()
 ```
 
-Highest value chromosome is used to show the highest value chromosome of each generation. The [standard EasyGA](https://github.com/danielwilczak101/EasyGA/wiki/Getting-Started-Guide#easyga-example) was used with 100 generations and a population size of 50.
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
+Graphing each generations total fitness. The [standard EasyGA](https://github.com/danielwilczak101/EasyGA/wiki/Getting-Started-Guide#easyga-example) was used with 100 generations and a population size of 50.
 
+#### Example of how total fitness is calculated
+```bash
+Current population:
+Chromosome - 0 [5][5][5][5][5][5][5][5][5][5] / Fitness = 10
+Chromosome - 1 [5][5][5][5][5][5][5][5][5][5] / Fitness = 10
+Chromosome - 2 [5][5][5][5][5][5][5][5][5][5] / Fitness = 10
+Chromosome - 3 [5][5][5][5][5][5][9][5][5][5] / Fitness = 9
+```
 
+Current generation total fitness would be 39.
+<br />
 
 #### Graphing highest value chromosome:
 
