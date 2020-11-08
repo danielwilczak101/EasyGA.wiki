@@ -12,7 +12,7 @@ ga.graph.highest_value_chromosome()
 ```
 Text and image here
 
-#### Graphing lowest value chromosome
+#### Graphing lowest value chromosome:
 &nbsp;
 <img height="300px" align="left" src="https://github.com/danielwilczak101/EasyGA/blob/media/images/lowest_chromosome_value.png" />
 
