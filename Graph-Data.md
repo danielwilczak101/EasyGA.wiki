@@ -8,8 +8,6 @@ Explain what this section is all about
 
 <img height="300px" align="left" src="https://github.com/danielwilczak101/EasyGA/blob/media/images/total_fitness_generation.png" />
 
-<br />
-
 ```Python
 ga.graph.generation_total_fitness()
 ```
