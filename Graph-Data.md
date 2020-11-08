@@ -22,7 +22,8 @@ ga.graph.lowest_value_chromosome()
 Lowest value chromosome is used to show the lowest value chromosome of each generation. This can be useful when trying to reduce some type of error in your fitness function. The example graph uses the [minimize fitness sum](https://github.com/danielwilczak101/EasyGA/wiki/Fitness-Function-Examples#minimize-the-fitness-sum) example.
 <br />
 <br />
-
+<br />
+<br />
 
 ### Change style and size
 How each function has its ability to graph with different styles and sizes
