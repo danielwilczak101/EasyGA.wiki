@@ -10,7 +10,7 @@ ga.graph.generation_total_fitness()
 
 #### Graphing highest value chromosome:
 
-<img height="300px" align="left" src="https://github.com/danielwilczak101/EasyGA/blob/media/images/lowest_chromosome_value.png" />
+<img height="300px" align="left" src="https://github.com/danielwilczak101/EasyGA/blob/media/images/highest_value_chromosome.png" />
 
 <br />
 <br />
