@@ -13,7 +13,7 @@ ga.graph.highest_value_chromosome()
 Text and image here
 
 ```Python
-ga.lowest_value_chromosome() 
+ga.graph.lowest_value_chromosome() 
 ```
 Text and image here
 
