@@ -19,10 +19,9 @@ Graphing each generations total fitness. The [standard EasyGA](https://github.co
 Current population:
 Chromosome - 0 [5][5][5][5][5][5][5][5][5][5] / Fitness = 10
 Chromosome - 1 [5][3][5][4][8][9][8][5][5][5] / Fitness = 5
-Chromosome - 2 [5][7][5][1][3][7][5][8][2][3] / Fitness = 3
 ```
 
-Current generation total fitness would be 39.
+Current generation total fitness would be 15.
 <br />
 
 #### Graphing highest value chromosome:
