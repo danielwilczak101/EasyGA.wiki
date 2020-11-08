@@ -8,7 +8,7 @@ ga.graph.generation_total_fitness()
 ```
 
 
-#### Graphing lowest value chromosome:
+#### Graphing highest value chromosome:
 
 <img height="300px" align="left" src="https://github.com/danielwilczak101/EasyGA/blob/media/images/lowest_chromosome_value.png" />
 
@@ -19,7 +19,8 @@ ga.graph.generation_total_fitness()
 ga.graph.highest_value_chromosome() 
 ```
 
-Lowest value chromosome is used to show the lowest value chromosome of each generation. This can be useful when trying to reduce some type of error in your fitness function. The example graph uses the [minimize fitness sum](https://github.com/danielwilczak101/EasyGA/wiki/Fitness-Function-Examples#minimize-the-fitness-sum) example.
+Highest value chromosome is used to show the highest value chromosome of each generation. The standard EasyGA example of is_it_5() was used with 100 generations and a population size of 50.
+<br />
 <br />
 <br />
 <br />
