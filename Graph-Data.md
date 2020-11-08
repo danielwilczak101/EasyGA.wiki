@@ -15,7 +15,8 @@ ga.graph.generation_total_fitness()
 ```Python
 ga.graph.highest_value_chromosome() 
 ```
-
+<br />
+<br />
 Lowest value chromosome is used to show the lowest value chromosome of each generation. This can be useful when trying to reduce some type of error in your fitness function. The example graph uses the [minimize fitness sum](https://github.com/danielwilczak101/EasyGA/wiki/Fitness-Function-Examples#minimize-the-fitness-sum) example.
 <br />
 <br />
@@ -33,6 +34,8 @@ Lowest value chromosome is used to show the lowest value chromosome of each gene
 ga.graph.lowest_value_chromosome() 
 ```
 
+<br />
+<br />
 Lowest value chromosome is used to show the lowest value chromosome of each generation. This can be useful when trying to reduce some type of error in your fitness function. The example graph uses the [minimize fitness sum](https://github.com/danielwilczak101/EasyGA/wiki/Fitness-Function-Examples#minimize-the-fitness-sum) example.
 <br />
 <br />
