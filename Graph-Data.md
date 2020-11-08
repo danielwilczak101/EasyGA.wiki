@@ -3,9 +3,26 @@ Here you can find all the different methods to graph the progress of your geneti
 ### Functions to graph
 Explain what this section is all about
 
+
+#### Graphing all generations total fitness:
+
+<img height="300px" align="left" src="https://github.com/danielwilczak101/EasyGA/blob/media/images/total_fitness_generation.png" />
+
+<br />
+<br />
+
 ```Python
 ga.graph.generation_total_fitness()
 ```
+
+Highest value chromosome is used to show the highest value chromosome of each generation. The [standard EasyGA](https://github.com/danielwilczak101/EasyGA/wiki/Getting-Started-Guide#easyga-example) was used with 100 generations and a population size of 50.
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+
 
 
 #### Graphing highest value chromosome:
