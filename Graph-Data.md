@@ -19,7 +19,7 @@ ga.graph.generation_total_fitness()
 ga.graph.highest_value_chromosome() 
 ```
 
-Highest value chromosome is used to show the highest value chromosome of each generation. The standard EasyGA example of **is_it_5()** was used with 100 generations and a population size of 50.
+Highest value chromosome is used to show the highest value chromosome of each generation. The standard EasyGA was used with 100 generations and a population size of 50.
 <br />
 <br />
 <br />
