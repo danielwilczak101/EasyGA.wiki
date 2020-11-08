@@ -22,6 +22,8 @@ Lowest value chromosome is used to show the lowest value chromosome of each gene
 <br />
 <br />
 <br />
+<br />
+<br />
 
 #### Graphing lowest value chromosome:
 
