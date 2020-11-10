@@ -1,6 +1,6 @@
 Some mathematical problems, such as [linear programs](https://en.wikipedia.org/wiki/Linear_programming), [quadratic programs](https://en.wikipedia.org/wiki/Quadratic_programming), and similar constraint-type problems may be solved using EasyGA.
 
-Example:
+#### Example:
 
 Minimize the objective function:
 
