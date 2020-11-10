@@ -8,6 +8,10 @@ ga.crossover_population_impl = EasyGA.Crossover_Methods.Population.random_select
 
 ga.crossover_individual_impl = EasyGA.Crossover_Methods.Individual.single_point
 ga.crossover_individual_impl = EasyGA.Crossover_Methods.Individual.uniform
+ga.crossover_individual_impl = EasyGA.Crossover_Methods.Individual.Arithmetic.int_random
+ga.crossover_individual_impl = EasyGA.Crossover_Methods.Individual.Arithmetic.int_weighted
+ga.crossover_individual_impl = EasyGA.Crossover_Methods.Individual.Arithmetic.float_random
+ga.crossover_individual_impl = EasyGA.Crossover_Methods.Individual.Arithmetic.float_weighted
 ```
 
 EasyGA has a few built-in implementations of these methods under `Crossover_Methods`:
@@ -66,6 +70,35 @@ ga = EasyGA.GA()
 
 # Crossover Individual method implementation
 ga.crossover_individual_impl = EasyGA.Crossover_Methods.Individual.single_point
+
+# Run Everything
+ga.evolve()
+
+# Print the current population
+ga.population.print_all()
+```
+
+#### Arithmetic Methods
+
+The individual crossover methods also contain the arithmetic methods. Arithmetic methods are specific to numerical gene types and are not suitable for other data types, such as string genes. To cross two genes, a numerical value is chosen between them. This value may be selected randomly or as a weighted average.
+
+Set `ga.crossover_individual_impl` with `Crossover_Methods.Individual.Arithmetic.float_random`.
+
+```python
+ga.crossover_individual_impl = EasyGA.Crossover_Methods.Individual.Arithmetic.float_random
+```
+
+Example:
+
+```python
+import EasyGA
+import random
+
+# Create the Genetic algorithm
+ga = EasyGA.GA()
+
+# Crossover Individual method implementation
+ga.crossover_individual_impl = EasyGA.Crossover_Methods.Individual.Arithmetic.float_random
 
 # Run Everything
 ga.evolve()
