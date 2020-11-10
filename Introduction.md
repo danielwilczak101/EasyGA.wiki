@@ -1,5 +1,6 @@
 This is an introduction to how the built-in methods work. Built-In methods allow you to change the way EasyGA functions. In this section, we will talk about the different parts of a genetic algorithm and how EasyGA handles those parts.
 
+### EasyGA Design
 The EasyGA algorithm can be split up into the few key steps that define functionality. Each of these steps have built-in methods to handle them or you can add your own for added functionality:
 * [Initialization](https://github.com/danielwilczak101/EasyGA/wiki/Initialization)
 * [Parent Selection](https://github.com/danielwilczak101/EasyGA/wiki/Parent-Selection)
@@ -7,6 +8,8 @@ The EasyGA algorithm can be split up into the few key steps that define function
 * [Mutation](https://github.com/danielwilczak101/EasyGA/wiki/Mutation)
 * [Survivor Selection](https://github.com/danielwilczak101/EasyGA/wiki/Survivor-Selection)
 * [Termination Point](https://github.com/danielwilczak101/EasyGA/wiki/Termination-Point)
+
+Each of these steps interacts with each other in a cycle that evolves the genetic algorithm, similar to the diagram below. The genetic algorithm is first initialized and then evolved until it reaches its termination point.
 
 <img src="https://github.com/danielwilczak101/EasyGA/blob/media/images/finalIntroDiagram%20(1).png">
 
