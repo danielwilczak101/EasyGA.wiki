@@ -33,3 +33,6 @@ Survivor Selection is the process responsible for filling the next generation wi
 
 EasyGA has three built-in methods to handle this process, these being ```fill_in_best```, ```fill_in_random```, ```fill_in_parents_then_random```.  _You can learn more about each of these by clicking [here](https://github.com/danielwilczak101/EasyGA/wiki/Survivor-Selection)_.
 ## Termination Point
+Termination is the process responsible for terminating the genetic algorithm from running.
+
+EasyGA has only one built-in method to handle this process: ```fitness_and_generation_based```. _You can learn more about each of these by clicking [here](https://github.com/danielwilczak101/EasyGA/wiki/Termination-Point)_.
