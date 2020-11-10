@@ -8,6 +8,8 @@ The EasyGA algorithm can be split up into the few key steps that define function
 * [Survivor Selection](https://github.com/danielwilczak101/EasyGA/wiki/Survivor-Selection)
 * [Termination Point](https://github.com/danielwilczak101/EasyGA/wiki/Termination-Point)
 
+<img src="https://github.com/danielwilczak101/EasyGA/blob/media/images/finalIntroDiagram.png">
+
 ## Initialization
 Initialization is the process responsible for generating a new population based on attributes that can be specified in code.
 
