@@ -30,27 +30,32 @@ ga.initialization_impl = EasyGA.Initialization_Methods.random_initialization
 Code:
 ```python
 def random_initialization(ga):
-        # Create the population object
-        population = create_population()
+    """Takes the initialization inputs and
+    - return a new population
+      - filled with chromosomes
+        - filled with genes
+    """
 
-        # Fill the population with chromosomes
-        for i in range(ga.population_size):
-            chromosome = create_chromosome()
-            #Fill the Chromosome with genes
-            for j in range(ga.chromosome_length):
-                # Using the chromosome_impl to set every index inside of the chromosome
-                if ga.chromosome_impl != None:
-                    # Each chromosome location is specified with its own function
-                    chromosome.add_gene(create_gene(ga.chromosome_impl(j)))
-                    # Will break if chromosome_length != len(lists) in domain
-                elif ga.gene_impl != None:
-                    function = ga.gene_impl[0]
-                    chromosome.add_gene(create_gene(function(*ga.gene_impl[1:])))
-                else:
-                    #Exit because either were not specified
-                    print("You did not specify any initialization constraints.")
-            population.add_chromosome(chromosome)
-        return population
+    # Using the chromosome_impl to set every index inside of the chromosome
+    if ga.chromosome_impl is not None:
+        return ga.make_population([
+                   ga.make_chromosome([
+                       ga.make_gene(value)
+                   for value in ga.chromosome_impl()])
+               for i in range(ga.population_size)])
+
+    # Using the gene_impl to set every gene to be the same
+    elif ga.gene_impl is not None:
+        return ga.make_population([
+                   ga.make_chromosome([
+                       ga.make_gene(ga.gene_impl())
+                   for j in range(ga.chromosome_length)])
+               for i in range(ga.population_size)])
+
+    # Exit because no gene creation method specified
+    else:
+        print("You did not specify any initialization constraints.")
+        return None
 ```
 
 ## Build your own
