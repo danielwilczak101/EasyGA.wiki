@@ -5,6 +5,7 @@ ga.mutation_population_impl = EasyGA.Mutation_Methods.Population.random_selectio
 ga.mutation_population_impl = EasyGA.Mutation_Methods.Population.random_selection_then_cross
 
 ga.mutation_individual_impl = EasyGA.Mutation_Methods.Individual.individual_genes
+ga.mutation_individual_impl = EasyGA.Mutation_Methods.Individual.Permutation.swap_genes
 ```
 EasyGA has a few built-in implementations of these methods under ```Mutation_Methods```
 
@@ -89,79 +90,101 @@ ga.evolve()
 ga.population.print_all()
 ```
 
+Swap Genes is a Permutation type of mutation individual method. It swaps genes in the chromosome.
+
+Set ```ga.mutation_individual_impl``` with ```Mutation_Methods.Individual.Permutation.swap_genes```
+
+```python
+ga.mutation_individual_impl = EasyGA.Mutation_Methods.Individual.Permutation.swap_genes
+```
+Example:
+```python
+import EasyGA
+import random
+
+# Create the Genetic algorithm
+ga = EasyGA.GA()
+
+# Mutation individual method implementation
+ga.mutation_individual_impl = EasyGA.Mutation_Methods.Individual.Permutation.swap_genes
+
+# Run Everything
+ga.evolve()
+
+# Print the current population
+ga.population.print_all()
+```
+
 ## Code for Mutation Methods
 ### Population Methods
 Random Selection loops until enough mutations occur. Each time, looping through the population and randomly selecting chromosomes to mutate.
 ```python
-        def random_selection(ga):
-            """Selects random chromosomes"""
-            mutation_count = 0
+def random_selection(ga):
+    """Selects random chromosomes"""
 
-            # Loop until enough mutations occur
-            while mutation_count < ga.population.size()*ga.chromosome_mutation_rate:
-
-                # Loop through the population
-                for index in range(ga.population.size()):
-
-                    # Randomly apply mutations
-                    if random.uniform(0, 1) < ga.chromosome_mutation_rate:
-                        mutation_count += 1
-                        ga.population.set_chromosome(ga.mutation_individual_impl(ga, ga.population.get_chromosome(index)), index)
+    # Loop until enough mutations occur
+    for n in range(int(ga.population.size()*ga.chromosome_mutation_rate)):
+        index = random.randint(0, ga.population.size()-1)
+        ga.population.set_chromosome(ga.mutation_individual_impl(ga, ga.population.get_chromosome(index)), index)
 ```
 
 Random Selection then Cross loops until enough mutations occur. Each time, looping through the population and randomly selecting chromosomes to mutate and then cross.
 ```python
-        def random_selection_then_cross(ga):
-            """Selects random chromosomes and self-crosses with parent"""
-            mutation_count = 0
+def random_selection_then_cross(ga):
+    """Selects random chromosomes and self-crosses with parent"""
 
-            # Loop until enough mutations occur
-            while mutation_count < ga.population.size()*ga.chromosome_mutation_rate:
-
-                # Loop through the population
-                for index in range(ga.population.size()):
-
-                    chromosome = ga.population.get_chromosome(index)
-
-                    # Randomly apply mutations
-                    if random.uniform(0, 1) < ga.chromosome_mutation_rate:
-                        mutation_count += 1
-                        ga.population.set_chromosome(
-                            ga.crossover_individual_impl(
-                                ga,
-                                chromosome,
-                                ga.mutation_individual_impl(ga, chromosome)
-                            ),
-                            index
-                        )
+    # Loop until enough mutations occur
+    for n in range(int(ga.population.size()*ga.chromosome_mutation_rate)):
+        index = random.randint(0, ga.population.size()-1)
+        ga.population.set_chromosome(
+            ga.crossover_individual_impl(ga, chromosome, ga.mutation_individual_impl(ga, chromosome)),
+            index
+        )
 ```
 
 ### Individual Methods
 Individual genes creates a copy of the chromosome and then loops through until enough genes are mutated.
 ```python
-        def individual_genes(ga, old_chromosome):
-            """Mutates a random gene in the chromosome and resets the fitness."""
-            chromosome = ga.make_chromosome(old_chromosome.get_gene_list())
-            mutation_count = 0
+def individual_genes(ga, old_chromosome):
+    """Mutates a random gene in the chromosome and resets the fitness."""
+    chromosome = ga.make_chromosome(old_chromosome.get_gene_list())
 
-            # Loops until enough mutations occur
-            while mutation_count < chromosome.size()*ga.gene_mutation_rate:
-                mutation_count += 1
+    # Loops until enough mutations occur
+    for n in range(int(chromosome.size()*ga.gene_mutation_rate)):
+        index = random.randint(0, chromosome.size()-1)
 
-                # Using the chromosome_impl
-                if ga.chromosome_impl != None:
-                    index = random.randint(0, chromosome.size()-1)
-                    chromosome.set_gene(ga.make_gene(ga.chromosome_impl()[index]), index)
+        # Using the chromosome_impl
+        if ga.chromosome_impl is not None:
+            chromosome.set_gene(ga.make_gene(ga.chromosome_impl()[index]), index)
 
-                # Using the gene_impl
-                elif ga.gene_impl != None:
-                    index = random.randint(0, chromosome.size()-1)
-                    chromosome.set_gene(ga.make_gene(ga.gene_impl()), index)
+        # Using the gene_impl
+        elif ga.gene_impl is not None:
+            chromosome.set_gene(ga.make_gene(ga.gene_impl()), index)
 
-                # Exit because no gene creation method specified
-                else:
-                    print("You did not specify any initialization constraints.")
-                    break
+        # Exit because no gene creation method specified
+        else:
+            print("You did not specify any initialization constraints.")
+            break
 
-            return chromosome
+    return chromosome
+```
+
+Swap genes creates a copy of the chromosome and then loops through until enough gene swaps occur.
+```python
+def swap_genes(ga, old_chromosome):
+    """Mutates a random gene in the chromosome and resets the fitness."""
+    chromosome = ga.make_chromosome(old_chromosome.get_gene_list())
+
+    # Loops until enough mutations occur
+    for n in range(int(chromosome.size()*ga.gene_mutation_rate)):
+        index_one = random.randint(0, chromosome.size()-1)
+        index_two = random.randint(0, chromosome.size()-1)
+
+        gene_one = chromosome.get_gene(index_one)
+        gene_two = chromosome.get_gene(index_two)
+
+        chromosome.set_gene(gene_one, index_two)
+        chromosome.set_gene(gene_two, index_one)
+
+    return chromosome
 ```
