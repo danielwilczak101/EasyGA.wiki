@@ -61,16 +61,21 @@ Lowest value chromosome is used to show the lowest value chromosome of each gene
 <br />
 <br />
 
-### Change style and size
-How each function has its ability to graph with different styles and sizes 
+### Change the graph
+
 
 ```Python
-ga.lowest_value_chromosome("bar",[6,6]) 
+ga.graph.type_of_plot = EasyGA.plt.scatter
+ga.graph.size = [6,6]
+ga.graph.xlabel = None
+ga.graph.ylabel = None
+ga.graph.title = None
+ga.graph.yscale = "linear"
 ```
 **Sizes:**
 Graph representation is in in inches. But this doesn't stop you from just expanding the window.
 
-**Style of graph:**
+**Type of graph:**
 ```bash
 "bar"
 "line"
