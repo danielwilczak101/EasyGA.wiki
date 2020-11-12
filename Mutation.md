@@ -116,6 +116,14 @@ ga.population.print_all()
 ```
 
 ## Code for Mutation Methods
+
+### Imports
+The following imports from the standard library are used:
+```python
+import random
+from math import ceil
+```
+
 ### Population Methods
 Random Selection loops until enough mutations occur. Each time, looping through the population and randomly selecting chromosomes to mutate.
 ```python
@@ -123,7 +131,7 @@ def random_selection(ga):
     """Selects random chromosomes"""
 
     # Loop until enough mutations occur
-    for n in range(int(ga.population.size()*ga.chromosome_mutation_rate)):
+    for n in range(ceil(ga.population.size()*ga.chromosome_mutation_rate)):
         index = random.randint(0, ga.population.size()-1)
         ga.population.set_chromosome(ga.mutation_individual_impl(ga, ga.population.get_chromosome(index)), index)
 ```
@@ -134,7 +142,7 @@ def random_selection_then_cross(ga):
     """Selects random chromosomes and self-crosses with parent"""
 
     # Loop until enough mutations occur
-    for n in range(int(ga.population.size()*ga.chromosome_mutation_rate)):
+    for n in range(ceil(ga.population.size()*ga.chromosome_mutation_rate)):
         index = random.randint(0, ga.population.size()-1)
         chromosome = ga.population.get_chromosome(index)
 
@@ -152,7 +160,7 @@ def individual_genes(ga, old_chromosome):
     chromosome = ga.make_chromosome(old_chromosome.get_gene_list())
 
     # Loops until enough mutations occur
-    for n in range(int(chromosome.size()*ga.gene_mutation_rate)):
+    for n in range(ceil(chromosome.size()*ga.gene_mutation_rate)):
         index = random.randint(0, chromosome.size()-1)
 
         # Using the chromosome_impl
@@ -178,7 +186,7 @@ def swap_genes(ga, old_chromosome):
     chromosome = ga.make_chromosome(old_chromosome.get_gene_list())
 
     # Loops until enough mutations occur
-    for n in range(int(chromosome.size()*ga.gene_mutation_rate)):
+    for n in range(ceil(chromosome.size()*ga.gene_mutation_rate)):
         index_one = random.randint(0, chromosome.size()-1)
         index_two = random.randint(0, chromosome.size()-1)
 
