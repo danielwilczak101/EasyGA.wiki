@@ -96,6 +96,3 @@ Standard sizes are in inches to be displayed. You can always expand the window o
 ```Python
 ga.graph.size = [6,6]
 ```
-
-**Sizes:**
-Graph representation is in in inches. But this doesn't stop you from just expanding the window.
