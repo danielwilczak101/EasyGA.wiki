@@ -68,7 +68,6 @@ STILL IN WORK
 ```Python
 ga.graph.type_of_plot = EasyGA.plt.scatter
 
-```bash
 "bar"
 "line"
 "scatter"
