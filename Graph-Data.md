@@ -63,6 +63,11 @@ Lowest value chromosome is used to show the lowest value chromosome of each gene
 
 ## Change the graph
 
+### Types of plots
+```Python
+ga.graph.type_of_plot = EasyGA.plt.scatter
+```
+
 ### Labels
 ```Python
 ga.graph.xlabel = None
@@ -76,12 +81,12 @@ There many y scales that are support my Matplotlib. Four common ones are "linear
 ga.graph.yscale = "log"
 ```
 
+### Sizes
+Standard sizes are in inches to be displayed. You can always expand the window once the code has complied.
 ```Python
-ga.graph.type_of_plot = EasyGA.plt.scatter
 ga.graph.size = [6,6]
-
-
 ```
+
 **Sizes:**
 Graph representation is in in inches. But this doesn't stop you from just expanding the window.
 
