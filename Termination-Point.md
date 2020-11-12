@@ -42,7 +42,7 @@ Terminate the GA when the top 10% of the GA has the same fitness to the specifie
 ```python
 # End when top 10% have the same fitness to 3 significant figures
 ga.tolerance_goal = 1e-3
-```ba
+```
 
 ### Maximize Fitness
 Maximizing is the default for EasyGA.
