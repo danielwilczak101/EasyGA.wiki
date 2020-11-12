@@ -73,7 +73,6 @@ ga.graph.type_of_plot = EasyGA.plt.scatter
 "line"
 "scatter"
 ```
-```
 
 ### Labels
 ```Python
