@@ -89,47 +89,45 @@ Generation based approach to terminate when the goal generation has been reached
 ga.termination_impl = EasyGA.Termination_Methods.fitness_generation_tolerance
 ```
 Code:
-```pythonclass Termination_Methods:
-    """Example functions that can be used to terminate the the algorithms loop"""
+```python
+def fitness_generation_tolerance(ga):
+    """Terminate GA when any of the
+    - fitness,
+    - generation, or
+    - tolerance
+    goals are met."""
 
-    def fitness_generation_tolerance(ga):
-        """Terminate GA when any of the
-        - fitness,
-        - generation, or
-        - tolerance
-        goals are met."""
+    # Need to start the algorithm if the population is None.
+    if ga.population == None:
+        return True
 
-        # Need to start the algorithm if the population is None.
-        if ga.population == None:
-            return True
+    # If fitness goal is set, check it.
+    if ga.fitness_goal is not None:
 
-        # If fitness goal is set, check it.
-        if ga.fitness_goal is not None:
-
-            # If minimum fitness goal reached, stop ga.
-            if ga.target_fitness_type == 'min' and ga.population.get_chromosome(0).get_fitness() <= ga.fitness_goal:
-                return False
-
-            # If maximum fitness goal reached, stop ga.
-            elif ga.target_fitness_type == 'max' and ga.population.get_chromosome(0).get_fitness() >= ga.fitness_goal:
-                return False
-
-        # If generation goal is set, check it.
-        if ga.generation_goal is not None and ga.current_generation >= ga.generation_goal:
+        # If minimum fitness goal reached, stop ga.
+        if ga.target_fitness_type == 'min' and ga.population.get_chromosome(0).get_fitness() <= ga.fitness_goal:
             return False
 
-        # If tolerance is set, check it.
-        if ga.tolerance_goal is not None:
+        # If maximum fitness goal reached, stop ga.
+        elif ga.target_fitness_type == 'max' and ga.population.get_chromosome(0).get_fitness() >= ga.fitness_goal:
+            return False
 
-            best_fitness = ga.population.get_chromosome(0).get_fitness()
-            threshhold_fitness = ga.population.get_chromosome(int(0.1*ga.population.size())).get_fitness()
-            tol = ga.tolerance_goal * (1 + abs(best_fitness))
+    # If generation goal is set, check it.
+    if ga.generation_goal is not None and ga.current_generation >= ga.generation_goal:
+        return False
 
-            # Terminate if 10% of the population has converged
-            if abs(best_fitness - threshhold_fitness) < tol:
-                return False
+    # If tolerance is set, check it.
+    if ga.tolerance_goal is not None:
 
-        return True
+        best_fitness = ga.population.get_chromosome(0).get_fitness()
+        threshhold_fitness = ga.population.get_chromosome(int(0.1*ga.population.size())).get_fitness()
+        tol = ga.tolerance_goal * (1 + abs(best_fitness))
+
+        # Terminate if 10% of the population has converged
+        if abs(best_fitness - threshhold_fitness) < tol:
+            return False
+
+    return True
 ```
 
 ## Build your own
