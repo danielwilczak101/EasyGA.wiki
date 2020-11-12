@@ -64,13 +64,17 @@ Lowest value chromosome is used to show the lowest value chromosome of each gene
 ## Change the graph
 
 ### Types of plots
-STILL IN WORK
+Choosing a plot can be done in two different way. The difference between them in accessibility to the full range of Matplotlib. We've found that really only a few graphs are normally used so we made it easier for you to use. 
+
+```Python
+ga.graph.type_of_plot = "bar"
+ga.graph.type_of_plot = "line"
+ga.graph.type_of_plot = "scatter"
+```
+#### Option 2
+Option two allows you to change the graph to whatever type is supported by Matplot lib. Please see their documentation for more information
 ```Python
 ga.graph.type_of_plot = EasyGA.plt.scatter
-
-"bar"
-"line"
-"scatter"
 ```
 
 ### Labels
