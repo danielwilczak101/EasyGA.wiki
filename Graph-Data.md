@@ -1,4 +1,4 @@
-Here you can find all the different methods to graph the progress of your genetic algorithm.
+Here you can find all the different methods to graph the progress of your genetic algorithm. To change what the graph looks like. Please see the [Change the Graph](https://github.com/danielwilczak101/EasyGA/wiki/Graph-Data#change-the-Graph) section. 
 
 ### Functions to graph
 Graphing is based on the **matplotlib** framework. The graph data is pulled using prebuilt database functions that can be found on the [Store / Access page](https://github.com/danielwilczak101/EasyGA/wiki/Store---Access-Data).
@@ -61,7 +61,7 @@ Lowest value chromosome is used to show the lowest value chromosome of each gene
 <br />
 <br />
 
-## Change the graph
+## Change the Graph
 
 ### Types of plots
 Choosing a plot can be done in two different ways. The difference between them is accessibility to the full range of Matplotlib. We've found that really only a few graphs are normally used so we made it easier for you to use. 
