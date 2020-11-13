@@ -75,27 +75,34 @@ ga.graph.type_of_plot = "scatter"
 
 ## Create your own using matplotlib and EasyGA graphing
 
-Option two allows you to change the graph to whatever type is supported by Matplotlib. Please see their [documentation](https://matplotlib.org/3.3.2/tutorials/introductory/sample_plots.html) for more information
-```Python
-ga.graph.type_of_plot = EasyGA.plt.scatter
-```
+Option two allows you to change the graph to whatever type is supported by Matplotlib. Please see their [documentation](https://matplotlib.org/3.3.2/tutorials/introductory/sample_plots.html) for more information. It is worth noting that the ga.graph function must be after the graph has been created using plt.figure.
 
-### Labels
-STILL NEEDS TO WORK IN THE CODE
-```Python
-ga.graph.xlabel = None
-ga.graph.ylabel = None
-ga.graph.title = None
-```
+### Full Example
 
-### Scales
-There many y scales that are support my Matplotlib. Four common ones are "linear", "log", "symlog", "logit". To find more information on this please see the Matplotlib [documentation](https://matplotlib.org/3.1.1/api/_as_gen/matplotlib.pyplot.yscale.html).
 ```Python
-ga.graph.yscale = "log"
-```
+import EasyGA
+import matplotlib.pyplot as plt
 
-### Sizes
-Standard sizes are in inches to be displayed. You can always expand the window once the code has complied.
-```Python
-ga.graph.size = [6,6]
+# Create the genetic algorithm
+ga = EasyGA.GA()
+
+# Create 25 chromosomes each with 10 genes and 200 generations
+ga.population_size = 100
+ga.chromosome_length = 10
+ga.generation_goal = 150
+
+# Evolve the genetic algorithm
+ga.evolve()
+# Print generation and population
+ga.print_generation()
+ga.print_population()
+
+# Plot the data from the genetic algorithm
+plt.figure(figsize = [6, 6])
+ga.graph.highest_value_chromosome()  # Change this so it doesn't make its own figure or show
+plt.xlabel('days passed')             # override the xlabel
+plt.ylabel('products sold that day')  # override the ylabel
+plt.title('Efficiency over time')     # override the title
+plt.show()
+
 ```
