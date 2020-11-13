@@ -16,4 +16,4 @@ The blue curve represents the line x^2 + y^2 = 10 while the orange curve represe
 <br />
 
 ## Add to Full examples
-As of right now you can just message any of the developers and we'll take a look at your example and add it to the full example page.
+As of right now you can just message any of the developers and we'll take a look at your example. More then likely we'll add it to the full example page.
