@@ -19,6 +19,8 @@
 
 ### Data
   * [Store / Access Data](https://github.com/danielwilczak101/EasyGA/wiki/Store---Access-Data)
+    * [Data Table](#)
+    * [Config Table](#)
   * [Graph Data](https://github.com/danielwilczak101/EasyGA/wiki/Graph-Data)
 
 ### Examples
