@@ -93,9 +93,6 @@ ga.generation_goal = 150
 
 # Evolve the genetic algorithm
 ga.evolve()
-# Print generation and population
-ga.print_generation()
-ga.print_population()
 
 # Plot the data from the genetic algorithm
 plt.figure(figsize = [6, 6])
@@ -106,3 +103,6 @@ plt.title('Efficiency over time')     # override the title
 plt.show()
 
 ```
+
+#### Output
+<img src="https://github.com/danielwilczak101/EasyGA/blob/media/images/plt_example.png" />
