@@ -2,7 +2,7 @@
 The default database used is in EasyGA is a SQLite3 database.
 
 ## Saving the genetic algorithm
-All data is stored on a local database. The file is created when you first run your genetic algorithm. Every time the algorithm is ran it overwrites the file. To change the name of the file created. Just change the database attribute.
+All data is stored on a local database. The file is created when you first run your genetic algorithm. Every time the algorithm is ran it overwrites the file. To change the name of the file created. Just change the database_name attribute.
 
 ```Python
 # Default file name
