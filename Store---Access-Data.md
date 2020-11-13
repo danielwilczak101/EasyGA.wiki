@@ -7,9 +7,6 @@ Saving to the local database is completely automated while using **ga.evolve()**
 ### What does it save?
 There are two major sections that EasyGA saves. This can be broken down into two tables in the EasyGA database.
 
-#### Tables
-There are two main tables in EasyGA.
-
 **data :** Stores all the meta data of the running genetic algorithm. To see more detail see the [data table](https://github.com/danielwilczak101/EasyGA/wiki/Data-Table) page.
 
 **config :** Stores all the configuration data the genetic algorithm was setup on. To see more detail see the [config table](https://github.com/danielwilczak101/EasyGA/wiki/Config-Table) page
