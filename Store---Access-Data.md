@@ -11,15 +11,10 @@ There are two major sections that EasyGA saves. This can be broken down into two
 
 **config :** Stores all the configuration data the genetic algorithm was setup on. To see more detail see the [config table](https://github.com/danielwilczak101/EasyGA/wiki/Config-Table) page.
 
-
-Each one of these we should go into detail about.
-STILL NEED TO FIX THE CHROMOSOME INPUT IN THE DATABASE
-
-
 #### Manually saving to the database
 
 ### Getting Data from the Database
 
-
+STILL NEED TO FIX THE CHROMOSOME INPUT IN THE DATABASE
 
 
