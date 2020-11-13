@@ -20,7 +20,7 @@
 ### Data
   * [Store / Access Data](https://github.com/danielwilczak101/EasyGA/wiki/Store---Access-Data)
     * [Data Table](#)
-    * [Config Table](#)
+    * [Config Table](https://github.com/danielwilczak101/EasyGA/wiki/Config-Table)
     * [Query](#)
   * [Graph Data](https://github.com/danielwilczak101/EasyGA/wiki/Graph-Data)
 
