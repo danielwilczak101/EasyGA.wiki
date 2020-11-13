@@ -13,14 +13,14 @@ Here you can learn all about the basics of getting started with EasyGA.
 ### [Setup and Attributes](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes)
 Here you can learn about all the different ways you can change the setup configuration of EasyGA.
 
-### [How to use the Built In Methods](https://github.com/danielwilczak101/EasyGA/wiki/Built-in-Methods-Introduction)
+### [How to use the Built In Methods](https://github.com/danielwilczak101/EasyGA/wiki/Introduction)
 References for Built In Optimization methods for use in your genetic algorithm, and information for how to build your own. 
 
 #### Getting involved
 If you think you've created a good feature to add to the standard EasyGA library. That's great! We have a development thread.
 
-1. Develop to functions to become part of the standard library: [Standard library](#)
-2. Have an example you want to show off. Great. Let's add it to the example list: [Add example list](#)
+1. Develop so your functions become part of the standard library: [Standard library](#)
+2. Have an example you want to show off. Great! Let's add it to the example list: [Add example list](#)
 
 #### Issues Thread
 1. Have you run into a bug, or have some other sort of problem? Start an issue thread here! [Issues](https://github.com/danielwilczak101/EasyGA/issues)
