@@ -1,5 +1,5 @@
 ## Store and Access Data from local database
-These functions are used to store data from the GA. The default database used is an SQLite3 database.
+The default database used is in EasyGA is a SQLite3 database.
 
 ## Saving the genetic algorithm
 
