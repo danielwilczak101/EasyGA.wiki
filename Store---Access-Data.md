@@ -1,4 +1,4 @@
-## Use for Database
+## Store and Access Data from local database
 These functions are used to store data from the GA. The default database used is an SQLite3 database.
 
 ## Saving the genetic algorithm
