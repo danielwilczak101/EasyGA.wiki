@@ -19,7 +19,7 @@ References for Built In Optimization methods for use in your genetic algorithm, 
 #### Getting involved
 If you think you've created a good feature to add to the standard EasyGA library. That's great! We have a development thread.
 
-1. Develop so your functions become part of the standard library: [Standard library](#)
+1. Develop so your functions become part of the standard library: **Branch and add a pull request**
 2. Have an example you want to show off. Great! Let's add it to the example list: [Add Full Example](https://github.com/danielwilczak101/EasyGA/wiki/Full-Examples#add-to-full-examples)
 
 #### Issues Thread
