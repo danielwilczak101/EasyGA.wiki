@@ -1,5 +1,5 @@
 ## Use for Database
-These functions are used to store data from the GA for more than 1 generation. The default database used is an SQLite3 database.
+These functions are used to store data from the GA. The default database used is an SQLite3 database.
 
 ### Saving the genetic algorithm
 Saving to the local database is completely automated while using **ga.evolve()** to evolve the genetic algorithm.
