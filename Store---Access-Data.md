@@ -86,25 +86,6 @@ print(ga.database.get_generation_total_fitness())
 [15.0, 18.0, 21.0, 23.0, 25.0, 26.0, 28.0, 31.0, 32.0, 34.0, 34.0, 34.0, 35.0, 36.0, 36.0]
 ```
 
-#### Direct SQL Full Example
-```Python
-import EasyGA
-
-# Create the genetic algorithm
-ga = EasyGA.GA()
-
-# Evolve the genetic algorithm
-ga.evolve()
-
-# Print generation and population
-ga.print_generation()
-ga.print_population()
-
-data = ga.database.query_all("""SELECT * FROM data;""")
-print(data)
-```
-
-
 
 ### Manually Access Data
 Talk about how you can open a terminal window and use sqlite3 command to access the database. 
