@@ -27,9 +27,15 @@ EasyGA comes with some pre-built in functions that allow you to run SQL commands
 
 There are two main functions to access using sql statements. For more information on the SQL language. W3School is a good resource.
 
-Functions
+#### Functions
+```Python
+# Return only one value
+ga.database.query_one_item("SELECT COUNT(DISTINCT generation) FROM data;")
+# Returns all the rows
+ga.database.query_all("""SELECT * FROM data;""")
+```
 
-Full Examples
+#### Full Example
 ```Python
 import EasyGA
 
