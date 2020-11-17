@@ -27,6 +27,35 @@ EasyGA comes with some [pre-built in functions](https://github.com/danielwilczak
 
 There are two main functions to access using sql statements. For more information on the SQL language. [W3School](https://www.w3schools.com/sql/) is a good resource.
 
+#### EasyGA built in functions
+```Python
+import EasyGA
+
+# Create the genetic algorithm
+ga = EasyGA.GA()
+
+# Evolve the genetic algorithm
+ga.evolve()
+
+# Get the total number of generations ran
+print(ga.database.get_total_generations())
+# Get the highest fitness of each generation
+print(ga.database.get_highest_chromosome())
+# Get the lowest fitness of each generation
+print(ga.database.get_lowest_chromosome())
+# Get each generations total fitness sum from the database
+print(ga.database.get_generation_total_fitness())
+```
+
+#### Output
+```bash
+15
+[3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 4.0, 4.0, 4.0, 4.0, 4.0, 4.0, 4.0, 4.0]
+[0.0, 0.0, 1.0, 1.0, 1.0, 1.0, 1.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 2.0]
+[15.0, 18.0, 21.0, 23.0, 25.0, 26.0, 28.0, 31.0, 32.0, 34.0, 34.0, 34.0, 35.0, 36.0, 36.0]
+```
+
+
 #### Direct SQL commands
 ```Python
 import EasyGA
@@ -58,33 +87,6 @@ print(ga.database.query_all("""SELECT * FROM data WHERE generation = 1;"""))
  (20, None, 1, 0.0, '[6][4][7][9][1][7][1][2][7][9]')]
 ```
 
-#### EasyGA built in functions
-```Python
-import EasyGA
-
-# Create the genetic algorithm
-ga = EasyGA.GA()
-
-# Evolve the genetic algorithm
-ga.evolve()
-
-# Get the total number of generations ran
-print(ga.database.get_total_generations())
-# Get the highest fitness of each generation
-print(ga.database.get_highest_chromosome())
-# Get the lowest fitness of each generation
-print(ga.database.get_lowest_chromosome())
-# Get each generations total fitness sum from the database
-print(ga.database.get_generation_total_fitness())
-```
-
-#### Output
-```bash
-15
-[3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 4.0, 4.0, 4.0, 4.0, 4.0, 4.0, 4.0, 4.0]
-[0.0, 0.0, 1.0, 1.0, 1.0, 1.0, 1.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 2.0]
-[15.0, 18.0, 21.0, 23.0, 25.0, 26.0, 28.0, 31.0, 32.0, 34.0, 34.0, 34.0, 35.0, 36.0, 36.0]
-```
 
 
 ### Manually Access Data
