@@ -37,19 +37,30 @@ ga.database.query_all("""SELECT * FROM data;""")
 
 #### EasyGA built in functions
 ```Python
+import EasyGA
+
+# Create the genetic algorithm
+ga = EasyGA.GA()
+
+# Evolve the genetic algorithm
+ga.evolve()
+
 # Get the total number of generations ran
-ga.database.get_total_generations()
+print(ga.database.get_total_generations())
 # Get the highest fitness of each generation
-ga.database.get_highest_chromosome()
+print(ga.database.get_highest_chromosome())
 # Get the lowest fitness of each generation
-ga.database.get_lowest_chromosome()
+print(ga.database.get_lowest_chromosome())
 # Get each generations total fitness sum from the database
-ga.database.get_generation_total_fitness()
+print(ga.database.get_generation_total_fitness())
 ```
 
 #### Output
 ```bash
-Output here
+15
+[3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 4.0, 4.0, 4.0, 4.0, 4.0, 4.0, 4.0, 4.0]
+[0.0, 0.0, 1.0, 1.0, 1.0, 1.0, 1.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 2.0]
+[15.0, 18.0, 21.0, 23.0, 25.0, 26.0, 28.0, 31.0, 32.0, 34.0, 34.0, 34.0, 35.0, 36.0, 36.0]
 ```
 
 #### Direct SQL Full Example
