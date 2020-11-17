@@ -25,8 +25,6 @@ There are two major sections that EasyGA saves. This can be broken down into two
 ### Getting Data from the Database
 EasyGA comes with some [pre-built in functions](https://github.com/danielwilczak101/EasyGA/wiki/Store---Access-Data#easyga-built-in-functions) and  the ability to run [SQL commands directly](https://github.com/danielwilczak101/EasyGA/wiki/Store---Access-Data#direct-sql-commands) within the framework. This doesn't stop you from accessing the database.db file directly it just makes it easier.
 
-There are two main functions to access using sql statements. For more information on the SQL language. [W3School](https://www.w3schools.com/sql/) is a good resource.
-
 #### EasyGA built in functions
 ```Python
 import EasyGA
@@ -57,6 +55,8 @@ print(ga.database.get_generation_total_fitness())
 
 
 #### Direct SQL commands
+There are two main functions to access using sql statements. For more information on the SQL language. [W3School](https://www.w3schools.com/sql/) is a good resource.
+
 ```Python
 import EasyGA
 
