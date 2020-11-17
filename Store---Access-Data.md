@@ -27,7 +27,7 @@ EasyGA comes with some pre-built in functions that allow you to run SQL commands
 
 There are two main functions to access using sql statements. For more information on the SQL language. [W3School](https://www.w3schools.com/sql/) is a good resource.
 
-#### Functions
+#### Direct SQL commands
 ```Python
 # Return only one value
 ga.database.query_one_item("SELECT COUNT(DISTINCT generation) FROM data;")
@@ -35,7 +35,24 @@ ga.database.query_one_item("SELECT COUNT(DISTINCT generation) FROM data;")
 ga.database.query_all("""SELECT * FROM data;""")
 ```
 
-#### Full Example
+#### EasyGA built in functions
+```Python
+# Get the total number of generations ran
+ga.database.get_total_generations()
+# Get the highest fitness of each generation
+ga.database.get_highest_chromosome()
+# Get the lowest fitness of each generation
+ga.database.get_lowest_chromosome()
+# Get each generations total fitness sum from the database
+ga.database.get_generation_total_fitness()
+```
+
+#### Output
+```bash
+Output here
+```
+
+#### Direct SQL Full Example
 ```Python
 import EasyGA
 
