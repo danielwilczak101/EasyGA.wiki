@@ -23,8 +23,31 @@ There are two major sections that EasyGA saves. This can be broken down into two
 
 
 ### Getting Data from the Database
+EasyGA comes with some pre-built in functions that allow you to run SQL commands directly within the framework. This doesn't stop you from accessing the database.db file directly it just makes it easier.
 
-STILL NEED TO FIX THE CHROMOSOME INPUT IN THE DATABASE
+There are two main functions to access using sql statements. For more information on the SQL language. W3School is a good resource.
+
+Functions
+
+Full Examples
+```Python
+import EasyGA
+
+# Create the genetic algorithm
+ga = EasyGA.GA()
+
+# Evolve the genetic algorithm
+ga.evolve()
+
+# Print generation and population
+ga.print_generation()
+ga.print_population()
+
+data = ga.database.query_all("""SELECT * FROM data;""")
+print(data)
+```
+
+
 
 ### Manually Access Data
 Talk about how you can open a terminal window and use sqlite3 command to access the database. 
