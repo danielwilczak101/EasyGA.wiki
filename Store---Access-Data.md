@@ -29,10 +29,33 @@ There are two main functions to access using sql statements. For more informatio
 
 #### Direct SQL commands
 ```Python
+import EasyGA
+
+# Create the genetic algorithm
+ga = EasyGA.GA()
+
+# Evolve the genetic algorithm
+ga.evolve()
+
 # Return only one value
-ga.database.query_one_item("SELECT COUNT(DISTINCT generation) FROM data;")
+print(ga.database.query_one_item("SELECT COUNT(DISTINCT generation) FROM data;"))
 # Returns all the rows
-ga.database.query_all("""SELECT * FROM data;""")
+print(ga.database.query_all("""SELECT * FROM data WHERE generation = 1;"""))
+```
+
+#### Output
+```bash
+15
+[(11, None, 1, 3.0, '[5][8][6][10][4][5][10][5][10][1]'),
+ (12, None, 1, 3.0, '[1][5][6][6][5][4][8][3][1][5]'),
+ (13, None, 1, 2.0, '[4][10][10][7][8][5][7][2][5][2]'),
+ (14, None, 1, 2.0, '[4][10][10][7][8][5][7][9][5][2]'),
+ (15, None, 1, 2.0, '[5][9][5][2][3][2][3][8][4][10]'),
+ (16, None, 1, 2.0, '[6][10][10][9][8][5][2][3][5][10]'),
+ (17, None, 1, 1.0, '[4][9][5][3][8][8][6][9][9][4]'),
+ (18, None, 1, 1.0, '[7][9][3][3][7][3][5][1][4][8]'),
+ (19, None, 1, 0.0, '[3][10][10][2][10][4][9][10][3][7]'),
+ (20, None, 1, 0.0, '[6][4][7][9][1][7][1][2][7][9]')]
 ```
 
 #### EasyGA built in functions
