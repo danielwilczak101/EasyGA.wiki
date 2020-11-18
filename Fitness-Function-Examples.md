@@ -31,8 +31,9 @@ ga.gene_impl = lambda: random.randint(0, 10)
 
 ga.evolve()
 
-print(f"Current Generation: {ga.current_generation}")
-ga.population.print_all()
+# Print your default genetic algorithm
+ga.print_generation()
+ga.print_population()
 ```
 
 Output
@@ -43,6 +44,7 @@ Chromosome - 0 [10][5][9][5][5][3][9][4][5][3] / Fitness = 4
 Chromosome - 1 [10][5][9][5][5][3][9][4][5][3] / Fitness = 4
 Chromosome - 2 [10][5][9][5][5][3][9][9][5][3] / Fitness = 4
 Chromosome - 3 [10][5][9][5][5][3][9][4][5][3] / Fitness = 4
+etc
 ```
 
 
@@ -75,8 +77,9 @@ ga.target_fitness_type = 'min'
 
 ga.evolve()
 
-print(f"Current Generation: {ga.current_generation}")
-ga.population.print_all()
+# Print your default genetic algorithm
+ga.print_generation()
+ga.print_population()
 ```
 Output
 ```bash
