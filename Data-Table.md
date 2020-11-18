@@ -10,8 +10,8 @@ fitness
 chromosome
 ```
 
-**id : ** Auto incremented key that is used to identify that specific row  
-**config_id :** The config id that was to setup the genetic algorithm
-**generation :** The generation that the chromosome was ran on
-**fitness :** The fitness of the chromosome
-**chromosome :** The chromosome stored as a string. Ex : [1,1,1]
+**id : ** Auto incremented key that is used to identify that specific row.   
+**config_id :** The config id that was to setup the genetic algorithm. 
+**generation :** The generation that the chromosome was ran on. 
+**fitness :** The fitness of the chromosome. 
+**chromosome :** The chromosome stored as a string. Ex : [1,1,1]. 
