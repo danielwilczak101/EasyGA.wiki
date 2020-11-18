@@ -16,6 +16,20 @@ chromosome
 * **fitness :** The fitness of the chromosome. 
 * **chromosome :** The chromosome stored as a string. Ex : [1,1,1]. 
 
+## How to change structure:
+If you want to **add** or modify from the data table structure then you can just access it as one of the attributes.
+
+#### Default Attribute
+```Python
+ga.sql_create_data_structure   = """CREATE TABLE IF NOT EXISTS data (
+                                                id INTEGER PRIMARY KEY,
+                                                config_id INTEGER DEFAULT NULL,
+                                                generation INTEGER NOT NULL,
+                                                fitness REAL,
+                                                chromosome TEXT
+                                            ); """
+```
+
 ## Examples of use:
 Here are some examples of getting this data from the data table inside of the database.
 
