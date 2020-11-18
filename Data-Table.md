@@ -34,7 +34,7 @@ print(ga.database.query_all("""SELECT * FROM data WHERE generation = 0;"""))
 ```
 
 #### Output
-Here you can see the id, config_id, generation,fitness and chromosome.
+Here you can see the **id**, **config_id**, **generation**,**fitness** and **chromosome**.
 ```bash
 [(1, 1, 0, 3.0, '5, 9, 8, 8, 8, 5, 5, 7, 4, 8'),
  (2, 1, 0, 2.0, '5, 4, 10, 2, 3, 7, 1, 5, 6, 3'),
