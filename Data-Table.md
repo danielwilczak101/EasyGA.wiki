@@ -16,7 +16,7 @@ chromosome
 * **fitness :** The fitness of the chromosome. 
 * **chromosome :** The chromosome stored as a string. Ex : [1,1,1]. 
 
-## Examples of use
+## Examples of use:
 Here are some examples of getting this data from the data table inside of the database.
 
 ### Getting the first generation data
