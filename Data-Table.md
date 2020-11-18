@@ -14,7 +14,7 @@ chromosome
 * **config_id :** The config id that was to setup the genetic algorithm. 
 * **generation :** The generation that the chromosome was ran on. 
 * **fitness :** The fitness of the chromosome. 
-* **chromosome :** The chromosome stored as a string. Ex : [1,1,1]. 
+* **chromosome :** The chromosome stored as a string. Ex : '1,1,1'. 
 
 ## How to change structure:
 If you want to **add** or **modify** from the data table structure then you can just access it as one of the attributes.
