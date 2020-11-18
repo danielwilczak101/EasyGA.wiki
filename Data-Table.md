@@ -17,7 +17,7 @@ chromosome
 * **chromosome :** The chromosome stored as a string. Ex : [1,1,1]. 
 
 ## How to change structure:
-If you want to **add** or modify from the data table structure then you can just access it as one of the attributes.
+If you want to **add** or **modify** from the data table structure then you can just access it as one of the attributes.
 
 #### Default Attribute
 ```Python
