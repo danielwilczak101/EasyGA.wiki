@@ -90,4 +90,5 @@ print(ga.database.query_all("""SELECT * FROM data WHERE generation = 1;"""))
 
 
 ### Manually Access Data
-Talk about how you can open a terminal window and use sqlite3 command to access the database. 
+You can always enter the sqlite3 database manually to look,query or change the database. A good resourse to learn this is [sqlitetutorial.net/](https://www.sqlitetutorial.net/). 
+
