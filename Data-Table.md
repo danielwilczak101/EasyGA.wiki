@@ -19,12 +19,31 @@ chromosome
 ## Examples of use
 Here are some examples of getting this data from the data table inside of the database.
 
-### Getting all the data from the first generation
+### Getting the first generation data
 ```Python
-python coded here
+import EasyGA
+
+# Create the genetic algorithm
+ga = EasyGA.GA()
+
+# Evolve the genetic algorithm
+ga.evolve()
+
+# Returns all the rows from generation 0
+print(ga.database.query_all("""SELECT * FROM data WHERE generation = 0;"""))
 ```
 
 #### Output
+Here you can see the id, config_id, generation,fitness and chromosome.
 ```bash
-output goes here
+[(1, 1, 0, 3.0, '5, 9, 8, 8, 8, 5, 5, 7, 4, 8'),
+ (2, 1, 0, 2.0, '5, 4, 10, 2, 3, 7, 1, 5, 6, 3'),
+ (3, 1, 0, 2.0, '4, 5, 8, 3, 6, 1, 3, 8, 5, 3'),
+ (4, 1, 0, 1.0, '5, 4, 2, 4, 10, 2, 7, 10, 1, 7'),
+ (5, 1, 0, 1.0, '5, 4, 4, 3, 10, 4, 10, 8, 2, 10'),
+ (6, 1, 0, 1.0, '5, 10, 4, 9, 9, 10, 10, 2, 1, 3'),
+ (7, 1, 0, 1.0, '3, 4, 9, 5, 6, 2, 3, 9, 1, 4'),
+ (8, 1, 0, 0.0, '8, 4, 8, 1, 3, 6, 6, 4, 8, 9'),
+ (9, 1, 0, 0.0, '3, 7, 1, 1, 7, 9, 9, 4, 8, 4'),
+ (10, 1, 0, 0.0, '7, 4, 2, 6, 1, 4, 8, 10, 1, 4')]
 ```
