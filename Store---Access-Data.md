@@ -90,5 +90,5 @@ print(ga.database.query_all("""SELECT * FROM data WHERE generation = 1;"""))
 
 
 ### Manually Access Data
-You can always enter the sqlite3 database manually to look,query or change the database. A good resourse to learn this is [sqlitetutorial.net/](https://www.sqlitetutorial.net/). 
+You can always enter the sqlite3 database manually to look,query or change the database. A good resource to learn this is the python tutorial for sqllite3 [https://www.sqlitetutorial.net/sqlite-python/](https://www.sqlitetutorial.net/sqlite-python/). 
 
