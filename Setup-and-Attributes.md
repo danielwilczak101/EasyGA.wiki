@@ -181,7 +181,7 @@ def user_def_fitness(chromosome):
 Then set the ga.fitness_impl to your function:
 
 ```python
-ga.fitness_impl = user_def_fitness
+ga.fitness_function_impl = user_def_fitness
 ```
 
 ### Target Fitness Type
