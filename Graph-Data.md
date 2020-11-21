@@ -10,6 +10,7 @@ Graphing is based on the **matplotlib** framework. The graph data is pulled usin
 
 ```Python
 ga.graph.generation_total_fitness()
+ga.graph.show()
 ```
 
 Graphing each generations total fitness. The [standard EasyGA](https://github.com/danielwilczak101/EasyGA/wiki/Getting-Started-Guide#easyga-example) was used with 100 generations and a population size of 50.
@@ -33,6 +34,7 @@ Current generation total fitness would be 15.
 
 ```Python
 ga.graph.highest_value_chromosome() 
+ga.graph.show()
 ```
 
 Highest value chromosome is used to show the highest value chromosome of each generation. The [standard EasyGA](https://github.com/danielwilczak101/EasyGA/wiki/Getting-Started-Guide#easyga-example) was used with 100 generations and a population size of 50.
@@ -52,6 +54,7 @@ Highest value chromosome is used to show the highest value chromosome of each ge
 
 ```Python
 ga.graph.lowest_value_chromosome() 
+ga.graph.show()
 ```
 
 Lowest value chromosome is used to show the lowest value chromosome of each generation. This can be useful when trying to reduce some type of error in your fitness function. The example graph uses the [minimize fitness sum](https://github.com/danielwilczak101/EasyGA/wiki/Fitness-Function-Examples#minimize-the-fitness-sum) example.
