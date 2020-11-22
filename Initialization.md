@@ -22,41 +22,107 @@ ga.evolve()
 ```
 
 ## Code for Initialization
+
+### Chromosomes to Population
+Changes a method producing chromosomes to a method producing a population from a list of chromosomes.
+```python
+@EasyGA.Initialization_Methods._chromosomes_to_population
+```
+Code:
+```python
+def _chromosomes_to_population(initialize):
+    """Makes a population from chromosomes."""
+    return lambda ga:\
+        ga.make_population(
+            [initialize(ga) for _ in range(ga.population_size)]
+        )
+```
+
+### Genes to Chromosome
+Changes a method producing a collection of genes to a method producing a single chromosome.
+```python
+@EasyGA.Initialization_Methods._genes_to_chromosome
+```
+Code:
+```python
+def _genes_to_chromosome(initialize):
+    """Converts a collection of genes to a chromosome."""
+    return lambda ga:\
+        ga.make_chromosome(
+            list(initialize(ga))
+        )
+```
+
+### Values to Genes
+Changes a method producing a collection of values to a method producing a collection of genes (using generators to avoid taking up memory).
+```python
+@EasyGA.Initialization_Methods._values_to_genes
+```
+Code:
+```python
+def _values_to_genes(initialize):
+    """Converts a collection of values to genes."""
+    return lambda ga:\
+        (ga.make_gene(value) for value in initialize(ga))
+```
+
 ### Random Initialization
-Takes the initialization inputs and choreographs them to output the type of population with the given parameters.
+Using the given initialization method (gene or chromosome), returns the gene values of a chromosome one-by-one. Uses the above decorators to convert to a population.
 ```python
 ga.initialization_impl = EasyGA.Initialization_Methods.random_initialization
 ```
 Code:
 ```python
+@_chromosomes_to_population
+@_genes_to_chromosome
+@_values_to_genes
 def random_initialization(ga):
-    """Takes the initialization inputs and
-    - return a new population
-      - filled with chromosomes
-        - filled with genes
+    """Takes the initialization inputs and returns a collection of values.
+    Method decorators convert them to a GA population object.
     """
 
     # Using the chromosome_impl to set every index inside of the chromosome
     if ga.chromosome_impl is not None:
-        return ga.make_population([
-                   ga.make_chromosome([
-                       ga.make_gene(value)
-                   for value in ga.chromosome_impl()])
-               for i in range(ga.population_size)])
+        for value in ga.chromosome_impl():
+            yield value
 
     # Using the gene_impl to set every gene to be the same
     elif ga.gene_impl is not None:
-        return ga.make_population([
-                   ga.make_chromosome([
-                       ga.make_gene(ga.gene_impl())
-                   for j in range(ga.chromosome_length)])
-               for i in range(ga.population_size)])
+        for _ in range(ga.chromosome_length):
+            yield ga.gene_impl()
 
     # Exit because no gene creation method specified
     else:
-        print("You did not specify any initialization constraints.")
-        return None
+        raise Exception("Did not specify any initialization constraints.")
 ```
 
 ## Build your own
-Explain how to build your own functions here.
+
+There are times when one may desire a more specific initialization of the population, perhaps because a rough estimate of the solution to the problem is known beforehand. There are two main ways to change the initialization of the population without changing the chromosomes possible.
+
+1. Write your own `initialization_impl`. (Recommended)
+2. Set `ga.population`. (Not recommended unless restoring a population from the database)
+
+The built-in decorators allow for easy conversion from values to a full population. To write your own initialization method, return a collection of values or yield the values one at a time. Then use the built-in decorators for automatic conversion.
+
+Example:
+
+A problem may require chromosomes with 5 genes made of random floats from 0 to 10, but some estimates for a good chromosome are already known. Each gene is then setup accordingly.
+```python
+import random
+import EasyGA
+
+ga = EasyGA.GA()
+
+@EasyGA.Initialization_Methods._chromosomes_to_population
+@EasyGA.Initialization_Methods._genes_to_chromosome
+@EasyGA.Initialization_Methods._values_to_genes
+def initialization_impl():
+    yield random.uniform(0, 3)
+    yield random.uniform(6, 8)
+    yield random.uniform(5, 7)
+    yield random.uniform(3, 6)
+    yield random.uniform(1, 2)
+
+ga.initialization_impl = initialization_impl
+```
