@@ -1,100 +1,135 @@
 ## Use for Parent Selection
-Parent selection chooses the best chromosomes to move on to the next generation.
+Parent selection chooses the chromosomes used to produce new chromosomes.
 
-```python
-ga.parent_selection_impl = EasyGA.Parent_Selection.Rank.tournament
-ga.parent_selection_impl = EasyGA.Parent_Selection.Fitness.roulette
-ga.parent_selection_impl = EasyGA.Parent_Selection.Fitness.stochastic
-```
-
-EasyGA has a few built-in implementations of this method under `Parent_Selection`:
-### Rank Selection
-Rank selection chooses parents based on their fitness ranking in the population. The best chromosome has some chance of becoming a parent, then the second best chromosome has a smaller chance of becoming a parent, etc.
-
-Tournament selection is one type of rank selection. Tournament selection runs multiple tournaments between chromosomes, where the winners have the best fitness. These chromosomes are selected for the next generation.
-
-
-Set `ga.parent_selection_impl` with `Parent_Selection.Rank.tournament`
-```python
-ga.parent_selection_impl = EasyGA.Parent_Selection.Rank.tournament
-```
-Example:
 ```python
 import EasyGA
-import random
-
 
 # Create the Genetic algorithm
 ga = EasyGA.GA()
 
-# Rank implementation
-ga.parent_selection_impl = EasyGA.Parent_Selection.Rank.tournament
+# Built-in decorators for implementing custom parent selection:
+#@EasyGA.Parent_Selection._check_selection_probability
+#@EasyGA.Parent_Selection._check_positive_fitness
+#@EasyGA.Parent_Selection._ensure_sorted
+
+# Built-in parent selection implementations:
+ga.parent_selection_impl = EasyGA.Parent_Selection.Rank.tournament  # Default
+#ga.parent_selection_impl = EasyGA.Parent_Selection.Fitness.roulette
+#ga.parent_selection_impl = EasyGA.Parent_Selection.Fitness.stochastic
 
 # Run Everything
 ga.evolve()
-
-# Print the current population
-ga.population.print_all()
-```
-### Fitness Selection
-Fitness selection chooses parents based on their fitness values. For example, if chromosome A has double the fitness of chromosome B, it might be selected as a parent twice as often.
-
-Roulette selection is one type of fitness selection. Roulette selection assigns each chromosome a relative probability based on their fitness values. Then randomly selects one based on their probability.
-
-You can set it as the `.parent_selection_impl` with `Parent_Selection.Fitness.roulette`
-```python
-ga.parent_selection_impl = EasyGA.Parent_Selection.Fitness.roulette
-```
-
-Example:
-```python
-import EasyGA
-import random
-
-
-# Create the Genetic algorithm
-ga = EasyGA.GA()
-
-# Tournament implementation
-ga.parent_selection_impl = EasyGA.Parent_Selection.Fitness.roulette
-
-# Run Everything
-ga.evolve()
-
-# Print the current population
-ga.population.print_all()
 ```
 
 ## Code for Parent Selection
-### Tournament Selection
-Will make tournaments of size `tournament_size` and choose parents with probabilities based on their ranking in the tournament and `ga.selection_probability`. The total number of parents selected is determined by `ga.parent_ratio`.
+Parent selection works by selecting parents from the population and adding them to the mating pool. This may be done by three methods:
+
+1. Use `ga.population.set_parent(index)` to add the indexed chromosome from the population to the mating pool.
+2. Use `ga.population.add_parent(chromosome)` to add the chromosome to the mating pool.
+3. Directly changing `ga.population.mating_pool`.
+
+### Decorators
+Decorators make it easier to write parent selection methods. EasyGA comes with several built-in decorators.
+
+#### Check Selection Probability
+Checks to make sure the selection probability is between 0 and 1 before running the selection method. Throws an error otherwise.
+
 ```python
-ga.parent_selection_impl = ga.Parent_Selection.Rank.tournament
+@EasyGA.Parent_Selection._check_selection_probability
 ```
+
 Code:
+
 ```python
+def check_selection_probability(selection_method):
+    """Raises an exception if the selection_probability
+    is not between 0 and 1. Otherwise runs the selection
+    method.
+    """
+    def helper(ga):
+        if 0 < ga.selection_probability < 1:
+            selection_method(ga)
+        else:
+            raise Exception("Selection probability must be between 0 and 1 to select parents.")
+    return helper
+```
 
+#### Check Positive Fitness
+Checks to make sure the (converted) fitness values are not negative and not all 0 before running. Throws an error otherwise. Useful for selection methods based on the fitness value of a chromosome.
+
+```python
+@EasyGA.Parent_Selection._check_positive_fitness
+```
+
+Code:
+
+```python
+def _check_positive_fitness(selection_method):
+    """Raises an exception if the population contains a
+    chromosome with negative fitness. Otherwise runs
+    the selection method.
+    """
+    def helper(ga):
+        if ga.get_chromosome_fitness(0) > 0 and ga.get_chromosome_fitness(-1) >= 0:
+            selection_method(ga)
+        else:
+            raise Exception("Converted fitness values must be all positive. Consider using rank selection instead.")
+    return helper
+```
+
+#### Ensure Sorted
+Sorts the population by fitness before running.
+
+```python
+@EasyGA.Parent_Selection._ensure_sorted
+```
+
+Code:
+
+```python
+def ensure_sorted(selection_method):
+    """Sorts the population by fitness
+    and then runs the selection method.
+    """
+    def helper(ga):
+        ga.population.sort_by_best_fitness(ga)
+        selection_method(ga)
+    return helper
+```
+
+### Rank Selection
+Rank selection chooses parents based on their fitness ranking in the population. The best chromosome has some chance of becoming a parent, then the second best chromosome has a smaller chance of becoming a parent, etc., regardless of how close or far the fitness values are from each other.
+
+#### Tournament
+Tournament selection is one type of rank selection. Tournament selection runs multiple tournaments between chromosomes, where the winners have the best fitness. These chromosomes are selected for the next generation.
+
+```python
+ga.parent_selection_impl = EasyGA.Parent_Selection.Rank.tournament
+```
+
+Code:
+
+```python
+@_check_selection_probability
+@_ensure_sorted
 def tournament(ga):
-
-    # Error if can't select parents
-    if ga.selection_probability <= 0:
-        print("Selection probability must be greater than 0 to select parents.")
-        return
-
-    # Make sure the population is sorted by fitness
-    ga.population.sort_by_best_fitness(ga)
+    """
+    Will make tournaments of size tournament_size and choose the winner (best fitness) 
+    from the tournament and use it as a parent for the next generation. The total number 
+    of parents selected is determined by parent_ratio, an attribute to the GA object.
+    """
 
     # Choose the tournament size.
     # Use no less than 5 chromosomes per tournament.
-    tournament_size = int(ga.population.size()*ga.tournament_size_ratio)
+    tournament_size = int(len(ga.population)*ga.tournament_size_ratio)
     if tournament_size < 5:
         tournament_size = 5
 
     # Repeat tournaments until the mating pool is large enough.
-    while (len(ga.population.get_mating_pool()) < ga.population.size()*ga.parent_ratio):
+    while True:
 
         # Generate a random tournament group and sort by fitness.
-        tournament_group = sorted([random.randint(0, ga.population.size()-1) for n in range(tournament_size)])
+        tournament_group = sorted([random.randrange(len(ga.population)) for _ in range(tournament_size)])
 
         # For each chromosome, add it to the mating pool based on its rank in the tournament.
         for index in range(tournament_size):
@@ -104,50 +139,54 @@ def tournament(ga):
             #   second ranked fitness has probability: selection_probability * (1-selection_probability)
             #   third  ranked fitness has probability: selection_probability * (1-selection_probability)^2
             # etc.
-            if random.uniform(0, 1) < ga.selection_probability * pow(1-ga.selection_probability, index):
+            if random.random() < ga.selection_probability * pow(1-ga.selection_probability, index):
                 ga.population.set_parent(tournament_group[index])
 
-                # Stop if parent ratio reached
-                if len(ga.population.get_mating_pool()) >= ga.population.size()*ga.parent_ratio:
-                    break 
+                # Stop tournament selection if enough parents are selected
+                if len(ga.population.mating_pool) >= len(ga.population)*ga.parent_ratio:
+                    return
 ```
-### Roulette Parent Selection
-Roulette selection works based off of how strong the fitness is of the chromosomes in the population. The stronger the fitness the higher the probability that it will be selected. Using the example of a casino roulette wheel. Where the chromosomes are the numbers to be selected and the board size for those numbers are directly proportional to the chromosome's current fitness. Where the ball falls is a randomly generated number between 0 and 1.
+
+### Fitness Selection
+Fitness selection chooses parents based on their fitness values. For example, if chromosome A has double the fitness of chromosome B, it might be selected as a parent twice as often. These methods usually require positive (converted) fitness values.
+
+#### Roulette
+
+Roulette selection is one type of fitness selection. Roulette selection assigns each chromosome a relative probability based on their fitness values. Then randomly selects one based on their probability by dividing the fitness of each chromosome by the sum of all (converted) fitnesses.
+
 ```python
-ga.parent_selection_impl = ga.Parent_Selection.Fitness.roulette
+ga.parent_selection_impl = EasyGA.Parent_Selection.Fitness.roulette
 ```
+
 Code:
+
 ```python
+@_check_selection_probability
+@_check_positive_fitness
+@_ensure_sorted
 def roulette(ga):
-
-    # Make sure the population is sorted by fitness
-    ga.population.sort_by_best_fitness(ga)
-
-    # Error if can't select parents
-    if ga.selection_probability <= 0:
-        print("Selection probability must be greater than 0 to select parents.")
-        return
-
-    # Error if not all chromosomes has positive fitness
-    if (ga.get_chromosome_fitness(0) == 0 or ga.get_chromosome_fitness(-1) < 0):
-        print("Error using roulette selection, all fitnesses must be positive.")
-        print("Consider using stockastic roulette selection or tournament selection.")
-        return
+    """Roulette selection works based off of how strong the fitness is of the
+    chromosomes in the population. The stronger the fitness the higher the probability
+    that it will be selected. Using the example of a casino roulette wheel.
+    Where the chromosomes are the numbers to be selected and the board size for
+    those numbers are directly proportional to the chromosome's current fitness. Where
+    the ball falls is a randomly generated number between 0 and 1.
+    """
 
     # The sum of all the fitnessess in a population
-    fitness_sum = sum(ga.get_chromosome_fitness(index) for index in range(ga.population.size()))
+    fitness_sum = sum(ga.get_chromosome_fitness(index) for index in range(len(ga.population)))
 
     # A list of ranges that represent the probability of a chromosome getting chosen
     probability = [ga.selection_probability]
 
     # The chance of being selected increases incrementally
-    for index in range(ga.population.size()):
+    for index in range(len(ga.population)):
         probability.append(probability[-1]+ga.get_chromosome_fitness(index)/fitness_sum)
 
     probability = probability[1:]
 
     # Loops until it reaches a desired mating pool size
-    while (len(ga.population.get_mating_pool()) < ga.population.size()*ga.parent_ratio):
+    while (len(ga.population.mating_pool) < len(ga.population)*ga.parent_ratio):
 
         # Spin the roulette
         rand_number = random.random()
@@ -159,5 +198,65 @@ def roulette(ga):
                 break
 ```
 
+#### Stochastic
+
+Stochastic selection is another type of fitness selection. Stochastic selection assigns each chromosome a relative probability based on their fitness values. Then randomly selects one based on their probability by dividing by the largest (converted) fitness. Its advantage over roulette selection is it tends to be faster because it does not have to search for the chromosome the roulette lands on but rather runs individual roulettes for random chromosomes.
+
+```python
+ga.parent_selection_impl = EasyGA.Parent_Selection.Fitness.stochastic
+```
+
+Code:
+
+```python
+@_check_selection_probability
+@_check_positive_fitness
+@_ensure_sorted
+def stochastic(ga):
+    """Stochastic roulette selection works based off of how strong the fitness is of the
+    chromosomes in the population. The stronger the fitness the higher the probability
+    that it will be selected. Instead of dividing the fitness by the sum of all fitnesses
+    and incrementally increasing the chance something is selected, the stochastic method
+    just divides by the highest fitness and selects randomly."""
+
+    max_fitness = ga.get_chromosome_fitness(0)
+
+    # Loops until it reaches a desired mating pool size
+    while (len(ga.population.mating_pool) < len(ga.population)*ga.parent_ratio):
+
+        # Selected chromosome
+        index = random.randrange(len(ga.population))
+
+        # Probability of becoming a parent is fitness/max_fitness
+        if random.uniform(ga.selection_probability, 1) < ga.get_chromosome_fitness(index)/max_fitness:
+            ga.population.set_parent(index)
+```
+
 ## Build your own
-Explain how to build your own functions here.
+There are many parent selection methods in the literature, some of which may work better or faster for a specific problem than the provided built-in methods. For example, it may be fine to simply select half of the mating pool as the best chromosomes in the population and the other half to be random chromosomes.
+
+The built-in decorators allow for easy checking of certain parameters before running the parent selection method. To write your own parent selection method, add selected chromosomes to the mating pool. This may be done by three methods:
+
+1. Use `ga.population.set_parent(index)` to add the indexed chromosome from the population to the mating pool.
+2. Use `ga.population.add_parent(chromosome)` to add the chromosome to the mating pool.
+3. Directly changing `ga.population.mating_pool`.
+
+Example:
+
+Using the example above with half of the mating pool as the best chromosomes in the population and the other half to be random chromosomes.
+
+```python
+from math import ceil
+import EasyGA
+
+ga = EasyGA.GA()
+
+@EasyGA.Parent_Selection._ensure_sorted
+def parent_selection_impl(ga):
+    mating_pool_size = ceil(len(ga.population)*ga.parent_ratio)
+    ga.population.mating_pool = ga.population[:mating_pool_size//2]  # Select the best half
+    for _ in range((mating_pool_size+1)//2):  # Select the random half
+        ga.population.add_parent(random.choice(ga.population))  # Random chromosome from the population
+
+ga.parent_selection_impl = parent_selection_impl
+```
