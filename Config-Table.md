@@ -1,7 +1,7 @@
 Here you can read about how we store the configuration data of the genetic algorithm data.
 
 
-The default things stored in the config table is:
+The default attributes stored in the config table for every run:
 ```bash
 id ->>>> INTEGER PRIMARY KEY
 chromosome_length 
