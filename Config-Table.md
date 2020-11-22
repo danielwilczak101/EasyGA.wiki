@@ -3,7 +3,7 @@ Here you can read about how we store the configuration data of the genetic algor
 
 The default things stored in the config table is:
 ```bash
-id INTEGER PRIMARY KEY
+id ->>>> INTEGER PRIMARY KEY
 chromosome_length 
 population_size 
 chromosome_impl 
