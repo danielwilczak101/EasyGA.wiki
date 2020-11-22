@@ -23,7 +23,10 @@ ga.evolve()
 
 ## Code for Initialization
 
-### Chromosomes to Population
+### Decorators
+Decorators make it easier to write initialization methods. EasyGA comes with several built-in decorators.
+
+#### Chromosomes to Population
 Changes a method producing chromosomes to a method producing a population from a list of chromosomes.
 ```python
 @EasyGA.Initialization_Methods._chromosomes_to_population
@@ -38,7 +41,7 @@ def _chromosomes_to_population(initialize):
         )
 ```
 
-### Genes to Chromosome
+#### Genes to Chromosome
 Changes a method producing a collection of genes to a method producing a single chromosome.
 ```python
 @EasyGA.Initialization_Methods._genes_to_chromosome
@@ -53,7 +56,7 @@ def _genes_to_chromosome(initialize):
         )
 ```
 
-### Values to Genes
+#### Values to Genes
 Changes a method producing a collection of values to a method producing a collection of genes (using generators to avoid taking up memory).
 ```python
 @EasyGA.Initialization_Methods._values_to_genes
@@ -66,7 +69,9 @@ def _values_to_genes(initialize):
         (ga.make_gene(value) for value in initialize(ga))
 ```
 
-### Random Initialization
+### Methods
+
+#### Random Initialization
 Using the given initialization method (gene or chromosome), returns the gene values of a chromosome one-by-one. Uses the above decorators to convert to a population.
 ```python
 ga.initialization_impl = EasyGA.Initialization_Methods.random_initialization
