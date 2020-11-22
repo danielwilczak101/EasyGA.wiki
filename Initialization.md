@@ -15,7 +15,7 @@ ga = EasyGA.GA()
 #@EasyGA.Initialization_Methods._values_to_genes
 
 # Built-in initialization implementations:
-ga.initialization_impl = EasyGA.Initialization_Methods.random_initialization
+ga.initialization_impl = EasyGA.Initialization_Methods.random_initialization  # Default
 
 # Run Everything
 ga.evolve()
