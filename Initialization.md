@@ -2,11 +2,6 @@
 This is the method that the initial population is made from.
 
 ```python
-ga.initialization_impl = EasyGA.Initialization_Methods.random_initialization
-```
-
-Example:
-```python
 import EasyGA
 import random
 
@@ -14,7 +9,12 @@ import random
 # Create the Genetic algorithm
 ga = EasyGA.GA()
 
-# Initialization function.
+# Built-in decorators for implementing custom initialization:
+#@EasyGA.Initialization_Methods._chromosomes_to_population
+#@EasyGA.Initialization_Methods._genes_to_chromosome
+#@EasyGA.Initialization_Methods._values_to_genes
+
+# Built-in initialization implementations:
 ga.initialization_impl = EasyGA.Initialization_Methods.random_initialization
 
 # Run Everything
