@@ -4,7 +4,7 @@ This is the method that the initial population is made from.
 ```python
 import EasyGA
 
-# Create the Genetic algorithm
+# Create the Genetic algorithm.
 ga = EasyGA.GA()
 
 # Built-in decorators for implementing custom initialization:
@@ -15,7 +15,7 @@ ga = EasyGA.GA()
 # Built-in initialization implementations:
 ga.initialization_impl = EasyGA.Initialization_Methods.random_initialization  # Default
 
-# Run Everything
+# Run everything.
 ga.evolve()
 ```
 
@@ -115,8 +115,10 @@ A problem may require chromosomes with 5 genes made of random floats from 0 to 1
 import random
 import EasyGA
 
+# Create the Genetic algorithm.
 ga = EasyGA.GA()
 
+# Custom implementation of the initialization method.
 @EasyGA.Initialization_Methods._chromosomes_to_population
 @EasyGA.Initialization_Methods._genes_to_chromosome
 @EasyGA.Initialization_Methods._values_to_genes
@@ -127,5 +129,9 @@ def initialization_impl():
     yield random.uniform(3, 6)
     yield random.uniform(1, 2)
 
+# Setting the initialization method.
 ga.initialization_impl = initialization_impl
+
+# Run everything.
+ga.evolve()
 ```
