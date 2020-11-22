@@ -4,7 +4,7 @@ Parent selection chooses the chromosomes used to produce new chromosomes.
 ```python
 import EasyGA
 
-# Create the Genetic algorithm
+# Create the Genetic algorithm.
 ga = EasyGA.GA()
 
 # Built-in decorators for implementing custom parent selection:
@@ -17,7 +17,7 @@ ga.parent_selection_impl = EasyGA.Parent_Selection.Rank.tournament  # Default
 #ga.parent_selection_impl = EasyGA.Parent_Selection.Fitness.roulette
 #ga.parent_selection_impl = EasyGA.Parent_Selection.Fitness.stochastic
 
-# Run Everything
+# Run everything.
 ga.evolve()
 ```
 
@@ -249,8 +249,10 @@ Using the example above with half of the mating pool as the best chromosomes in 
 from math import ceil
 import EasyGA
 
+# Create the Genetic algorithm.
 ga = EasyGA.GA()
 
+# Custom implementation of the parent selection method.
 @EasyGA.Parent_Selection._ensure_sorted
 def parent_selection_impl(ga):
     mating_pool_size = ceil(len(ga.population)*ga.parent_ratio)
@@ -258,5 +260,9 @@ def parent_selection_impl(ga):
     for _ in range((mating_pool_size+1)//2):  # Select the random half
         ga.population.add_parent(random.choice(ga.population))  # Random chromosome from the population
 
+# Setting the parent selection method.
 ga.parent_selection_impl = parent_selection_impl
+
+# Run everything.
+ga.evolve()
 ```
