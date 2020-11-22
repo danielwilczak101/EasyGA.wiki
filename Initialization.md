@@ -3,8 +3,6 @@ This is the method that the initial population is made from.
 
 ```python
 import EasyGA
-import random
-
 
 # Create the Genetic algorithm
 ga = EasyGA.GA()
