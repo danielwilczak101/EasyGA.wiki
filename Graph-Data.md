@@ -6,7 +6,7 @@ Graphing is based on the **matplotlib** framework. The graph data is pulled usin
 
 #### Graphing all generations total fitness:
 
-<img height="300px" align="left" src="https://github.com/danielwilczak101/EasyGA/blob/media/images/total_fitness_generation.png" />
+<img height="310px" align="left" src="https://github.com/danielwilczak101/EasyGA/blob/media/images/total_fitness_generation.png" />
 
 ```Python
 ga.graph.generation_total_fitness()
@@ -27,7 +27,7 @@ Current generation total fitness would be 15.
 
 #### Graphing highest value chromosome:
 
-<img height="300px" align="left" src="https://github.com/danielwilczak101/EasyGA/blob/media/images/highest_value_chromosome.png" />
+<img height="310px" align="left" src="https://github.com/danielwilczak101/EasyGA/blob/media/images/highest_value_chromosome.png" />
 
 <br />
 <br />
@@ -47,7 +47,7 @@ Highest value chromosome is used to show the highest value chromosome of each ge
 
 #### Graphing lowest value chromosome:
 
-<img height="300px" align="left" src="https://github.com/danielwilczak101/EasyGA/blob/media/images/lowest_chromosome_value.png" />
+<img height="310px" align="left" src="https://github.com/danielwilczak101/EasyGA/blob/media/images/lowest_chromosome_value.png" />
 
 <br />
 <br />
