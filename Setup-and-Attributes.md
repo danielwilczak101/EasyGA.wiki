@@ -37,7 +37,7 @@ ga.target_fitness_type = 'maximum'  # Whether the ga should maximize or minimize
 ```
 
 ## Mutation Variables
-There is 1 variable that affects the mutation process.
+There is 2 variable that affects the mutation process.
 ```Python
 chromosome_mutation_rate    = 0.15
 gene_mutation_rate          = 0.05
