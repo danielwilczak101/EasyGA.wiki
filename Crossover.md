@@ -30,15 +30,15 @@ ga.crossover_individual_impl = EasyGA.Crossover_Methods.Individual.single_point 
 ga.evolve()
 ```
 
-### Code for Crossover Methods
+## Code for Crossover Methods
 
 Crossover population methods work by selecting pairs parents from the mating pool and then crossing them. The new chromosome is made using the crossover individual methods and is saved in the next population. Crossover individual methods work by returning a new chromosome by crossing two parents.
 
-#### Decorators
+### Decorators
 
 Decorators make it easier to write crossover methods. EasyGA comes with several built-in decorators.
 
-##### Append Children to Next Population
+#### Append Children to Next Population
 
 Casts a collection of chromosomes to a list and appends them to the next population. Used for crossover population methods.
 
@@ -57,7 +57,7 @@ def append_children_to_next_population(crossover_method):
         )
 ```
 
-##### Genes to Chromosome
+#### Genes to Chromosome
 
 Changes a method producing a collection of genes to a method producing a single chromosome. Used for crossover individual methods.
 
@@ -80,7 +80,7 @@ def genes_to_chromosome(crossover_method):
         )
 ```
 
-##### Values to Genes
+#### Values to Genes
 
 Changes a method producing a collection of values to a method producing a collection of genes (using generators to avoid taking up memory). Used for crossover individual methods.
 
@@ -97,11 +97,11 @@ def values_to_genes(crossover_method):
         (ga.make_gene(value) for value in crossover_method(ga, parent_1, parent_2))
 ```
 
-#### Population Methods
+### Population Methods
 
 Crossover Population methods are used to select pairs of parents from the mating pool. Each pair of parents selected is then crossed to produce children using the Crossover Individual methods.
 
-##### Sequential Selection
+#### Sequential Selection
 
 Sequential selection is one type of crossover population method. Sequential selection selects sequential pairs of parents from the mating pool so that each parent mates with its neighboring parents.
 
@@ -127,7 +127,7 @@ def sequential_selection(ga, mating_pool):
               )
 ```
 
-##### Random Selection
+#### Random Selection
 
 Random selection is another type of crossover population method. Random selection selects crosses each parent with another random parent in the mating pool.
 
@@ -152,11 +152,11 @@ def random_selection(ga, mating_pool):
               )
 ```
 
-#### Individual Methods
+### Individual Methods
 
 Crossover Individual methods are used to cross pairs of parents provided by the Crossover Population methods. Each pair of parents is combined to produce a child chromosome.
 
-##### Single Point
+#### Single Point
 
 Single point crossover is one type of crossover individual method. The genes of the parents are swapped at a random index.
 
