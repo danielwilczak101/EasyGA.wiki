@@ -73,13 +73,13 @@ Code:
 def _check_gene_mutation_rate(individual_method):
     """Checks if the gene mutation rate is a float between 0 and 1 before running."""
 
-    def new_individual_method(ga):
+    def new_individual_method(ga, index):
 
         if not isinstance(ga.gene_mutation_rate, float):
             raise TypeError("Gene mutation rate must be a float.")
 
         elif 0 < ga.gene_mutation_rate < 1:
-            individual_method(ga)
+            individual_method(ga, index)
 
         else:
             raise ValueError("Gene mutation rate must be between 0 and 1.")
