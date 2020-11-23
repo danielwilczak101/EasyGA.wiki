@@ -6,13 +6,12 @@
   * [Attributes](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#attributes)
   * [Gene / Chromosome](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#gene--chromosome-setup)
   * [Fitness Function](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#fitness-function)
-  * [Ways to Run](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#ways-to-run-your-genetic-algorithm)
-  * [Ways to Print](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#ways-to-print)
+
 
 ### Advanced Setup and Attributes
   * [Attributes](#)
-  * [Ways to Run](#)
-  * [Ways to Print](#)
+  * [Ways to Run](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#ways-to-run-your-genetic-algorithm)
+  * [Ways to Print](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#ways-to-print)
 
 ### Built-in Methods
   * [Introduction](https://github.com/danielwilczak101/EasyGA/wiki/Introduction)
