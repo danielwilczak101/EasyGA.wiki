@@ -44,7 +44,7 @@ gene_mutation_rate          = 0.05
 ```
 
 ## Misc Variables
-These attributes don't fall under any category but allow fro some functionality inside of EasyGA
+These attributes don't fall under any category but allow for some functionality inside of EasyGA
 ```Python
 ga.update_fitness      = True         # boolean for whether the ga should update the fitness
 ga.population          = None         # Starting population variable
