@@ -14,8 +14,8 @@ ga = EasyGA.GA()
 #@EasyGA.Mutation_Methods._loop_mutations
 
 # Built-in mutation population implementations:
-ga.mutation_population_impl = EasyGA.Mutation_Methods.Population.random_selection  # Default
-#ga.mutation_population_impl = EasyGA.Mutation_Methods.Population.random_avoid_best
+ga.mutation_population_impl = EasyGA.Mutation_Methods.Population.random_avoid_best  # Default
+#ga.mutation_population_impl = EasyGA.Mutation_Methods.Population.random_selection
 
 # Built-in mutation individual implementations:
 ga.mutation_individual_impl = EasyGA.Mutation_Methods.Individual.individual_genes  # Default
