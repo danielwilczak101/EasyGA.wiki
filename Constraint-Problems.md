@@ -71,20 +71,18 @@ ga.crossover_individual_impl = EasyGA.Crossover_Methods.Individual.Arithmetic.fl
 plt.figure(figsize = [6, 6])
 
 # Plot first constraint
-X = np.linspace(0, math.sqrt(10), num=100)
-Y = [math.sqrt(max(10-x**2, 0)) for x in X]
+Theta = np.linspace(0, 0.5*math.pi, num = 100)
+R = [math.sqrt(10)]*100
+X = [r*math.cos(theta) for r, theta in zip(R, Theta)]
+Y = [r*math.sin(theta) for r, theta in zip(R, Theta)]
 plt.plot(X, Y)
 
 # Plot second constraint
 Theta = np.linspace(0, 0.4*math.pi, num = 100)
 R = [math.sqrt(max(5/(math.cos(theta)**2+3*math.cos(theta)*math.sin(theta)-math.sin(theta)**2), 0))
      for theta in Theta]
-X = []
-Y = []
-
-for i in range(len(R)):
-    X.append(R[i]*math.cos(Theta[i]))
-    Y.append(R[i]*math.sin(Theta[i]))
+X = [r*math.cos(theta) for r, theta in zip(R, Theta)]
+Y = [r*math.sin(theta) for r, theta in zip(R, Theta)]
 
 plt.plot(X, Y)
 
@@ -94,8 +92,8 @@ Y = []
 
 while ga.active():
     ga.evolve_generation()
-    for i in range(0, 15, 5):
-        x, y = [gene.value for gene in ga.population.get_chromosome(i).gene_list]
+    for i in (0, 5, 10):
+        x, y = (gene.value for gene in ga.population[i])
         X.append(x)
         Y.append(y)
 
