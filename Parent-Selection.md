@@ -41,7 +41,7 @@ Checks to make sure the selection probability is between 0 and 1 before running 
 Code:
 
 ```python
-def check_selection_probability(selection_method):
+def _check_selection_probability(selection_method):
     """Raises an exception if the selection_probability
     is not between 0 and 1. Otherwise runs the selection
     method.
@@ -87,7 +87,7 @@ Sorts the population by fitness before running.
 Code:
 
 ```python
-def ensure_sorted(selection_method):
+def _ensure_sorted(selection_method):
     """Sorts the population by fitness
     and then runs the selection method.
     """
@@ -162,8 +162,8 @@ Code:
 
 ```python
 @_check_selection_probability
-@_check_positive_fitness
 @_ensure_sorted
+@_check_positive_fitness
 def roulette(ga):
     """Roulette selection works based off of how strong the fitness is of the
     chromosomes in the population. The stronger the fitness the higher the probability
@@ -210,8 +210,8 @@ Code:
 
 ```python
 @_check_selection_probability
-@_check_positive_fitness
 @_ensure_sorted
+@_check_positive_fitness
 def stochastic(ga):
     """Stochastic roulette selection works based off of how strong the fitness is of the
     chromosomes in the population. The stronger the fitness the higher the probability
