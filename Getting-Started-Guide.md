@@ -12,7 +12,7 @@
 * Once pip is installed, you can run the following line in the terminal to install EasyGA:
 
 ```bash 
-$ pip install EasyGA
+$ pip3 install EasyGA
 ```
 
 ## Importing EasyGA
