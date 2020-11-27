@@ -65,7 +65,7 @@ ga.target_fitness_type = 'min'
 
 
 # Cross genes by choosing random floats between the genes
-ga.crossover_individual_impl = EasyGA.Crossover_Methods.Individual.Arithmetic.float_random
+ga.crossover_individual_impl = EasyGA.Crossover_Methods.Individual.Arithmetic.average
 
 # Solve and plot
 plt.figure(figsize = [6, 6])
