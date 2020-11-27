@@ -53,9 +53,9 @@ def fitness_function_impl(chromosome):
 
     # Collect errors
     error_list = [
-            x**2+y**2-10,
-            5-x**2-3*x*y+y**2,
-        ]
+        x**2+y**2-10,
+        5-x**2-3*x*y+y**2,
+    ]
 
     # Objective function plus very large errors
     return x**3+x*y + 1e50*sum(max(error, 0)**2 for error in error_list)
@@ -73,16 +73,34 @@ plt.figure(figsize = [6, 6])
 # Plot first constraint
 Theta = np.linspace(0, 0.5*math.pi, num = 100)
 R = [math.sqrt(10)]*100
-X = [r*math.cos(theta) for r, theta in zip(R, Theta)]
-Y = [r*math.sin(theta) for r, theta in zip(R, Theta)]
+X = [
+    r*math.cos(theta)
+    for r, theta
+    in zip(R, Theta)
+]
+Y = [
+    r*math.sin(theta)
+    for r, theta
+    in zip(R, Theta)
+]
 plt.plot(X, Y)
 
 # Plot second constraint
 Theta = np.linspace(0, 0.4*math.pi, num = 100)
 R = [math.sqrt(max(5/(math.cos(theta)**2+3*math.cos(theta)*math.sin(theta)-math.sin(theta)**2), 0))
-     for theta in Theta]
-X = [r*math.cos(theta) for r, theta in zip(R, Theta)]
-Y = [r*math.sin(theta) for r, theta in zip(R, Theta)]
+     for theta
+     in Theta
+]
+X = [
+    r*math.cos(theta)
+    for r, theta
+    in zip(R, Theta)
+]
+Y = [
+    r*math.sin(theta)
+    for r, theta
+    in zip(R, Theta)
+]
 
 plt.plot(X, Y)
 
