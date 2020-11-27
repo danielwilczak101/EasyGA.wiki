@@ -176,7 +176,10 @@ Code:
 def random_avoid_best(ga):
     """Selects random chromosomes while avoiding the best chromosomes. (Elitism)"""
 
-    index = random.randrange(int(len(ga.population)*ga.gene_mutation_rate/2), len(ga.population))
+    index = random.randrange(
+        int(len(ga.population)*ga.gene_mutation_rate/2),
+        len(ga.population)
+    )
     ga.mutation_individual_impl(ga, index)
 ```
 
@@ -285,7 +288,7 @@ def mutation_individual_impl(ga, chromosome):
     # Use swapping
     if index > len(chromosome)/2:
         index_1 = index
-        index_2 = random.randrange(len(chromosome)//2, len(chromosome))  # Stay in range.
+        index_2 = random.randrange(index, len(chromosome))  # Stay in range.
 
         chromosome[index_1], chromosome[index_2] = chromosome[index_2], chromosome[index_1]  # Swap genes.
 
