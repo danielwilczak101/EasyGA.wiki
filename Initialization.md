@@ -35,7 +35,11 @@ def _chromosomes_to_population(initialize):
     """Makes a population from chromosomes."""
     return lambda ga:\
         ga.make_population(
-            [initialize(ga) for _ in range(ga.population_size)]
+            [
+                initialize(ga)
+                for _
+                in range(ga.population_size)
+            ]
         )
 ```
 
@@ -64,7 +68,11 @@ Code:
 def _values_to_genes(initialize):
     """Converts a collection of values to genes."""
     return lambda ga:\
-        (ga.make_gene(value) for value in initialize(ga))
+        (
+            ga.make_gene(value)
+            for value
+            in initialize(ga)
+        )
 ```
 
 ### Methods
