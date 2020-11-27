@@ -11,7 +11,6 @@ ga = EasyGA.GA()
 # Built-in decorators for implementing custom crossover:
 #@EasyGA.Crossover_Methods._append_children_to_next_population
 #@EasyGA.Crossover_Methods._genes_to_chromosome
-#@EasyGA.Crossover_Methods._deepcopy_genes
 #@EasyGA.Crossover_Methods._values_to_genes
 
 # Built-in crossover population implementations:
@@ -139,30 +138,6 @@ def _genes_to_chromosome(individual_method):
         )
 ```
 
-#### Deepcopy Genes
-
-Changes a method producing a collection of genes to a method producing copies of the genes (using generators to avoid taking up memory). Used for crossover individual methods to avoid having chromosomes sharing genes.
-
-```python
-@EasyGA.Crossover_Methods._deepcopy_genes
-```
-
-Code:
-
-```python
-def _deepcopy_genes(individual_method):
-    """Deepcopies the genes to avoid sharing genes with parents.
-    Returns a generator of genes to avoid storing a new list.
-    """
-
-    return lambda ga, parent_1, parent_2:\
-        (
-            deepcopy(gene)
-            for gene
-            in individual_method(ga, parent_1, parent_2)
-        )
-```
-
 #### Values to Genes
 
 Changes a method producing a collection of values to a method producing a collection of genes (using generators to avoid taking up memory). Used for crossover individual methods.
@@ -260,7 +235,6 @@ Code:
 
 ```python
 @_genes_to_chromosome
-@_deepcopy_genes
 def single_point(ga, parent_1, parent_2):
     """Cross two parents by swapping genes at one random point."""
 
@@ -280,7 +254,6 @@ Code:
 
 ```python
 @_genes_to_chromosome
-@_deepcopy_genes
 def uniform(ga, parent_1, parent_2):
     """Cross two parents by swapping all genes randomly."""
 
