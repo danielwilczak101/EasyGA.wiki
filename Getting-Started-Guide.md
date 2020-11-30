@@ -7,13 +7,15 @@
 
 * EasyGA can be easily installed using pip
 * Pip comes pre-installed with all Python versions after 2.7
-* But, if you don't already have pip installed, you can follow these instructions to install: https://pip.pypa.io/en/stable/installing/
+* But, if you don't already have pip installed, you can follow these instructions to install: (https://pip.pypa.io/en/stable/installing/)[https://pip.pypa.io/en/stable/installing/]
 
 * Once pip is installed, you can run the following line in the terminal to install EasyGA:
 
 ```bash 
 $ pip3 install EasyGA
 ```
+
+If your having issues with windows installing on not finding pip. We really like this tutorial for path changing and troubleshooting. (https://projects.raspberrypi.org/en/projects/using-pip-on-windows)[https://projects.raspberrypi.org/en/projects/using-pip-on-windows]
 
 ## Importing EasyGA
 
