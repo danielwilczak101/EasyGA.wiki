@@ -6,7 +6,7 @@ Here you can learn about all the different ways you can change the setup configu
 There are 2 variables that control the size of the GA.
 ```Python
 ga.chromosome_length   = 10           # Number of genes per chromosome
-ga.population_size     = 10           # Number of chromosomes per gene
+ga.population_size     = 10           # Number of chromosomes in the population
 ```
 <img src="https://github.com/danielwilczak101/EasyGA/blob/media/images/c_length_p_size.jpg" width="900px">
 
