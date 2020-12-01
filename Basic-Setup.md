@@ -18,7 +18,7 @@ ga.generation_goal     = 15    # Number of generations the GA will run to before
 ```
 
 # Gene / Chromosome Setup
-To create the genes inside of a chromosome use **either** the [ga.gene_impl](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#gagene_impl) **or** [ga.chromosome_impl](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#gachromosome_impl).  **It is worth noting only one can be used at a time.**
+To create the genes inside of a chromosome use **either** the [ga.gene_impl](https://github.com/danielwilczak101/EasyGA/wiki/Basic-Setup#gagene_impl) **or** [ga.chromosome_impl](https://github.com/danielwilczak101/EasyGA/wiki/Basic-Setup#gachromosome_impl).  **It is worth noting only one can be used at a time.**
 
 ```Python
 ga.chromosome_impl     = None         # Used if each gene contains different data types or ranges
