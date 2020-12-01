@@ -158,11 +158,8 @@ ga.fitness_function_impl = user_def_fitness
 ```
 
 #### The EasyGA Default
-Gene Impl
-```py
-ga.gene_impl = lambda: random.randint(0, 10)
-```
-Fitness function
+The default fitness function for EasyGA is rather simple. Lets see if we can make the chromosome all 5's. Example: [5,5,5,etc]
+
 ```py
 def is_it_5(chromosome):
         """A very simple case test function - If the chromosomes gene value is a 5 add one
