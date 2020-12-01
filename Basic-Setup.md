@@ -1,4 +1,4 @@
-Here you can learn about all the different ways you can change the setup configuration of EasyGA. 
+Here you can learn about all the different ways you can change basic setup configuration of EasyGA. 
 
 # Attributes
 ## Initialization Variables
