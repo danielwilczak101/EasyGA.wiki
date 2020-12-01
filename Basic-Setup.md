@@ -16,7 +16,8 @@ Termination variables are used to tell EasyGA when to stop evolving the algorith
 ga.generation_goal     = 15    # Number of generations the GA will run to before terminating
 ```
 #### Full Example
-``Python
+
+```Python
 import EasyGA
 
 # Create the genetic algorithm
@@ -35,7 +36,9 @@ ga.print_generation()
 ga.print_population()
 
 ```
+
 #### Output
+
 ```bash
 Current Generation 	: 20
 Chromosome - 0 [5][3][2][4][5][10][5][1][5][6] / Fitness = 4
