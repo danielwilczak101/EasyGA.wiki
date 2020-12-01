@@ -4,9 +4,9 @@
 * [Getting Started Guide](https://github.com/danielwilczak101/EasyGA/wiki/Getting-Started-Guide)
 
 ### Basic Setup
-  * [Attributes](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#attributes)
-  * [Gene / Chromosome](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#gene--chromosome-setup)
-  * [Fitness Function](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#fitness-function)
+  * [Attributes](https://github.com/danielwilczak101/EasyGA/wiki/Basic-Setup#attributess)
+  * [Gene / Chromosome](https://github.com/danielwilczak101/EasyGA/wiki/Basic-Setup#gene--chromosome-setup)
+  * [Fitness Function](https://github.com/danielwilczak101/EasyGA/wiki/Basic-Setup#fitness-function)
 
 ### Advanced Setup
   * [Attributes](#)
