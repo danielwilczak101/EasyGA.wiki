@@ -10,8 +10,6 @@ ga.population_size     = 10           # Number of chromosomes per gene
 ```
 <img src="https://github.com/danielwilczak101/EasyGA/blob/media/images/c_length_p_size.jpg" width="900px">
 
-To create the genes inside of a chromosome use **either** the [ga.gene_impl](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#gagene_impl) **or** [ga.chromosome_impl](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#gachromosome_impl). For examples of how to use chromosome or gene implementation look at the [gene/chromosome setup](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#gene--chromosome-setup). **It is worth noting only one can be used at a time.**
-
 ```Python
 ga.chromosome_impl     = None         # Used if each gene contains different data types or ranges
 ga.gene_impl           = lambda: random.randint(1, 10)  # Each gene contains the same data types and range
@@ -25,7 +23,7 @@ ga.generation_goal     = 15    # Number of generations the GA will run to before
 
 
 # Gene / Chromosome Setup
-Here you can find how to set the genes using either ga.gene_impl or ga.chromosome_impl
+To create the genes inside of a chromosome use **either** the [ga.gene_impl](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#gagene_impl) **or** [ga.chromosome_impl](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#gachromosome_impl). For examples of how to use chromosome or gene implementation look at the [gene/chromosome setup](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#gene--chromosome-setup). **It is worth noting only one can be used at a time.**
 
 ## ga.gene_impl
 ga.gene_impl is used if you want to set all the genes to the same range with one function. 
