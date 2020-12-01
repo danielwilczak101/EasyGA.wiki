@@ -181,8 +181,6 @@ Full Example:
 # Create the Genetic algorithm
 ga = EasyGA.GA()
 
-ga.gene_impl = lambda: random.randint(0, 10)
-
 ga.evolve()
 
 # Print your default genetic algorithm
