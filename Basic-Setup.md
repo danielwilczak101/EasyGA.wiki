@@ -16,7 +16,7 @@ Termination variables are used to tell EasyGA when to stop evolving the algorith
 ga.generation_goal     = 15    # Number of generations the GA will run to before terminating
 ```
 ## Full Example
-From time to time we like to show full examples where we allow you to copy and paste the full example and use it on your own system.
+From time to time, we like to show full examples. This allows you to copy and paste the full example and use it on your own system.
 
 ```Python
 import EasyGA
