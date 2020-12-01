@@ -23,7 +23,7 @@ ga.generation_goal     = 15    # Number of generations the GA will run to before
 
 
 # Gene / Chromosome Setup
-To create the genes inside of a chromosome use **either** the [ga.gene_impl](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#gagene_impl) **or** [ga.chromosome_impl](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#gachromosome_impl). For examples of how to use chromosome or gene implementation look at the [gene/chromosome setup](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#gene--chromosome-setup). **It is worth noting only one can be used at a time.**
+To create the genes inside of a chromosome use **either** the [ga.gene_impl](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#gagene_impl) **or** [ga.chromosome_impl](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#gachromosome_impl).  **It is worth noting only one can be used at a time.**
 
 ## ga.gene_impl
 ga.gene_impl is used if you want to set all the genes to the same range with one function. 
