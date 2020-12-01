@@ -13,9 +13,38 @@ ga.population_size     = 10           # Number of chromosomes in the population
 ## Termination Variables
 Termination variables are used to tell EasyGA when to stop evolving the algorithm.
 ```Python
-ga.current_generation  = 0     # Number that represents the current generation
 ga.generation_goal     = 15    # Number of generations the GA will run to before terminating
 ```
+#### Full Example
+``Python
+import EasyGA
+
+# Create the genetic algorithm
+ga = EasyGA.GA()
+
+# Chnage the ga attributes
+ga.chromosome_length   = 10
+ga.population_size     = 5
+ga.generation_goal     = 20
+
+# Evolve the genetic algorithm
+ga.evolve()
+
+# Print the current generation and population
+ga.print_generation()
+ga.print_population()
+
+```
+#### Output
+```bash
+Current Generation 	: 20
+Chromosome - 0 [5][3][2][4][5][10][5][1][5][6] / Fitness = 4
+Chromosome - 1 [5][3][9][4][5][10][5][1][5][6] / Fitness = 4
+Chromosome - 2 [5][5][4][3][2][4][4][7][5][6] / Fitness = 3
+Chromosome - 3 [5][3][2][4][5][10][4][1][5][6] / Fitness = 3
+Chromosome - 4 [5][3][4][3][2][4][5][7][5][6] / Fitness = 3
+```
+
 
 # Gene / Chromosome Setup
 To create the genes inside of a chromosome use **either** the [ga.gene_impl](https://github.com/danielwilczak101/EasyGA/wiki/Basic-Setup#gagene_impl) **or** [ga.chromosome_impl](https://github.com/danielwilczak101/EasyGA/wiki/Basic-Setup#gachromosome_impl).  **It is worth noting only one can be used at a time.**
