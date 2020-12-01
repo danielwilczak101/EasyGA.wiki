@@ -1,6 +1,6 @@
 ## Downloading Python
 
-* EasyGA runs on Python 3.0+
+* EasyGA runs on Python 3.0 or greater.
 * If you don't already have Python installed, you can install it here: https://www.python.org/downloads/
 
 ## Pip Installing
