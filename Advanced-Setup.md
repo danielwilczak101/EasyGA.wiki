@@ -2,6 +2,12 @@ In the advance setup we will go more into the options that you have using EasyGA
 
 # Attributes
 
+There are 2 variables that control the size of the GA.
+```Python
+ga.chromosome_length   = 10           # Number of genes per chromosome
+ga.population_size     = 10           # Number of chromosomes in the population
+```
+
 ## Selection Variables
 There are 3 variables that affect the selection process.
 ```Python
