@@ -157,7 +157,7 @@ Then set the ga.fitness_impl to your function:
 ga.fitness_function_impl = user_def_fitness
 ```
 
-#### The EasyGA Default
+#### The EasyGA default fitness function
 The default fitness function for EasyGA is rather simple. Lets see if we can make the chromosome all 5's. For example the best chromosome would be: [5,5,5,5,5,5,5,5,5,5] which would give you a fitness of 10! 
 
 ```py
