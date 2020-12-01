@@ -53,11 +53,6 @@ Chromosome - 4 [5][3][4][3][2][4][5][7][5][6] / Fitness = 3
 # Gene / Chromosome Setup
 To create the genes inside of a chromosome use **either** the [ga.gene_impl](https://github.com/danielwilczak101/EasyGA/wiki/Basic-Setup#gagene_impl) **or** [ga.chromosome_impl](https://github.com/danielwilczak101/EasyGA/wiki/Basic-Setup#gachromosome_impl).  **It is worth noting only one can be used at a time.**
 
-```Python
-ga.chromosome_impl     = None         # Used if each gene contains different data types or ranges
-ga.gene_impl           = lambda: random.randint(1, 10)  # Each gene contains the same data types and range
-```
-
 ## ga.gene_impl
 ga.gene_impl is used if you want to set all the genes to the same range with one function. 
 
