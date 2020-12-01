@@ -21,7 +21,6 @@ ga.current_generation  = 0     # Number that represents the current generation
 ga.generation_goal     = 15    # Number of generations the GA will run to before terminating
 ```
 
-
 # Gene / Chromosome Setup
 To create the genes inside of a chromosome use **either** the [ga.gene_impl](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#gagene_impl) **or** [ga.chromosome_impl](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#gachromosome_impl).  **It is worth noting only one can be used at a time.**
 
