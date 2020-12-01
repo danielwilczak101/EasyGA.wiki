@@ -1,3 +1,2 @@
-# Advanced Setup
-In the advance setup we will go more into the option that you have using EasyGA.
+In the advance setup we will go more into the options that you have using EasyGA.
 
