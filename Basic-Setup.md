@@ -1,7 +1,7 @@
 Here you can learn about all the different ways you can change basic setup configuration of EasyGA. 
 
 # Attributes
-## Initialization Variables
+## Size Variables
 
 There are 2 variables that control the size of the GA.
 ```Python
