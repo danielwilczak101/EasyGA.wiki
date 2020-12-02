@@ -1,7 +1,25 @@
 Here you can read about how we store the configuration data of the genetic algorithm data.
 
+## Past runs
+To see your past runs of your genetic algorithms. You can run a simple function that will give you a basic summery.
+```Python
+import EasyGA
 
-The default attributes stored in the config table for every run:
+# Create the genetic algorithm
+ga = EasyGA.GA()
+
+ga.database.past_runs()
+```
+
+#### Output:
+```bash
+  id    chromosome_length    population_size    generation_goal
+----  -------------------  -----------------  -----------------
+   1                   10                 10                 20
+   2                   10                  5                 20
+```
+
+## Data stored:
 ```bash
 id ->>>> INTEGER PRIMARY KEY
 chromosome_length 
