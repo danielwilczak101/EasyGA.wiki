@@ -37,6 +37,7 @@ The one represents the first one ran. If you don't put a number here it defaults
 ![Config Example Graph](https://github.com/danielwilczak101/EasyGA/blob/media/images/config_example_graph.png)
 
 ## Data stored:
+All the data stored in the config table is basically all the variables that you can change using EasyGA.  
 ```bash
 id ->>>> INTEGER PRIMARY KEY
 chromosome_length 
