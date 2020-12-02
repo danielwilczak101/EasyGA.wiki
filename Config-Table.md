@@ -8,6 +8,7 @@ import EasyGA
 # Create the genetic algorithm
 ga = EasyGA.GA()
 
+# Prints out summery of past runs
 ga.database.past_runs()
 ```
 
