@@ -12,6 +12,7 @@ ga.database.past_runs()
 ```
 
 #### Output:
+A summery of your past runs in the database.
 ```bash
   id    chromosome_length    population_size    generation_goal
 ----  -------------------  -----------------  -----------------
