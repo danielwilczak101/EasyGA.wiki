@@ -78,9 +78,12 @@ ga.graph.type_of_plot = "line"
 ga.graph.type_of_plot = "scatter"
 ```
 
-EasyGa allows to also change the yscale.By default it is set to "linear". To see all the available scales please see the matplotlib yscale documentation. 
+EasyGa allows to also change the yscale.By default it is set to "linear". To see all the available scales please see the [matplotlib yscale documentation](https://matplotlib.org/3.3.3/api/_as_gen/matplotlib.pyplot.yscale.html). 
 ```Python
+ga.graph.yscale = "linear"
 ga.graph.yscale = "log"
+ga.graph.yscale = "symlog"
+etc
 ```
 
 ## Create your own using matplotlib and EasyGA graphing
