@@ -46,7 +46,7 @@ PUT CODE TO SHOW USER HOW TO ACCESS CONFIG DATA
 ```
 
 ## Past runs
-To see your past runs of your genetic algorithms. You can run a simple function that will give you a basic summery.
+To see your past runs of your genetic algorithms. You can run a simple function that will give you a basic summery. This data comes from the config table.
 ```Python
 import EasyGA
 
