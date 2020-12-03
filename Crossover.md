@@ -10,6 +10,7 @@ ga = EasyGA.GA()
 
 # Built-in decorators for implementing custom crossover:
 #@EasyGA.Crossover_Methods._append_children_to_next_population
+#@EasyGA.Crossover_Methods._check_weight
 #@EasyGA.Crossover_Methods._genes_to_chromosome
 #@EasyGA.Crossover_Methods._values_to_genes
 
@@ -21,8 +22,9 @@ ga.crossover_population_impl = EasyGA.Crossover_Methods.Population.sequential_se
 ga.crossover_individual_impl = EasyGA.Crossover_Methods.Individual.single_point  # Default
 #ga.crossover_individual_impl = EasyGA.Crossover_Methods.Individual.multi_point
 #ga.crossover_individual_impl = EasyGA.Crossover_Methods.Individual.uniform
-#ga.crossover_individual_impl = EasyGA.Crossover_Methods.Individual.Arithmetic.random
 #ga.crossover_individual_impl = EasyGA.Crossover_Methods.Individual.Arithmetic.average
+#ga.crossover_individual_impl = EasyGA.Crossover_Methods.Individual.Arithmetic.extrapolate
+#ga.crossover_individual_impl = EasyGA.Crossover_Methods.Individual.Arithmetic.random
 
 # Run everything.
 ga.evolve()
@@ -58,58 +60,29 @@ def _append_children_to_next_population(population_method):
         )
 ```
 
-#### Weak Check Exceptions
+#### Check Weight
 
-Checks if crossing the first two chromosomes in the mating pool causes an exception.
+Checks if the weight is between 0 and 1 before running. Otherwise throws a value error. May occur when using ga.adapt with a crossover method that does not allow weights outside this range, which will catch the error and redo with valid weight.
 
 ```python
-@EasyGA.Crossover_Methods._weak_check_exceptions
+@EasyGA.Crossover_Methods._check_weight
 ```
 
 Code:
 
 ```python
-def _weak_check_exceptions(population_method):
-    """Checks if the first two chromosomes can be crossed."""
-
-    def new_method(ga, mating_pool):
-
-        for gene in ga.crossover_individual_impl(ga, mating_pool[0], mating_pool[1]):
-            if isinstance(gene.value, Exception):
-                raise gene.value
-        else:
-            return population_method(ga, ga.population.mating_pool)
-
-    return new_method
-```
-
-#### Strong Check Exceptions
-
-Checks if any of the crossed genes has an exception. Very slow and not recommended. Consider instead checking if the chosen crossover individual method accepts the types of genes you wish to use.
-
-```python
-@EasyGA.Crossover_Methods._strong_check_exceptions
-```
-
-Code:
-
-```python
-def _strong_check_exceptions(population_method):
-    """Checks if every pair of selected chromosomes can be crossed.
-    Warning: Very slow, consider comparing the types of genes
-             allowed to the method used beforehand instead.
+def _check_weight(individual_method):
+    """Checks if the weight is between 0 and 1 before running.
+    Exception may occur when using ga.adapt, which will catch
+    the error and try again with valid weight.
     """
 
-    def new_method(ga, mating_pool):
+    def new_method(ga, parent_1, parent_2, weight):
 
-        next_population = list(population_method(ga, ga.population.mating_pool))
-
-        for chromosome in next_population:
-            for gene in chromosome:
-                if isinstance(gene.value, Exception):
-                    raise gene.value
+        if 0 < weight < 1:
+            return individual_method(ga, parent_1, parent_2, weight)
         else:
-            return next_population
+            raise ValueError("Weight must be between 0 and 1 when using the given crossover method.")
 
     return new_method
 ```
@@ -178,7 +151,6 @@ Code:
 
 ```python
 @_append_children_from_mating_pool
-@_weak_check_exceptions
 def sequential_selection(ga, mating_pool):
     """Select sequential pairs from the mating pool.
     Every parent is paired with the previous parent.
@@ -205,7 +177,6 @@ Code:
 
 ```python
 @_append_children_from_mating_pool
-@_weak_check_exceptions
 def random_selection(ga, mating_pool):
     """Select random pairs from the mating pool.
     Every parent is paired with a random parent.
@@ -221,7 +192,9 @@ def random_selection(ga, mating_pool):
 
 ### Individual Methods
 
-Crossover Individual methods are used to cross pairs of parents provided by the Crossover Population methods. Each pair of parents is combined to produce a child chromosome.
+Crossover Individual methods are used to cross pairs of parents provided by the Crossover Population methods. Each pair of parents is combined to produce a child chromosome. A weight parameter is used to determine which parent the child will become closer to. If the weight is closer to 0, the first parent is used less. If the weight is closer to 1, the second parent is used less.
+
+The exact formula for the weighted distribution is given by rand_num = (1-(1-x)^<sup>t</sup>)<sup>1/t</sup>, where x is a random value between 0 and 1 and t = 2*weight if weight < 0.5 or t = 0.5/(1-weight) if weight > 0.5. This produces random values between 0 and 1 with a skew towards the side the weight is on. This is then rescaled using lo + (hi-lo) * rand_num to get random values between lo and hi.
 
 #### Single Point
 
@@ -234,12 +207,27 @@ ga.crossover_individual_impl = EasyGA.Crossover_Methods.Individual.single_point
 Code:
 
 ```python
+@_check_weight
 @_genes_to_chromosome
-def single_point(ga, parent_1, parent_2):
+def single_point(ga, parent_1, parent_2, weight = 0.5):
     """Cross two parents by swapping genes at one random point."""
 
-    swap_index = random.randrange(len(parent_1))
-    return parent_1[:swap_index] + parent_2[swap_index:]
+    # Equally weighted indexes
+    if weight == 0.5:
+        swap_index = random.randrange(N)
+
+    # Use weighted random index.
+    else:
+        n = min(len(parent_1), len(parent_2))
+        t = 2*weight if (weight < 0.5) else 0.5 / (1-weight)
+        x = random.random()
+        swap_index = int(n * (1-(1-x)**t)**(1/t))
+
+    # Randomly choose which parent's genes are selected first.
+    if random.choice([True, False]):
+        return parent_1[:swap_index] + parent_2[swap_index:]
+    else:
+        return parent_2[:-swap_index] + parent_1[-swap_index:]
 ```
 
 #### Uniform
@@ -253,17 +241,83 @@ ga.crossover_individual_impl = EasyGA.Crossover_Methods.Individual.uniform
 Code:
 
 ```python
+@_check_weight
 @_genes_to_chromosome
-def uniform(ga, parent_1, parent_2):
+def uniform(ga, parent_1, parent_2, weight = 0.5):
     """Cross two parents by swapping all genes randomly."""
 
     for gene_pair in zip(parent_1, parent_2):
-        yield random.choice(gene_pair)
+        yield random.choice(gene_pair, cum_weights = [weight, 1])
 ```
 
 ### Arithmetic Methods
 
 The individual crossover methods also contain the arithmetic methods. Arithmetic methods are specific to numerical gene types and are not suitable for other data types, such as string genes. To cross two genes, a numerical value is chosen between them. This value may be selected randomly or as a weighted average.
+
+#### Average
+
+Average is another type of crossover individual arithmetic method. The average value of each gene is chosen from the parents. This method is useful for most problems with numerical genes.
+
+If a negative weight is given, this method turns into the extrapolate method.
+
+```python
+ga.crossover_individual_impl = EasyGA.Crossover_Methods.Individual.Arithmetic.average
+```
+
+Code:
+
+```python
+@_genes_to_chromosome
+@_values_to_genes
+def average(ga, parent_1, parent_2, weight = 0.5):
+    """Cross two parents by taking the average of the genes."""
+
+    values_1 = parent_1.gene_value_iter
+    values_2 = parent_2.gene_value_iter
+
+    for value_1, value_2 in zip(values_1, values_2):
+
+        value = weight*value_1 + (1-weight)*value_2
+
+        if type(value_1) == type(value_2) == int:
+            value = round(value + random.uniform(-0.5, 0.5))
+
+        yield value
+```
+
+#### Extrapolate
+
+Extrapolate is one type of crossover individual arithmetic method. Extrapolating is equivalent to averaging but with negative weights, which produces chromosomes which lie on the opposite side of the 1st parent compared to the 2nd parent. This method is useful for problems where the solution is best approached from only one direction, which makes averaging an infeasible crossover technique.
+
+If a negative weight is given, this method turns into the average method.
+
+```python
+ga.crossover_individual_impl = EasyGA.Crossover_Methods.Individual.Arithmetic.extrapolate
+```
+
+Code:
+
+```python
+@_genes_to_chromosome
+@_values_to_genes
+def extrapolate(ga, parent_1, parent_2, weight = 0.5):
+
+    """Cross two parents by extrapolating towards the first parent.
+    May result in gene values outside the expected domain.
+    """
+
+    values_1 = parent_1.gene_value_iter
+    values_2 = parent_2.gene_value_iter
+
+    for value_1, value_2 in zip(values_1, values_2):
+
+        value = (2-weight)*value_1 + (weight-1)*value_2
+
+        if type(value_1) == type(value_2) == int:
+            value = round(value + random.uniform(-0.5, 0.5))
+
+        yield value
+```
 
 #### Random
 
@@ -276,51 +330,33 @@ ga.crossover_individual_impl = EasyGA.Crossover_Methods.Individual.Arithmetic.ra
 Code:
 
 ```python
+@_check_weight
 @_genes_to_chromosome
 @_values_to_genes
-def random(ga, parent_1, parent_2):
+def random(ga, parent_1, parent_2, weight = 0.5):
     """Cross two parents by taking a random integer or float value between each of the genes."""
 
-    value_iter_1 = parent_1.gene_value_iter
-    value_iter_2 = parent_2.gene_value_iter
+    values_1 = parent_1.gene_value_iter
+    values_2 = parent_2.gene_value_iter
 
-    for value_1, value_2 in zip(value_iter_1, value_iter_2):
-        if type(value_1) == type(value_2) == int:
-            yield random.randint(*sorted([value_1, value_2]))
+    for value_1, value_2 in zip(values_1, values_2):
+
+        # Use equally weighted values.
+        if weight == 0.5:
+            value = random.uniform(value_1, value_2)
+
+        # Use weighted random value, which gives values closer
+        # to value_1 if weight < 0.5 or values closer to value_2
+        # if weight > 0.5.
         else:
-            try:
-                yield random.uniform([value_1, value_2])
-            except:
-                yield ValueError("Unhandled gene type found. Use integer or float genes.")
-```
+            t = 2*weight if (weight < 0.5) else 0.5 / (1-weight)
+            x = random.random()
+            value = value_1 + (value_2-value_1) * (1-(1-x)**t)**(1/t)
 
-#### Average
-
-Average is another type of crossover individual arithmetic method. The average value of each gene is chosen from the parents.
-
-```python
-ga.crossover_individual_impl = EasyGA.Crossover_Methods.Individual.Arithmetic.average
-```
-
-Code:
-
-```python
-@_genes_to_chromosome
-@_values_to_genes
-def average(ga, parent_1, parent_2):
-    """Cross two parents by taking the average value between each of the genes."""
-
-    value_iter_1 = parent_1.gene_value_iter
-    value_iter_2 = parent_2.gene_value_iter
-
-    for value_1, value_2 in zip(value_iter_1, value_iter_2):
         if type(value_1) == type(value_2) == int:
-            yield (value_1+value_2)//2
-        else:
-            try:
-                yield (value_1+value_2)/2
-            except:
-                raise ValueError("Could not take the average of the gene values. Use integer or float genes.")
+            value = round(value + random.uniform(-0.5, 0.5))
+
+        yield value
 ```
 
 ## Build your own
@@ -328,6 +364,8 @@ def average(ga, parent_1, parent_2):
 There are many crossover methods in the literature which may suit your specific problem better than any of the built-in methods. For example, your problem may involve 10 random integer genes from 0 to 100 such that the sum of all of the genes are equal to 100. This could represent a spending budget, with the genes representing where things are spent. For this problem you may want to take average integer genes rounded down and then adding 1 to random genes less than 100 until the total sum is 100.
 
 The built-in methods allow for easy defining of custom crossover methods without dealing with a lot of the GA structure. To define your own individual method for crossing two parents, you may return a collection of values, genes, or make the chromosome yourself.
+
+Note that you must accept the ga, the two parents, and the weight as inputs.
 
 Example:
 
@@ -344,7 +382,7 @@ ga = EasyGA.GA()
 # Custom implementation of the crossover individual method.
 @EasyGA.crossover_Methods._genes_to_chromosome
 @EasyGA.crossover_Methods._values_to_chromosome
-def crossover_individual_impl(ga, chromosome):
+def crossover_individual_impl(ga, parent_1, parent_2, weight):
 
     # get gene values
     value_iter_1 = parent_1.gene_value_iter
@@ -365,8 +403,8 @@ def crossover_individual_impl(ga, chromosome):
         # add onto a random gene
         index = random.randrange(len(value_list))
         if value_list[index] < 100:
-            value_list += 1
-            value_sum  += 1
+            value_list[index] += 1
+            value_sum += 1
 
     return value_list
 
