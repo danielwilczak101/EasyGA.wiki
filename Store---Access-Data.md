@@ -11,7 +11,7 @@ ga.database_name = 'database.db'
 
 
 #### Automated
-Saving to the local database is completely automated while using [ga.evolve()](https://github.com/danielwilczak101/EasyGA/wiki/Advanced-Setup#ways-to-run-your-genetic-algorithm#gaevolve) or [ga.evolve_generation() inside of ga.active](https://github.com/danielwilczak101/EasyGA/wiki/Advanced-Setup#ways-to-run-your-genetic-algorithm#while-gaactive)  to evolve the genetic algorithm.
+Saving to the local database is completely automated while using [ga.evolve()](https://github.com/danielwilczak101/EasyGA/wiki/Advanced-Setup#gaevolve) or [ga.evolve_generation() inside of ga.active](https://github.com/danielwilczak101/EasyGA/wiki/Advanced-Setup#while-gaactive)  to evolve the genetic algorithm.
 
 ## What does it save?
 There are two major sections that EasyGA saves. This can be broken down into two tables in the EasyGA database.
