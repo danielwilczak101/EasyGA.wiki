@@ -41,7 +41,7 @@ print(ga.database.get_total_generations())
 print(ga.database.get_highest_chromosome())
 # Get the lowest fitness of each generation
 print(ga.database.get_lowest_chromosome())
-# Get each generations total fitness sum from the database
+# Get each generations total fitness summed
 print(ga.database.get_generation_total_fitness())
 ```
 
