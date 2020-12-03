@@ -71,13 +71,17 @@ Check out the [ga.past_runs()](https://github.com/danielwilczak101/EasyGA/wiki/C
 
 ### Types of standard plots
 Choosing a plot can be done in two different ways. The difference between them is accessibility to the full range of Matplotlib. We've found that really only a few graphs are normally used so we made it easier for you to use. 
-#### Option 1
+
 ```Python
 ga.graph.type_of_plot = "bar"
 ga.graph.type_of_plot = "line"
 ga.graph.type_of_plot = "scatter"
 ```
 
+EasyGa allows to also change the yscale.By default it is set to "linear". To see all the available scales please see the matplotlib yscale documentation. 
+```Python
+ga.graph.yscale = "log"
+```
 
 ## Create your own using matplotlib and EasyGA graphing
 
