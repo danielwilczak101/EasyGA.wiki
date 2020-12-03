@@ -1,0 +1,1 @@
+Here we will talk about the adapt function for the built in methods
