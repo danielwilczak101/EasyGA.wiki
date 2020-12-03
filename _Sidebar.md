@@ -12,6 +12,7 @@
   * [Attributes](https://github.com/danielwilczak101/EasyGA/wiki/Advanced-Setup)
   * [Ways to Run](https://github.com/danielwilczak101/EasyGA/wiki/Advanced-Setup#ways-to-run-your-genetic-algorithm)
   * [Ways to Print](https://github.com/danielwilczak101/EasyGA/wiki/Advanced-Setup#ways-to-print)
+  * [Adapt](https://github.com/danielwilczak101/EasyGA/wiki/Adapt)
 
 ### Built-in Methods
   * [Introduction](https://github.com/danielwilczak101/EasyGA/wiki/Introduction)
@@ -20,7 +21,6 @@
   * [Crossover](https://github.com/danielwilczak101/EasyGA/wiki/Crossover)
   * [Mutation](https://github.com/danielwilczak101/EasyGA/wiki/Mutation)
   * [Survivor Selection](https://github.com/danielwilczak101/EasyGA/wiki/Survivor-Selection)
-  * [Adapt](https://github.com/danielwilczak101/EasyGA/wiki/Adapt)
   * [Termination Point](https://github.com/danielwilczak101/EasyGA/wiki/Termination-Point)
 
 ### Data
