@@ -40,6 +40,11 @@ sql_create_data_structure
 graph
 ```
 
+## Acessing stored config variables for past runs
+```Python
+PUT CODE TO SHOW USER HOW TO ACCESS CONFIG DATA
+```
+
 ## Past runs
 To see your past runs of your genetic algorithms. You can run a simple function that will give you a basic summery.
 ```Python
