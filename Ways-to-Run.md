@@ -1,6 +1,6 @@
 # Ways to Run your Genetic Algorithm
 ## ga.evolve()
-ga.evolve is the the easiest method to run the full genetic algorithm from start to the termination point. Of course this example only runs the default GA attributes so if you want to change them check out the [attributes section](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes#attributes).
+ga.evolve is the the easiest method to run the full genetic algorithm from start to the termination point. Of course this example only runs the default GA attributes so if you want to change them check out the [Basic Attributes](https://github.com/danielwilczak101/EasyGA/wiki/Basic-Setup#attributess) and [Advanced Attributes](https://github.com/danielwilczak101/EasyGA/wiki/Advanced-Attributes) section.
 ```Python
 import EasyGA
 
