@@ -21,7 +21,7 @@ There are two major sections that EasyGA saves. This can be broken down into two
 **config :** Stores all the configuration data the genetic algorithm was setup on. To see more detail see the [config table](https://github.com/danielwilczak101/EasyGA/wiki/Config-Table) page.
 
 ### Want to see past runs?
-Check out the (ga.past_runs())[https://github.com/danielwilczak101/EasyGA/wiki/Config-Table#past-runs] function on the config page to see a summery of your past ga runs. 
+Check out the [ga.past_runs()](https://github.com/danielwilczak101/EasyGA/wiki/Config-Table#past-runs) function on the config page to see a summery of your past ga runs. 
 
 ### Getting Data from the Database
 EasyGA comes with some [pre-built in functions](https://github.com/danielwilczak101/EasyGA/wiki/Store---Access-Data#easyga-built-in-functions) and  the ability to run [SQL commands directly](https://github.com/danielwilczak101/EasyGA/wiki/Store---Access-Data#direct-sql-commands) within the framework. This doesn't stop you from accessing the database.db file directly it just makes it easier.
