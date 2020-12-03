@@ -64,6 +64,9 @@ Lowest value chromosome is used to show the lowest value chromosome of each gene
 <br />
 <br />
 
+### Want to see past runs?
+Check out the [ga.past_runs()](https://github.com/danielwilczak101/EasyGA/wiki/Config-Table#past-runs) function on the config page to see a summery of your past ga runs. 
+
 ## Change the Graph
 
 ### Types of standard plots
