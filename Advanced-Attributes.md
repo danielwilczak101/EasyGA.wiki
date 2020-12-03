@@ -1,4 +1,4 @@
-
+## Size
 There are 2 variables that control the size of the GA.
 ```Python
 ga.chromosome_length   = 10           # Number of genes per chromosome
