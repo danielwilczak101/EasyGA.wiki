@@ -13,7 +13,7 @@ ga.graph.generation_total_fitness()
 ga.graph.show()
 ```
 
-Graphing each generations total fitness. The [standard EasyGA](https://github.com/danielwilczak101/EasyGA/wiki/Getting-Started-Guide#easyga-example) was used with 100 generations and a population size of 50.
+Graphing each generations total fitness. The [standard EasyGA](https://github.com/danielwilczak101/EasyGA/wiki/Getting-Started-Guide#easyga-example) fitness function was used with 100 generations and a population size of 50.
 
 #### Example of how total fitness is calculated
 ```bash
@@ -37,7 +37,7 @@ ga.graph.highest_value_chromosome()
 ga.graph.show()
 ```
 
-Highest value chromosome is used to show the highest value chromosome of each generation. The [standard EasyGA](https://github.com/danielwilczak101/EasyGA/wiki/Getting-Started-Guide#easyga-example) was used with 100 generations and a population size of 50.
+Highest value chromosome is used to show the highest value chromosome of each generation. The [standard EasyGA](https://github.com/danielwilczak101/EasyGA/wiki/Getting-Started-Guide#easyga-example) fitness function was used with 100 generations and a population size of 50.
 <br />
 <br />
 <br />
