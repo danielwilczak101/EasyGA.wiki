@@ -9,9 +9,9 @@
   * [Fitness Function](https://github.com/danielwilczak101/EasyGA/wiki/Basic-Setup#fitness-function)
 
 ### Advanced Setup
-  * [Attributes](https://github.com/danielwilczak101/EasyGA/wiki/Advanced-Setup)
-  * [Ways to Run](https://github.com/danielwilczak101/EasyGA/wiki/Advanced-Setup#ways-to-run-your-genetic-algorithm)
-  * [Ways to Print](https://github.com/danielwilczak101/EasyGA/wiki/Advanced-Setup#ways-to-print)
+  * [Attributes](https://github.com/danielwilczak101/EasyGA/wiki/Advanced-Attributes)
+  * [Ways to Run](https://github.com/danielwilczak101/EasyGA/wiki/Ways-to-Run)
+  * [Ways to Print](https://github.com/danielwilczak101/EasyGA/wiki/Ways-to-Print)
   * [Adapt](https://github.com/danielwilczak101/EasyGA/wiki/Adapt)
 
 ### Built-in Methods
