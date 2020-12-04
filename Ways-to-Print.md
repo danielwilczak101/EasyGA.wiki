@@ -2,9 +2,13 @@
 Functions that allow you to print the different parts of the population, chromosome, gene and different parameters like size, current generation etc.
 
 ```Python
-ga.print_generation()  # Print the current generation
-ga.print_best()        # Print the best chromosome in the population
-ga.print_population()  # Print the current population
+ga.print_generation()      # Print the current generation
+ga.print_population()      # Print the current population
+```
+To print a generations best and worst chromosome you can use these functions. The functions are automated based on how you setup your [target fitness type](https://github.com/danielwilczak101/EasyGA/wiki/Basic-Setup#target-fitness-type). By default it is set to get the best/highest values.
+```Python
+ga.print_best_chromosome() # Print the best chromosome in the population
+ga.print_worst_chromosome() # Print the best chromosome in the population
 ```
 
 ## Example
@@ -20,7 +24,7 @@ while ga.active():
     # Print the current generation
     ga.print_generation()
     # Print the best chromosome from that generations population
-    ga.print_best()
+    ga.print_best_chromosome()
     # If you want to show each population
     #ga.print_population()
     # To divide the print to make it easier to look at
