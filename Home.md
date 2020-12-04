@@ -10,7 +10,7 @@ Here you can learn all about the basics of getting started with EasyGA.
 * [Importing EasyGA](https://github.com/danielwilczak101/EasyGA/wiki/Getting-Started-Guide#Importing-EasyGA)
 * [EasyGA Example](https://github.com/danielwilczak101/EasyGA/wiki/Getting-Started-Guide#EasyGA-Example)
 
-### [Setup and Attributes](https://github.com/danielwilczak101/EasyGA/wiki/Setup-and-Attributes)
+### [Basic Setup](https://github.com/danielwilczak101/EasyGA/wiki/Basic-Setup)
 Here you can learn about all the different ways you can change the setup configuration of EasyGA.
 
 ### [How to use the Built In Methods](https://github.com/danielwilczak101/EasyGA/wiki/Introduction)
