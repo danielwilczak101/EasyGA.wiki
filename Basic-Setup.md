@@ -56,7 +56,7 @@ To create the genes inside of a chromosome use **either** the [ga.gene_impl](htt
 ## ga.gene_impl
 ga.gene_impl is used if you want to set all the genes to the same range with one function. 
 
-<img src="https://github.com/danielwilczak101/EasyGA/blob/media/images/gene_impl.jpg" width="900px">
+<img src="https://github.com/danielwilczak101/EasyGA/blob/media/images/gene_impl_new.jpg" width="900px">
 
 Here is an example that all genes with random integers between 1,10. 
 ```python
