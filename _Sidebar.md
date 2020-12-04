@@ -7,6 +7,7 @@
   * [Attributes](https://github.com/danielwilczak101/EasyGA/wiki/Basic-Setup#attributess)
   * [Gene / Chromosome](https://github.com/danielwilczak101/EasyGA/wiki/Basic-Setup#gene--chromosome-setup)
   * [Fitness Function](https://github.com/danielwilczak101/EasyGA/wiki/Basic-Setup#fitness-function)
+  * [Structure](https://github.com/danielwilczak101/EasyGA/wiki/Structure)
 
 ### Advanced Setup
   * [Attributes](https://github.com/danielwilczak101/EasyGA/wiki/Advanced-Attributes)
