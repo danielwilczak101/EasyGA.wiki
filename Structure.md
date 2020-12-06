@@ -32,7 +32,7 @@ etc
 #### Chromosome:
 To get access to one individual chromosome inside the population.
 ```Python
-# Get the first chromosome in the population
+# Get the first chromosome's gene list
 print(ga.population[0].gene_list)
 # Get the first chromosome's fitness
 print(ga.population[0].fitness)
