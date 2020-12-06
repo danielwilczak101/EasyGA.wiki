@@ -30,6 +30,7 @@ Chromosome - 4 [5][5][5][4][2][5][5][5][5][2] / Fitness = 7
 etc
 ```
 
+#### Chromosome:
 To get access to one individual chromosome inside the population.
 ```Python
 # Get the first chromosome in the population
@@ -42,8 +43,5 @@ Output:
 [5][5][5][4][2][5][5][5][5][5]
 8
 ```
-
-#### Chromosome:
-
 
 #### Gene:
