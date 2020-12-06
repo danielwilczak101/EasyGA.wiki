@@ -34,7 +34,7 @@ etc
 To get access to one individual chromosome inside the population.
 ```Python
 # Get the first chromosome in the population
-print(ga.population[0])
+print(ga.population[0].gene_list)
 # Get the first chromosome's fitness
 print(ga.population[0].fitness)
 ```
@@ -71,7 +71,8 @@ ga = EasyGA.GA()
 # Evolve the whole genetic algorithm until termination has been reached
 ga.evolve()
 
-print(ga.population[0])
+print(ga.population)
+print(ga.population[0].gene_list)
 print(ga.population[0].fitness)
 print(ga.population[0].gene_list[0])
 print(ga.population[0].gene_list[0].value)
@@ -79,19 +80,19 @@ print(ga.population[0].gene_list[0].fitness)
 ```
 Output:
 ```bash
-Chromosome - 0 [5][5][5][7][5][6][5][5][5][1] / Fitness = 7
-Chromosome - 1 [5][5][5][7][5][6][5][5][5][1] / Fitness = 7
-Chromosome - 2 [5][5][5][7][5][6][5][5][5][1] / Fitness = 7
-Chromosome - 3 [5][5][5][7][5][6][5][5][5][1] / Fitness = 7
-Chromosome - 4 [5][5][5][7][5][6][5][5][5][1] / Fitness = 7
-Chromosome - 5 [5][5][5][7][5][6][5][5][5][1] / Fitness = 7
-Chromosome - 6 [5][5][5][7][5][6][5][5][5][1] / Fitness = 7
-Chromosome - 7 [5][5][5][7][5][6][5][5][5][1] / Fitness = 7
-Chromosome - 8 [5][8][10][2][5][5][1][5][5][1] / Fitness = 5
-Chromosome - 9 [4][5][5][4][8][6][5][4][3][1] / Fitness = 3
+Chromosome - 0 [5][5][5][5][5][5][5][5][5][5] / Fitness = 10
+Chromosome - 1 [5][5][5][5][5][5][5][5][5][5] / Fitness = 10
+Chromosome - 2 [5][5][5][5][5][5][5][5][5][5] / Fitness = 10
+Chromosome - 3 [5][5][5][5][5][5][5][5][5][5] / Fitness = 10
+Chromosome - 4 [5][5][5][5][5][5][5][5][5][5] / Fitness = 10
+Chromosome - 5 [5][5][5][5][5][5][5][5][5][5] / Fitness = 10
+Chromosome - 6 [5][5][5][5][5][5][5][5][5][10] / Fitness = 9
+Chromosome - 7 [5][5][5][5][5][2][5][5][5][10] / Fitness = 8
+Chromosome - 8 [5][5][3][9][8][5][5][5][5][8] / Fitness = 6
+Chromosome - 9 [5][5][1][5][5][5][3][10][2][5] / Fitness = 6
 
-[5][5][5][7][5][6][5][5][5][1]
-7
+[5, 5, 5, 5, 5, 5, 5, 5, 5, 5]
+10
 [5]
 5
 None
