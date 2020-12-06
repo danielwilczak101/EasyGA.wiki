@@ -1,4 +1,4 @@
-On this page you will find how the structure goes from population to chromosome and finally gene.
+On this page you will find how the structure goes from generation->population->chromosome->gene.
 
 
 ### Each generation is its own population.
