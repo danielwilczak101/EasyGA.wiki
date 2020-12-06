@@ -30,7 +30,7 @@ etc
 ```
 
 #### Chromosome:
-To get access to one individual chromosome inside the population.
+To get access to one individual chromosomes gene list inside the population.
 ```Python
 # Get the first chromosome in the population
 print(ga.population[0].gene_list)
