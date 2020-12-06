@@ -26,7 +26,6 @@ Chromosome - 1 [5][5][5][4][2][5][5][5][5][5] / Fitness = 8
 Chromosome - 2 [5][5][5][4][2][5][5][5][5][5] / Fitness = 8
 Chromosome - 3 [5][5][5][4][2][5][5][5][5][5] / Fitness = 8
 Chromosome - 4 [5][5][5][4][2][5][5][5][5][2] / Fitness = 7
-
 etc
 ```
 
