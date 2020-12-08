@@ -32,7 +32,7 @@ The purpose of the present study was to design a flight control system with no p
 <br />
 <br />
 
-#### [Password Crack](https://github.com/danielwilczak101/EasyGA/wiki/Constraint-Problems):
+#### [Password Crack](https://github.com/danielwilczak101/EasyGA/wiki/Password-Crack):
 
 <img height="300px" align="left" src="https://github.com/danielwilczak101/EasyGA/blob/media/images/passwordCrackGrph.png" />
 
@@ -40,7 +40,7 @@ EasyGA can be used to improve the performance of other programs, even another ge
 
 The blue line on the graph shows the change in the number of generations it takes to crack a password over time. Initially, it can be seen that it takes thousands of generations to crack the password, then quickly converges and evens out in around 10 generations.
 
-[See full example here.](https://github.com/danielwilczak101/EasyGA/wiki/Constraint-Problems)
+[See full example here.](https://github.com/danielwilczak101/EasyGA/wiki/Password-Crack)
 
 <br />
 <br />
