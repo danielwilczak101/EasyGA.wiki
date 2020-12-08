@@ -1,4 +1,4 @@
-On this page you will find how the structure goes from generation->population->chromosome->gene.
+On this page you will find how the structure goes from generation->[population](https://github.com/danielwilczak101/EasyGA/wiki/Structure#population)->[chromosome](https://github.com/danielwilczak101/EasyGA/wiki/Structure#chromosome)->[gene](https://github.com/danielwilczak101/EasyGA/wiki/Structure#gene). It is very valuable to know the [data structure](https://github.com/danielwilczak101/EasyGA/wiki/Structure#data-structure) of EasyGA. This will help with creating your own fitness function and just a better overview of the whole system. 
 
 ![EasyGA Structure Picture](https://github.com/danielwilczak101/EasyGA/blob/media/images/structure_example.jpg)
 
@@ -97,4 +97,11 @@ print("The worst chromosome : ")
 for gene in worst_chromosome:
     print(gene, end = "")
 print(f"\nFitness : {worst_chromosome.fitness}")
+```
+Output:
+```bash
+The best chromosome : [5][9][1][10][5][4][5][10][2][2]
+Fitness : 3
+The worst chromosome : [8][4][8][2][2][10][1][4][8][1]
+Fitness : 0
 ```
