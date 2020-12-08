@@ -17,7 +17,7 @@ The blue curve represents the line x^2 + y^2 = 10 while the orange curve represe
 
 #### [Genetic Algorithm Robot](https://github.com/danielwilczak101/EasyGA/wiki/Genetic-Algorithm-Robot):
 
-<img height="300px" align="left" src="https://raw.githubusercontent.com/danielwilczak101/Genetic-Algorithm-Robot/media/images/two_robots.jpg" />
+<img height="200px" align="left" src="https://raw.githubusercontent.com/danielwilczak101/Genetic-Algorithm-Robot/media/images/two_robots.jpg" />
 
 An evolving altitude robot that was built off the EasyGA package.
 
