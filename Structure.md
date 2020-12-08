@@ -2,6 +2,17 @@ On this page you will find how the structure goes from generation->[population](
 
 ![EasyGA Structure Picture](https://github.com/danielwilczak101/EasyGA/blob/media/images/structure_1.jpg)
 
+All example work off of the EasyGA standard example. Just put any of the examples after the [ga.evolve()](https://github.com/danielwilczak101/EasyGA/wiki/Ways-to-Run#gaevolve) function.
+```Python
+import EasyGA
+
+# Create the genetic algorithm
+ga = EasyGA.GA()
+
+# Evolve the genetic algorithm
+ga.evolve()
+```
+
 ## Population:
 
 To get access to the population, just use the `ga.population` object. As mentioned above, the population may be used as a list of chromosomes. The population also includes additional attributes and methods related to various methods used within the ga, such as the ability to print a population directly:
