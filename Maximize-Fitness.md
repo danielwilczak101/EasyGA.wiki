@@ -29,7 +29,7 @@ def is_it_5(chromosome):
                 
         return fitness
 ```
-Full Example:
+#### Full Example:
 ```py
 # Create the Genetic algorithm
 ga = EasyGA.GA()
