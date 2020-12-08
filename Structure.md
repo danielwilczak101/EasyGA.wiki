@@ -1,6 +1,6 @@
 On this page you will find how the structure goes from generation->population->chromosome->gene.
 
-![](https://github.com/danielwilczak101/EasyGA/blob/media/images/structure_example.jpg)
+![EasyGA Structure Picture](https://github.com/danielwilczak101/EasyGA/blob/media/images/structure_example.jpg)
 
 ## Population:
 
