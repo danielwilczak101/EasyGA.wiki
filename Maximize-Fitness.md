@@ -4,10 +4,19 @@ You can easily change the fitness function to any function you want. A list of [
 def user_def_fitness(chromosome):
     pass
 ```
+
 Then set the ga.fitness_impl to your function:
 
 ```python
 ga.fitness_function_impl = user_def_fitness
+```
+
+If the fitness is to be maximized, which is also the default setting, then use any of the following:
+
+```python
+ga.target_fitness_type = 'max'
+ga.target_fitness_type = 'maximise'
+ga.target_fitness_type = 'maximize'
 ```
 
 #### The EasyGA default fitness function
@@ -67,23 +76,4 @@ Chromosome - 1 [10][5][9][5][5][3][9][4][5][3] / Fitness = 4
 Chromosome - 2 [10][5][9][5][5][3][9][9][5][3] / Fitness = 4
 Chromosome - 3 [10][5][9][5][5][3][9][4][5][3] / Fitness = 4
 etc
-```
-
-### Target Fitness Type
-EasyGA can either minimize or maximize the fitness depending on the target fitness type.
-
-If the fitness is to be minimized, then set it using any of the following:
-
-```python
-ga.target_fitness_type = 'min'
-ga.target_fitness_type = 'minimise'
-ga.target_fitness_type = 'minimize'
-```
-
-If the fitness is to be maximized, which is also the default setting, then use any of the following:
-
-```python
-ga.target_fitness_type = 'max'
-ga.target_fitness_type = 'maximise'
-ga.target_fitness_type = 'maximize'
 ```
