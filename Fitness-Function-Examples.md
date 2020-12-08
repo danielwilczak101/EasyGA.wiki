@@ -173,3 +173,61 @@ Chromosome - 1 [0][0][0][0][0][0][0][0][0][0] / Fitness = 0
 Chromosome - 2 [0][0][0][0][0][0][0][0][0][0] / Fitness = 0
 etc
 ```
+
+## Genetic Algorithm for password guessing:
+
+Get EasyGA to find out your sentence.
+```Python
+import EasyGA
+import random
+
+ga = EasyGA.GA()
+
+word = input("Please enter a word: \n")
+ga.chromosome_length = len(word)
+ga.fitness_goal = len(word)
+
+ga.population_size = 50
+ga.generation_goal = 10000
+
+
+def alpha_organizer(chromosome):
+
+    return sum(
+        1
+        for gene, letter
+        in zip(chromosome, word)
+        if gene.value == letter
+    )
+
+ga.fitness_function_impl = alpha_organizer
+
+ga.adapt_population_flag = False
+ga.adapt_rate = 0
+
+ga.gene_impl = lambda: random.choice(["A","a","B","b","C","c","D","d","E","e",
+                                      "F","f","G","g","H","h","I","i","J","j",
+                                      "K","k","L","l","M","m","N","n","O","o",
+                                      "P","p","Q","q","R","r","S","s","T","t",
+                                      "U","u","V","v","W","w","X","x","Y","y",
+                                      "Z","z"," "])
+
+ga.evolve()
+
+ga.print_generation()
+ga.print_population()
+
+ga.graph.highest_value_chromosome()
+ga.graph.show()
+```
+#### Output:
+```
+Current Generation 	: 170
+Chromosome - 0 [E][a][s][y][G][A] / Fitness = 6
+Chromosome - 1 [E][a][s][y][B][A] / Fitness = 5
+Chromosome - 2 [E][a][s][y][D][A] / Fitness = 5
+Chromosome - 3 [E][a][s][y][B][A] / Fitness = 5
+Chromosome - 4 [E][a][s][y][p][A] / Fitness = 5
+Chromosome - 5 [E][a][s][y][B][A] / Fitness = 5
+etc
+```
