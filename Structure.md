@@ -2,7 +2,7 @@ On this page you will find how the structure goes from generation->[population](
 
 ![EasyGA Structure Picture](https://github.com/danielwilczak101/EasyGA/blob/media/images/structure_1.jpg)
 
-All example work off of the EasyGA standard example. Just put any of the examples after the [ga.evolve()](https://github.com/danielwilczak101/EasyGA/wiki/Ways-to-Run#gaevolve) function.
+All examples work off of the EasyGA standard example. Just put any of the examples after the [ga.evolve()](https://github.com/danielwilczak101/EasyGA/wiki/Ways-to-Run#gaevolve) function.
 ```Python
 import EasyGA
 
