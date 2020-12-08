@@ -47,6 +47,9 @@ def is_it_5(chromosome):
 
 ga.fitness_function_impl = is_it_5
 
+# Create random genes from 0 to 10
+ga.gene_impl = lambda: random.randint(0, 10)
+
 ga.evolve()
 
 # Print your default genetic algorithm
