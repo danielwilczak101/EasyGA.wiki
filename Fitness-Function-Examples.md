@@ -47,50 +47,6 @@ Chromosome - 3 [10][5][9][5][5][3][9][4][5][3] / Fitness = 4
 etc
 ```
 
-
-### Minimize the fitness sum
- 
-gene_impl
-```py
-ga.gene_impl = lambda: random.randint(0, 10)
-```
-Fitness function
-```py
-ga.fitness_function_impl = lambda chromosome: sum(gene.get_value() for gene in chromosome.get_gene_list())
-```
-Full Example
-```py
-# Create the Genetic algorithm
-ga = EasyGA.GA()
-
-# Create 25 chromosomes each with 10 genes and 200 generations
-ga.population_size = 25
-ga.chromosome_length = 10
-ga.generation_goal = 200
-
-# Create random genes from 0 to 10
-ga.gene_impl = lambda: random.randint(0, 10)
-
-# Minimize the sum of the genes
-ga.fitness_function_impl = lambda chromosome: sum(gene.get_value() for gene in chromosome.get_gene_list())
-ga.target_fitness_type = 'min'
-
-ga.evolve()
-
-# Print your default genetic algorithm
-ga.print_generation()
-ga.print_population()
-```
-Output
-```bash
-Current Generation: 200
-Current population:
-Chromosome - 0 [0][0][0][0][0][0][0][0][0][0] / Fitness = 0
-Chromosome - 1 [0][0][0][0][0][0][0][0][0][0] / Fitness = 0
-Chromosome - 2 [0][0][0][0][0][0][0][0][0][0] / Fitness = 0
-etc
-```
-
 ### Crack the password
 Here you can see the password cracker example. It tries to crack the password of the string you gave it.
 
@@ -150,4 +106,48 @@ Chromosome - 16 [o][r][r][p][p][o][p][p] / Fitness = 1
 Chromosome - 17 [s][w][s][p][d][a][d][r] / Fitness = 1
 Chromosome - 18 [p][r][w][p][d][a][d][s] / Fitness = 1
 Chromosome - 19 [w][r][r][o][d][o][w][w] / Fitness = 1
+```
+
+
+### Minimize the fitness sum
+ 
+gene_impl
+```py
+ga.gene_impl = lambda: random.randint(0, 10)
+```
+Fitness function
+```py
+ga.fitness_function_impl = lambda chromosome: sum(gene.get_value() for gene in chromosome.get_gene_list())
+```
+Full Example
+```py
+# Create the Genetic algorithm
+ga = EasyGA.GA()
+
+# Create 25 chromosomes each with 10 genes and 200 generations
+ga.population_size = 25
+ga.chromosome_length = 10
+ga.generation_goal = 200
+
+# Create random genes from 0 to 10
+ga.gene_impl = lambda: random.randint(0, 10)
+
+# Minimize the sum of the genes
+ga.fitness_function_impl = lambda chromosome: sum(gene.get_value() for gene in chromosome.get_gene_list())
+ga.target_fitness_type = 'min'
+
+ga.evolve()
+
+# Print your default genetic algorithm
+ga.print_generation()
+ga.print_population()
+```
+Output
+```bash
+Current Generation: 200
+Current population:
+Chromosome - 0 [0][0][0][0][0][0][0][0][0][0] / Fitness = 0
+Chromosome - 1 [0][0][0][0][0][0][0][0][0][0] / Fitness = 0
+Chromosome - 2 [0][0][0][0][0][0][0][0][0][0] / Fitness = 0
+etc
 ```
