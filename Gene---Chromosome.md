@@ -1,4 +1,3 @@
-# Gene / Chromosome Setup
 To create the genes inside of a chromosome use **either** the [ga.gene_impl](https://github.com/danielwilczak101/EasyGA/wiki/Basic-Setup#gagene_impl) **or** [ga.chromosome_impl](https://github.com/danielwilczak101/EasyGA/wiki/Basic-Setup#gachromosome_impl).  **It is worth noting only one can be used at a time.**
 
 ## ga.gene_impl
