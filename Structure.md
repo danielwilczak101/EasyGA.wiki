@@ -1,47 +1,6 @@
 On this page you will find how the structure goes from generation->population->chromosome->gene.
 
-## Data Structure
-
-The data structure used may be treated largely as a list. The population may be used as a list of chromosomes. The chromosomes may be used as a list of genes. This includes basic operations such as:
-
-```python
-size_of_population = len(ga.population)
-
-best_chromosome = ga.population[0]
-
-for gene in best_chromosome:
-    print(gene)
-
-copied_list_of_genes = list(best_chromosome)
-```
-
-Full example:
-
-```python
-import EasyGA
-
-# Create the Genetic algorithm
-ga = EasyGA.GA()
-
-# Initialize the population
-ga.evolve_generation()
-
-population       = ga.population      # The population is sorted by best fitness.
-best_chromosome  = ga.population[0]   # The best chromosome in the population.
-worst_chromosome = ga.population[-1]  # The worst chromosome in the population.
-
-# Show the best chromosome and its fitness
-print("The best chromosome : ")
-for gene in best_chromosome:
-    print(gene, end = "")
-print(f"\nFitness : {best_chromosome.fitness}")
-
-# Show the worst chromosome and its fitness
-print("The worst chromosome : ")
-for gene in worst_chromosome:
-    print(gene, end = "")
-print(f"\nFitness : {worst_chromosome.fitness}")
-```
+![](https://github.com/danielwilczak101/EasyGA/blob/media/images/structure_example.jpg)
 
 ## Population:
 
@@ -95,4 +54,47 @@ Output:
 ```bash
 [5]
 5
+```
+
+## Data Structure
+
+The data structure used may be treated largely as a list. The population may be used as a list of chromosomes. The chromosomes may be used as a list of genes. This includes basic operations such as:
+
+```python
+size_of_population = len(ga.population)
+
+best_chromosome = ga.population[0]
+
+for gene in best_chromosome:
+    print(gene)
+
+copied_list_of_genes = list(best_chromosome)
+```
+
+Full example:
+
+```python
+import EasyGA
+
+# Create the Genetic algorithm
+ga = EasyGA.GA()
+
+# Initialize the population
+ga.evolve_generation()
+
+population       = ga.population      # The population is sorted by best fitness.
+best_chromosome  = ga.population[0]   # The best chromosome in the population.
+worst_chromosome = ga.population[-1]  # The worst chromosome in the population.
+
+# Show the best chromosome and its fitness
+print("The best chromosome : ")
+for gene in best_chromosome:
+    print(gene, end = "")
+print(f"\nFitness : {best_chromosome.fitness}")
+
+# Show the worst chromosome and its fitness
+print("The worst chromosome : ")
+for gene in worst_chromosome:
+    print(gene, end = "")
+print(f"\nFitness : {worst_chromosome.fitness}")
 ```
