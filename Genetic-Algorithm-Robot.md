@@ -8,9 +8,9 @@ We use the EasyGA python package and some ardunio code to use the robot. Check o
 
 # Instructions
 
-1.Assemble Robot. 
-2. Upload ardunio. 
-3. Run Python Code. 
+1. [Assemble Robot](#). 
+2. [Upload Ardunio Code](#). 
+3. [Run Python Code](#). 
 
 ### Python Code
 ```Python
