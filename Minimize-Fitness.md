@@ -1,0 +1,1 @@
+Put the instructions on how to minimize the functions
