@@ -40,10 +40,29 @@ sql_create_data_structure
 graph
 ```
 
-## Acessing stored config variables for past runs
+### Acessing stored config variables for past runs
 ```Python
-PUT CODE TO SHOW USER HOW TO ACCESS CONFIG DATA
+import EasyGA
+
+# Create the genetic algorithm
+ga = EasyGA.GA()
+
+# Evolve the genetic algorithm
+ga.evolve()
+
+# Return all the id's (run id numbers)
+print(ga.database.query_one_item("SELECT COUNT(DISTINCT id) FROM config;"))
+# Return the id, chromosome length, population size and generation goal for each run in the config table
+print(ga.database.query_all("SELECT id,chromosome_length,population_size,generation_goal FROM config;"))
 ```
-
-
+#### Output:
+```bash
+6
+[(1, '10', '75', '200'),
+ (2, '10', '75', '200'),
+ (3, '10', '10', '100'), 
+ (4, '10', '10', '100'),
+ (5, '10', '10', '100'),
+ (6, '10', '10', '100')]
+```
 
