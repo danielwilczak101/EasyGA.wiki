@@ -14,8 +14,65 @@ ga.fitness_function_impl = user_def_fitness
 If the fitness is to be minimized, then set it using any of the following:
 
 ```python
-ga.target_fitness_type = 'min'
-ga.target_fitness_type = 'minimise'
 ga.target_fitness_type = 'minimize'
+```
+
+Fitness function
+```py
+def user_def_fitness(chromosome):
+    """The sum of the gene values."""
+
+    fitness = 0
+
+    for gene in chromosome:
+        fitness += gene.value
+
+    return fitness
+
+ga.fitness_function_impl = user_def_fitness
+```
+Full Example
+```py
+# Create the Genetic algorithm
+ga = EasyGA.GA()
+
+# Create 25 chromosomes each with 10 genes and 200 generations
+ga.population_size = 25
+ga.chromosome_length = 10
+ga.generation_goal = 200
+
+# Create random genes from 0 to 10
+ga.gene_impl = lambda: random.randint(0, 10)
+
+# Minimize the sum of the genes
+ga.target_fitness_type = 'minimize'
+
+def user_def_fitness(chromosome):
+    """The sum of the gene values."""
+
+    fitness = 0
+
+    for gene in chromosome:
+        fitness += gene.value
+
+    return fitness
+
+ga.fitness_function_impl = user_def_fitness
+
+
+ga.evolve()
+
+# Print your default genetic algorithm
+ga.print_generation()
+ga.print_population()
+```
+Output
+```bash
+Current Generation: 200
+Current population:
+Chromosome - 0 [0][0][0][0][0][0][0][0][0][0] / Fitness = 0
+Chromosome - 1 [0][0][0][0][0][0][0][0][0][0] / Fitness = 0
+Chromosome - 2 [0][0][0][0][0][0][0][0][0][0] / Fitness = 0
+etc
 ```
 
