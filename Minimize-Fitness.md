@@ -5,10 +5,10 @@ ga.target_fitness_type = 'minimize'
 ```
 
 #### Fitness function
-
+The goal of this fitness function is to get all the genes to the smallest number. The best case scenario would be to get a chromosome with [0,0,0,0,0,0,0,0,0,0] which would have a fitness of zero.
 ```py
 def user_def_fitness(chromosome):
-    """The sum of the gene values. The goal of this fitness function is to get all the genes to the smallest number. The best case scenario would be to get a chromosome with [0,0,0,0,0,0,0,0,0,0] which would have a fitness of zero"""
+    """The sum of the gene values. """
 
     fitness = 0
 
