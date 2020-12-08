@@ -1,6 +1,6 @@
 On this page you will find how the structure goes from generation->[population](https://github.com/danielwilczak101/EasyGA/wiki/Structure#population)->[chromosome](https://github.com/danielwilczak101/EasyGA/wiki/Structure#chromosome)->[gene](https://github.com/danielwilczak101/EasyGA/wiki/Structure#gene). It is very valuable to know the [data structure](https://github.com/danielwilczak101/EasyGA/wiki/Structure#data-structure) of EasyGA. This will help with creating your own fitness function and just a better overview of the whole system. 
 
-![EasyGA Structure Picture](https://github.com/danielwilczak101/EasyGA/blob/media/images/structure_example.jpg)
+![EasyGA Structure Picture](https://github.com/danielwilczak101/EasyGA/blob/media/images/structure_1.jpg)
 
 ## Population:
 
