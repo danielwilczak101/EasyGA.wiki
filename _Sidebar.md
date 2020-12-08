@@ -29,7 +29,7 @@
   * [Store / Access Data](https://github.com/danielwilczak101/EasyGA/wiki/Store---Access-Data)
     * [Data Table](https://github.com/danielwilczak101/EasyGA/wiki/Data-Table)
     * [Config Table](https://github.com/danielwilczak101/EasyGA/wiki/Config-Table)
-    * [Past Runs]()
+    * [Access Past Runs](https://github.com/danielwilczak101/EasyGA/wiki/Access-Past-Runs)
   * [Graph Data](https://github.com/danielwilczak101/EasyGA/wiki/Graph-Data)
 
 ### Examples
