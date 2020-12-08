@@ -11,8 +11,11 @@ def user_def_fitness(chromosome):
     """The sum of the gene values. """
 
     fitness = 0
-
+    
+    # For each gene in the chromosome
     for gene in chromosome:
+        
+        # Add the genes value to the overall fitness
         fitness += gene.value
 
     return fitness
