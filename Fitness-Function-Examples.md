@@ -109,18 +109,28 @@ Chromosome - 19 [w][r][r][o][d][o][w][w] / Fitness = 1
 ```
 
 
-### Minimize the fitness sum
+### Minimize the fitness to all 0's
  
-gene_impl
+The goal of this example fitness function is to get all the genes to the smallest number. The best case scenario would be to get a chromosome with [0,0,0,0,0,0,0,0,0,0] which would have a fitness of zero.
 ```py
-ga.gene_impl = lambda: random.randint(0, 10)
+def user_def_fitness(chromosome):
+    """The sum of the gene values. Take each gene value
+     and add it to the chromosomes overall fitness."""
+
+    fitness = 0
+    
+    # For each gene in the chromosome
+    for gene in chromosome:
+        
+        # Add the genes value to the overall fitness
+        fitness += gene.value
+
+    return fitness
 ```
-Fitness function
+#### Full Example
 ```py
-ga.fitness_function_impl = lambda chromosome: sum(gene.get_value() for gene in chromosome.get_gene_list())
-```
-Full Example
-```py
+import EasyGA
+
 # Create the Genetic algorithm
 ga = EasyGA.GA()
 
@@ -133,8 +143,20 @@ ga.generation_goal = 200
 ga.gene_impl = lambda: random.randint(0, 10)
 
 # Minimize the sum of the genes
-ga.fitness_function_impl = lambda chromosome: sum(gene.get_value() for gene in chromosome.get_gene_list())
-ga.target_fitness_type = 'min'
+ga.target_fitness_type = 'minimize'
+
+def user_def_fitness(chromosome):
+    """The sum of the gene values."""
+
+    fitness = 0
+
+    for gene in chromosome:
+        fitness += gene.value
+
+    return fitness
+
+ga.fitness_function_impl = user_def_fitness
+
 
 ga.evolve()
 
