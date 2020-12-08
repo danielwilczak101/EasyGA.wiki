@@ -1,8 +1,6 @@
 If the fitness is to be maximized, which is also the default setting, then use any of the following:
 
 ```python
-ga.target_fitness_type = 'max'
-ga.target_fitness_type = 'maximise'
 ga.target_fitness_type = 'maximize'
 ```
 
