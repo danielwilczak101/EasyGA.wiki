@@ -15,5 +15,19 @@ The blue curve represents the line x^2 + y^2 = 10 while the orange curve represe
 <br />
 <br />
 
+#### [Genetic Algorithm Robot](https://github.com/danielwilczak101/EasyGA/wiki/Genetic-Algorithm-Robot):
+
+<img height="300px" align="left" src="https://raw.githubusercontent.com/danielwilczak101/Genetic-Algorithm-Robot/media/images/two_robots.jpg" />
+
+An evolving altitude robot that was built off the EasyGA package.
+
+The purpose of the present study was to design a flight control system with no pre-determined mathematical model, but instead using a genetic algorithm to maintain the optimal altitude.
+
+[See full example here.](https://github.com/danielwilczak101/EasyGA/wiki/Genetic-Algorithm-Robot)
+<br />
+<br />
+<br />
+<br />
+
 ## Add to Full examples
 As of right now you can just message any of the developers and we'll take a look at your example. More then likely we'll add it to the full example page.
