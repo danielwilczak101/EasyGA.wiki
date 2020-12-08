@@ -5,7 +5,7 @@
 
 ### Basic Setup
   * [Attributes](https://github.com/danielwilczak101/EasyGA/wiki/Basic-Setup#attributess)
-  * [Gene / Chromosome](https://github.com/danielwilczak101/EasyGA/wiki/Basic-Setup#gene--chromosome-setup)
+  * [Gene / Chromosome](https://github.com/danielwilczak101/EasyGA/wiki/Gene---Chromosome)
   * [Maximize Fitness](https://github.com/danielwilczak101/EasyGA/wiki/Maximize-Fitness)
   * [Minimize Fitness](#)
   * [Structure](https://github.com/danielwilczak101/EasyGA/wiki/Structure)
