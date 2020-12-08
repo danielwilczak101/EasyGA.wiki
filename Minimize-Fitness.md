@@ -20,6 +20,8 @@ ga.fitness_function_impl = user_def_fitness
 ```
 Full Example
 ```py
+import EasyGA
+
 # Create the Genetic algorithm
 ga = EasyGA.GA()
 
