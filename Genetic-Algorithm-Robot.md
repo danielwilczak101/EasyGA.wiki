@@ -9,8 +9,8 @@ We use the EasyGA python package and some ardunio code to use the robot. Check o
 # Instructions
 
 1. [Assemble Robot](#). 
-2. [Upload Ardunio Code](#). 
-3. [Run Python Code](#). 
+2. [Upload Ardunio Code](https://github.com/danielwilczak101/Genetic-Algorithm-Robot/blob/main/arduino.ino). 
+3. [Run Python Code](https://github.com/danielwilczak101/Genetic-Algorithm-Robot/blob/main/fitness.py). 
 
 ### Python Code
 ```Python
