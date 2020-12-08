@@ -19,10 +19,8 @@ def user_def_fitness(chromosome):
         fitness += gene.value
 
     return fitness
-
-ga.fitness_function_impl = user_def_fitness
 ```
-Full Example
+#### Full Example
 ```py
 import EasyGA
 
