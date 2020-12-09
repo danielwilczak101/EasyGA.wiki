@@ -23,6 +23,11 @@ The blue curve represents the line x^2 + y^2 = 10 while the orange curve represe
 
 The [traveling salesman problem](https://en.wikipedia.org/wiki/Travelling_salesman_problem) is a famous computer science problem. The problem is to find the shortest path through a set of points. Although the problem is considered [NP-hard](https://en.wikipedia.org/wiki/NP-hardness), it is possible to find heuristic (estimated) solutions using genetic algorithms.
 
+This may be done by interpreting a path as a sequence of genes in the chromosome. This then becomes a permutation problem and can be solved using the built-in `ga.permutation_chromosomes()` settings.
+
+<br />
+<br />
+<br />
 <br />
 <br />
 <br />
