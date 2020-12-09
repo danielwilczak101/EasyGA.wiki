@@ -47,5 +47,23 @@ The blue line on the graph shows the change in the number of generations it take
 <br />
 <br />
 
+#### [Genetic Word Algorithm](https://github.com/danielwilczak101/EasyGA/wiki/Genetic-Word-Algorithm)
+<img height="300px" align="left" src="https://github.com/danielwilczak101/EasyGA/blob/media/images/Figure_1.png" />
+
+EasyGA can be used to create and experiment with words and sentences of various degrees of complexity.
+
+
+The orange line in graph represents the growth in fitness as the algorithm evolves throughout the generations. The more generations that pass, the more accurate it becomes, until eventually it mimics the inputted string.
+
+[See full example here.](https://github.com/danielwilczak101/EasyGA/wiki/Genetic-Word-Algorithm)
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+
 ## Add to Full examples
 As of right now, you can just message any of the developers and we'll take a look at your example. More than likely we'll add it to the full example page.
