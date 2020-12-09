@@ -17,7 +17,7 @@ The blue curve represents the line x^2 + y^2 = 10 while the orange curve represe
 <br />
 <br />
 
-#### [Constraint Problems](https://github.com/danielwilczak101/EasyGA/wiki/Traveling-Salesman-Problem):
+#### [Traveling Salesman Problem](https://github.com/danielwilczak101/EasyGA/wiki/Traveling-Salesman-Problem):
 
 <img height="300px" align="left" src="https://i.imgur.com/WIf3hlI.jpg" />
 
