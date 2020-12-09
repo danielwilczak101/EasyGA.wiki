@@ -43,6 +43,8 @@ The purpose of the present study was to design a flight control system with no p
 <br />
 <br />
 <br />
+<br />
+<br />
 
 #### [Password Crack](https://github.com/danielwilczak101/EasyGA/wiki/Password-Crack):
 
