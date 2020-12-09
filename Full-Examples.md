@@ -3,13 +3,25 @@ Here you can see examples of creators using EasyGA.
 
 #### [Constraint Problems](https://github.com/danielwilczak101/EasyGA/wiki/Constraint-Problems):
 
-<img height="300px" align="left" src="https://github.com/danielwilczak101/EasyGA/blob/media/images/Constraint-Problems.png" />
+<img height="300px" align="left" src="https://i.imgur.com/xyPo0eh.jpg" />
 
 Some mathematical problems, such as linear programs, quadratic programs, and similar constraint-type problems may be solved using EasyGA.
 
 The blue curve represents the line x^2 + y^2 = 10 while the orange curve represents the line x^2 + 3xy - y^2 = 5. A scatter plot of the best, 5th best, and 10th best points from each generation are shown below. Initially, it can be seen that the results are generally scattered but eventually converge to the solution near the border of the orange curve.
 
 [See full example here.](https://github.com/danielwilczak101/EasyGA/wiki/Constraint-Problems)
+
+<br />
+<br />
+<br />
+<br />
+<br />
+
+#### [Constraint Problems](https://github.com/danielwilczak101/EasyGA/wiki/Traveling-Salesman-Problem):
+
+<img height="300px" align="left" src="https://i.imgur.com/WIf3hlI.jpg" />
+
+The [traveling salesman problem](https://en.wikipedia.org/wiki/Travelling_salesman_problem) is a famous computer science problem. The problem is to find the shortest path through a set of points. Although the problem is considered [NP-hard](https://en.wikipedia.org/wiki/NP-hardness), it is possible to find heuristic (estimated) solutions using genetic algorithms.
 
 <br />
 <br />
