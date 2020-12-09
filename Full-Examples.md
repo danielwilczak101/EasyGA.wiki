@@ -47,7 +47,7 @@ The blue line on the graph shows the change in the number of generations it take
 <br />
 <br />
 
-#### [Genetic Word Algorithm](https://github.com/danielwilczak101/EasyGA/wiki/Genetic-Word-Algorithm)
+#### [Genetic Word Algorithm:](https://github.com/danielwilczak101/EasyGA/wiki/Genetic-Word-Algorithm)
 <img height="300px" align="left" src="https://github.com/danielwilczak101/EasyGA/blob/media/images/Figure_1.png" />
 
 EasyGA can be used to create and experiment with words and sentences of various degrees of complexity.
