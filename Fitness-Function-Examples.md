@@ -174,9 +174,10 @@ Chromosome - 2 [0][0][0][0][0][0][0][0][0][0] / Fitness = 0
 etc
 ```
 
-## Genetic Algorithm for password guessing:
+## Genetic Algorithm for sentence guessing:
 
 Get EasyGA to find out your sentence.
+
 ```Python
 import EasyGA
 import random
