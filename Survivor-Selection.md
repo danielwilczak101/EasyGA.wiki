@@ -11,9 +11,6 @@ Survivor selection is the process responsible for filling the next generation wi
 
 <br />
 <br />
-<br />
-<br />
-
 
 ## Use for Survivor Selection
 
