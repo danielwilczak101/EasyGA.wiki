@@ -14,14 +14,6 @@ Parent selection is the process responsible for choosing chromosomes to add to t
 * [Build your own](https://github.com/danielwilczak101/EasyGA/wiki/Parent-Selection#build-your-own). 
 
 
-
-<br />
-<br />
-<br />
-<br />
-<br />
-
-
 ## Use for Parent Selection
 Parent selection chooses the chromosomes used to produce new chromosomes.
 
