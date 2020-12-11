@@ -6,10 +6,10 @@ Parent selection is the process responsible for choosing chromosomes to add to t
 * [Use for Parent Selection](https://github.com/danielwilczak101/EasyGA/wiki/Initialization#use-for-initialization). 
 * [Code for Parent Selection](https://github.com/danielwilczak101/EasyGA/wiki/Initialization#code-for-initialization). 
 * [Methods](https://github.com/danielwilczak101/EasyGA/wiki/Initialization#methods). 
-* [   Rank Selection](https://github.com/danielwilczak101/EasyGA/wiki/Parent-Selection#rank-selection). 
-* [ -- Tournament](https://github.com/danielwilczak101/EasyGA/wiki/Parent-Selection#tournament)
+* [ - Rank Selection](https://github.com/danielwilczak101/EasyGA/wiki/Parent-Selection#rank-selection). 
+* [ --- Tournament](https://github.com/danielwilczak101/EasyGA/wiki/Parent-Selection#tournament)
 * [ - Fitness Selection](https://github.com/danielwilczak101/EasyGA/wiki/Parent-Selection#fitness-selection).
-* [ -- Roulette](https://github.com/danielwilczak101/EasyGA/wiki/Parent-Selection#roulette) 
+* [ --- Roulette](https://github.com/danielwilczak101/EasyGA/wiki/Parent-Selection#roulette) 
 * [ - Stochastic](https://github.com/danielwilczak101/EasyGA/wiki/Parent-Selection#stochastic). 
 * [Build your own](https://github.com/danielwilczak101/EasyGA/wiki/Parent-Selection#build-your-own). 
 
