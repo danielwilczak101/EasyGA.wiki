@@ -11,9 +11,6 @@ Crossover is the process responsible for creating new chromosomes based on the m
 
 <br />
 <br />
-<br />
-<br />
-
 
 ## Use for Mutation
 Mutation is broken down into population and individual methods. The population methods are used to select chromosomes to mutate. The individual methods are used to mutate the selected chromosomes.
