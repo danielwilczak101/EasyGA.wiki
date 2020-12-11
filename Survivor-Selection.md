@@ -1,3 +1,20 @@
+<img height="300px" align="left" src="https://github.com/danielwilczak101/EasyGA/blob/media/images/surivior_selection.png" />
+
+Survivor selection is the process responsible for filling the next generation with enough chromosomes after the children are added.
+
+* [Use for Survivor Selection](https://github.com/danielwilczak101/EasyGA/wiki/Survivor-Selection#use-for-survivor-selection). 
+* [Code for Survivor Selection](https://github.com/danielwilczak101/EasyGA/wiki/Survivor-Selection#code-for-parent-selection). 
+* [Fill in Best](https://github.com/danielwilczak101/EasyGA/wiki/Survivor-Selection#fill-in-best). 
+* [Fill in Random](https://github.com/danielwilczak101/EasyGA/wiki/Survivor-Selection#fill-in-random). 
+* [Fill in Parents then Random](https://github.com/danielwilczak101/EasyGA/wiki/Survivor-Selection#fill-in-parents-then-random). 
+* [Build your own](https://github.com/danielwilczak101/EasyGA/wiki/Survivor-Selection#build-your-own). 
+
+<br />
+<br />
+<br />
+<br />
+
+
 ## Use for Survivor Selection
 
 Survivor selection chooses the chromosomes in the current population to be added onto the next population, along with all of the children that were already there.
