@@ -1,3 +1,4 @@
+<meta name="google-site-verification" content="kSu5d-r5SCvcnT5232YbkI6bHCR_3xV1bmUqFla4kSw" />
 <img src="https://github.com/danielwilczak101/EasyGA/blob/media/images/easyGA_logo.png">
 
 # What is EasyGA
