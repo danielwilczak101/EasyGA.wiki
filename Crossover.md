@@ -1,11 +1,13 @@
 <img height="300px" align="left" src="https://github.com/danielwilczak101/EasyGA/blob/media/images/crossover.png" />
 
-Initialization is the process of generating a new population based on attributes that can be specified in the code.
+Crossover is the process responsible for creating new chromosomes based on the mating pool and adding them to the population.
 
-* [Use for Initialization](https://github.com/danielwilczak101/EasyGA/wiki/Initialization#use-for-initialization). 
-* [Code for Initialization](https://github.com/danielwilczak101/EasyGA/wiki/Initialization#code-for-initialization). 
-* [Methods](https://github.com/danielwilczak101/EasyGA/wiki/Initialization#methods). 
-* [Build your own](https://github.com/danielwilczak101/EasyGA/wiki/Initialization#build-your-own). 
+* [Use for Crossover](https://github.com/danielwilczak101/EasyGA/wiki/Crossover#use-for-crossover). 
+* [Code for Crossover](https://github.com/danielwilczak101/EasyGA/wiki/Crossover#code-for-crossover-methods). 
+* [Population Methods](https://github.com/danielwilczak101/EasyGA/wiki/Crossover#population-methods). 
+* [Individual Methods](https://github.com/danielwilczak101/EasyGA/wiki/Crossover#individual-methods). 
+* [Arithmetic Methods](https://github.com/danielwilczak101/EasyGA/wiki/Crossover#arithmetic-methods). 
+* [Build your own](https://github.com/danielwilczak101/EasyGA/wiki/Crossover#build-your-own). 
 
 <br />
 <br />
