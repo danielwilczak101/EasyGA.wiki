@@ -21,8 +21,8 @@
   * [Initialization](https://github.com/danielwilczak101/EasyGA/wiki/Initialization)
   * [Parent Selection](https://github.com/danielwilczak101/EasyGA/wiki/Parent-Selection)
   * [Crossover](https://github.com/danielwilczak101/EasyGA/wiki/Crossover)
-  * [Mutation](https://github.com/danielwilczak101/EasyGA/wiki/Mutation)
   * [Survivor Selection](https://github.com/danielwilczak101/EasyGA/wiki/Survivor-Selection)
+  * [Mutation](https://github.com/danielwilczak101/EasyGA/wiki/Mutation)
   * [Termination Point](https://github.com/danielwilczak101/EasyGA/wiki/Termination-Point)
 
 ### Data
