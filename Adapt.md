@@ -1,5 +1,3 @@
-## Use for Adapt
-
 On its own, the GA will usually find good solutions quickly but struggle to improve the solutions, especially over large search spaces. To help it overcome this, an adapt function is built-in and broken down into two parts. The first part adapts the probabilities to help encourage better crossover or mutations to find the last solution. The second part adapts the population so that the chromosomes are not too far apart (largely useless) or too close (cannot help produce new values).
 
 Adapt probabilities tends to be useful in general, where the best probabilities are not known or may change depending on the population.
