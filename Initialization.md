@@ -3,10 +3,11 @@
 
 Initialization is the process of generating a new population from scratch.
 
-[Use for Initialization](https://github.com/danielwilczak101/EasyGA/wiki/Initialization#use-for-initialization)
-[Code for Initialization](https://github.com/danielwilczak101/EasyGA/wiki/Initialization#code-for-initialization)
-[Methods](https://github.com/danielwilczak101/EasyGA/wiki/Initialization#methods)
-[Build your own](https://github.com/danielwilczak101/EasyGA/wiki/Initialization#build-your-own)
+[Use for Initialization](https://github.com/danielwilczak101/EasyGA/wiki/Initialization#use-for-initialization). 
+[Code for Initialization](https://github.com/danielwilczak101/EasyGA/wiki/Initialization#code-for-initialization). 
+[Methods](https://github.com/danielwilczak101/EasyGA/wiki/Initialization#methods). 
+[Build your own](https://github.com/danielwilczak101/EasyGA/wiki/Initialization#build-your-own). 
+
 <br />
 <br />
 <br />
