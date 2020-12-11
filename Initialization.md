@@ -1,6 +1,7 @@
-<img height="300px" align="left" src="https://github.com/danielwilczak101/EasyGA/blob/media/images/initilization_1.png" />
 
-<br>
+<p align="center">
+  <img height="300px" align="left" src="https://github.com/danielwilczak101/EasyGA/blob/media/images/initilization_1.png" />
+</p>
 
 ## Use for Initialization
 This is the method that the initial population is made from.
