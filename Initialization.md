@@ -1,4 +1,3 @@
-
 <img height="300px" align="left" src="https://github.com/danielwilczak101/EasyGA/blob/media/images/initilization_1.png" />
 
 Initialization is the process of generating a new population based on attributes that can be specified in the code.
@@ -12,7 +11,6 @@ Initialization is the process of generating a new population based on attributes
 <br />
 <br />
 <br />
-
 
 ## Use for Initialization
 This is the method that the initial population is made from.
