@@ -1,4 +1,4 @@
-<img height="300px" align="left" src="https://github.com/danielwilczak101/EasyGA/blob/media/images/initilization.png" />
+<img height="300px" align="left" src="https://github.com/danielwilczak101/EasyGA/blob/media/images/initilization_1.png" />
 
 Some mathematical problems, such as linear programs, quadratic programs, and similar constraint-type problems may be solved using EasyGA.
 
