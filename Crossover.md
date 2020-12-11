@@ -1,3 +1,19 @@
+<img height="300px" align="left" src="https://github.com/danielwilczak101/EasyGA/blob/media/images/crossover.png" />
+
+Initialization is the process of generating a new population based on attributes that can be specified in the code.
+
+* [Use for Initialization](https://github.com/danielwilczak101/EasyGA/wiki/Initialization#use-for-initialization). 
+* [Code for Initialization](https://github.com/danielwilczak101/EasyGA/wiki/Initialization#code-for-initialization). 
+* [Methods](https://github.com/danielwilczak101/EasyGA/wiki/Initialization#methods). 
+* [Build your own](https://github.com/danielwilczak101/EasyGA/wiki/Initialization#build-your-own). 
+
+<br />
+<br />
+<br />
+<br />
+
+
+
 ## Use for Crossover
 
 Crossover is broken down into population and individual methods. The population methods are used to select pairs of parents from the mating pool. The individual methods are used to cross pairs of parents.
