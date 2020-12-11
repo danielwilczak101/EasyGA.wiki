@@ -1,10 +1,12 @@
 
 <img height="300px" align="left" src="https://github.com/danielwilczak101/EasyGA/blob/media/images/initilization_1.png" />
 
-Some mathematical problems, such as linear programs, quadratic programs, and similar constraint-type problems may be solved using EasyGA.
+Initialization is the process of generating a new population from scratch.
 
-The blue curve represents the line x^2 + y^2 = 10 while the orange curve represents the line x^2 + 3xy - y^2 = 5. A scatter plot of the best, 5th best, and 10th best points from each generation are shown below. Initially, it can be seen that the results are generally scattered but eventually converge to the solution near the border of the orange curve.
-
+[Use for Initialization](https://github.com/danielwilczak101/EasyGA/wiki/Initialization#use-for-initialization)
+[Code for Initialization](https://github.com/danielwilczak101/EasyGA/wiki/Initialization#code-for-initialization)
+[Methods](https://github.com/danielwilczak101/EasyGA/wiki/Initialization#methods)
+[Build your own](https://github.com/danielwilczak101/EasyGA/wiki/Initialization#build-your-own)
 <br />
 <br />
 <br />
