@@ -1,3 +1,19 @@
+<img height="300px" align="left" src="https://github.com/danielwilczak101/EasyGA/blob/media/images/parent_selection.png" />
+
+Parent selection is the process responsible for choosing chromosomes to add to the mating pool, which will be used to create the next generation.
+
+* [Use for Parent Selection](https://github.com/danielwilczak101/EasyGA/wiki/Initialization#use-for-initialization). 
+* [Code for Parent Selection](https://github.com/danielwilczak101/EasyGA/wiki/Initialization#code-for-initialization). 
+* [Methods](https://github.com/danielwilczak101/EasyGA/wiki/Initialization#methods). 
+* [Build your own](https://github.com/danielwilczak101/EasyGA/wiki/Initialization#build-your-own). 
+
+<br />
+<br />
+<br />
+<br />
+<br />
+
+
 ## Use for Parent Selection
 Parent selection chooses the chromosomes used to produce new chromosomes.
 
@@ -102,6 +118,8 @@ def _ensure_sorted(selection_method):
 
     return new_method
 ```
+
+## Methods
 
 ### Rank Selection
 Rank selection chooses parents based on their fitness ranking in the population. The best chromosome has some chance of becoming a parent, then the second best chromosome has a smaller chance of becoming a parent, etc., regardless of how close or far the fitness values are from each other.
