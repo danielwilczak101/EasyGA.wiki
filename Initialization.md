@@ -12,7 +12,6 @@ Initialization is the process of generating a new population based on attributes
 <br />
 <br />
 <br />
-<br />
 
 
 ## Use for Initialization
