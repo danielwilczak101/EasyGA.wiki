@@ -1,4 +1,3 @@
-# Ways to Print
 Functions that allow you to print the different parts of the population, chromosome, gene and different parameters like size, current generation etc.
 
 ```Python
