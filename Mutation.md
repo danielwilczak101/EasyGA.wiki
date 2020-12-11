@@ -1,3 +1,20 @@
+<img height="300px" align="left" src="https://github.com/danielwilczak101/EasyGA/blob/media/images/mutation.png" />
+
+Crossover is the process responsible for creating new chromosomes based on the mating pool and adding them to the population.
+
+* [Use for Mutation](https://github.com/danielwilczak101/EasyGA/wiki/Mutation#use-for-mutation). 
+* [Code for Mutation](https://github.com/danielwilczak101/EasyGA/wiki/Mutation#code-for-mutations). 
+* [Population Methods](https://github.com/danielwilczak101/EasyGA/wiki/Mutation#population-methods). 
+* [Individual Methods](https://github.com/danielwilczak101/EasyGA/wiki/Mutation#individual-methods). 
+* [Permutation Methods](https://github.com/danielwilczak101/EasyGA/wiki/Mutation#permutation-methods). 
+* [Build your own](https://github.com/danielwilczak101/EasyGA/wiki/Mutation#build-your-own). 
+
+<br />
+<br />
+<br />
+<br />
+
+
 ## Use for Mutation
 Mutation is broken down into population and individual methods. The population methods are used to select chromosomes to mutate. The individual methods are used to mutate the selected chromosomes.
 
