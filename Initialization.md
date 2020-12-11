@@ -1,5 +1,5 @@
 
-<p align="center" height="300px">
+<p align="center" style="height:300px;">
   <img height="300px" align="left" src="https://github.com/danielwilczak101/EasyGA/blob/media/images/initilization_1.png" />
 </p>
 
