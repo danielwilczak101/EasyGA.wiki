@@ -11,10 +11,6 @@ Crossover is the process responsible for creating new chromosomes based on the m
 
 <br />
 <br />
-<br />
-<br />
-
-
 
 ## Use for Crossover
 
