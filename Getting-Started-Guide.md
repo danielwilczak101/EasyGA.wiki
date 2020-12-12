@@ -56,4 +56,8 @@ Chromosome - 6 [8][10][5][5][4][1][1][9][5][3] / Fitness = 3
 Chromosome - 7 [8][10][5][5][4][1][2][9][5][3] / Fitness = 3
 Chromosome - 8 [8][10][5][5][4][1][2][9][9][3] / Fitness = 2
 Chromosome - 9 [7][1][4][7][9][2][6][5][2][5] / Fitness = 2
+
+<pre>
+<a href="https://github.com/danielwilczak101/EasyGA/wiki/">My link</a>
+</pre>
 ```
