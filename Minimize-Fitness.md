@@ -36,7 +36,7 @@ ga.generation_goal = 200
 # Create random genes from 0 to 10
 ga.gene_impl = lambda: random.randint(0, 10)
 
-# Minimize the sum of the genes
+# Make the package minimize the fitness
 ga.target_fitness_type = 'minimize'
 
 def user_def_fitness(chromosome):
