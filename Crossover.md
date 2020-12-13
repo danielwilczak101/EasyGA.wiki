@@ -2,14 +2,14 @@
 
 Crossover is the process responsible for creating new chromosomes based on the mating pool and adding them to the population.
 
-* [Use for Crossover](https://github.com/danielwilczak101/EasyGA/wiki/Crossover#use-for-crossover). 
+* [Use for Crossover](https://github.com/danielwilczak101/EasyGA/wiki/Crossover#use-for-crossover).
 * [Code for Crossover](https://github.com/danielwilczak101/EasyGA/wiki/Crossover#code-for-crossover-methods).
-* [ - Decorators ](https://github.com/danielwilczak101/EasyGA/wiki/Crossover#decorators).
-* [ - Population Methods](https://github.com/danielwilczak101/EasyGA/wiki/Crossover#population-methods). 
-* [ - Individual Methods](https://github.com/danielwilczak101/EasyGA/wiki/Crossover#individual-methods). 
-* [ --- Arithmetic Methods](https://github.com/danielwilczak101/EasyGA/wiki/Crossover#arithmetic-methods). 
-* [ --- Permutation Methods](https://github.com/danielwilczak101/EasyGA/wiki/Crossover#arithmetic-methods). 
-* [Build your own](https://github.com/danielwilczak101/EasyGA/wiki/Crossover#build-your-own). 
+* [ - Decorators](https://github.com/danielwilczak101/EasyGA/wiki/Crossover#decorators).
+* [ - Population Methods](https://github.com/danielwilczak101/EasyGA/wiki/Crossover#population-methods).
+* [ - Individual Methods](https://github.com/danielwilczak101/EasyGA/wiki/Crossover#individual-methods).
+* [ --- Arithmetic Methods](https://github.com/danielwilczak101/EasyGA/wiki/Crossover#arithmetic-methods).
+* [ --- Permutation Methods](https://github.com/danielwilczak101/EasyGA/wiki/Crossover#arithmetic-methods).
+* [Build your own](https://github.com/danielwilczak101/EasyGA/wiki/Crossover#build-your-own).
 
 View the [source code here](https://github.com/danielwilczak101/EasyGA/blob/master/src/crossover/crossover_methods.py).
 
