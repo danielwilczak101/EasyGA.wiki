@@ -65,44 +65,41 @@ def adapt_probabilities(self):
     best_chromosome = self.population[0]
     tol = lambda i: self.dist(best_chromosome, self.population[i])
 
-    # Change rates with:
-    multiplier = 1 + self.adapt_probability_rate
-
     # Too few converged: cross more and mutate less
     if tol(amount_converged//2) > tol(amount_converged//4)*2:
 
-        self.selection_probability = min(
-            self.max_selection_probability,
-            self.selection_probability * multiplier
-        )
+        self.selection_probability = sum((
+            self.adapt_probability_rate * self.max_selection_probability,
+            (1-self.adapt_probability_rate) * self.selection_probability
+        ))
 
-        self.chromosome_mutation_rate = max(
-            self.min_chromosome_mutation_rate,
-            self.chromosome_mutation_rate / multiplier
-        )
+        self.chromosome_mutation_rate = sum((
+            self.adapt_probability_rate * self.min_chromosome_mutation_rate,
+            (1-self.adapt_probability_rate) * self.chromosome_mutation_rate
+        ))
 
-        self.gene_mutation_rate = max(
-            self.min_gene_mutation_rate,
-            self.gene_mutation_rate / multiplier
-        )
+        self.gene_mutation_rate = sum((
+            self.adapt_probability_rate * self.min_gene_mutation_rate,
+            (1-self.adapt_probability_rate) * self.gene_mutation_rate
+        ))
 
     # Too many converged: cross less and mutate more
     else:
 
-        self.selection_probability = max(
-            self.min_selection_probability,
-            self.selection_probability / multiplier
-        )
+        self.selection_probability = sum((
+            self.adapt_probability_rate * self.min_selection_probability,
+            (1-self.adapt_probability_rate) * self.selection_probability
+        ))
 
-        self.chromosome_mutation_rate = min(
-            self.max_chromosome_mutation_rate,
-            self.chromosome_mutation_rate * multiplier
-        )
+        self.chromosome_mutation_rate = sum((
+            self.adapt_probability_rate * self.max_chromosome_mutation_rate,
+            (1-self.adapt_probability_rate) * self.chromosome_mutation_rate
+        ))
 
-        self.gene_mutation_rate = min(
-            self.max_gene_mutation_rate,
-            self.gene_mutation_rate * multiplier
-        )
+        self.gene_mutation_rate = sum((
+            self.adapt_probability_rate * self.max_gene_mutation_rate,
+            (1-self.adapt_probability_rate) * self.gene_mutation_rate
+        ))
 ```
 
 ### Adapt Probability Rate
@@ -120,14 +117,14 @@ To avoid changing the initial rates too drastically, the rates may be bounded.
 ```python
 # Defaults
 
-ga.max_selection_probability = 0.99
-ga.min_selection_probability = 0.01
+ga.max_selection_probability = 0.75
+ga.min_selection_probability = 0.25
 
-ga.max_chromosome_mutation_rate = 0.20
-ga.min_chromosome_mutation_rate = 0.01
+ga.max_chromosome_mutation_rate = min(ga.chromosome_mutation_rate*2, (1+ga.chromosome_mutation_rate)/2)
+ga.min_chromosome_mutation_rate = ga.chromosome_mutation_rate/2
 
-ga.max_gene_mutation_rate = ga.gene_mutation_rate
-ga.min_gene_mutation_rate = ga.gene_mutation_rate
+ga.max_gene_mutation_rate = 1.00
+ga.min_gene_mutation_rate = 0.00
 ```
 
 ## Adapt Population
@@ -156,30 +153,25 @@ def adapt_population(self):
 
     # First non-zero tolerance after amount_converged/4
     for i in range(amount_converged//4, len(self.population)):
-        if tol(i) > 0:
+        if (tol_i := tol(i)) > 0:
             break
 
-        # First significantly different tolerance
-        for j in range(i, len(self.population)):
-            if tol(j) > 2*tol(i):
-                break
-
-    # Second significantly different tolerance
-    for k in range(j, len(self.population)):
-        if tol(k) > 2*tol(j):
+    # First significantly different tolerance
+    for j in range(i, len(self.population)):
+        if (tol_j := tol(j)) > 2*tol_i:
             break
 
     # Strongly cross the best chromosome with the worst chromosomes
     for n in range(i, len(self.population)):
 
         # Strongly cross with the best chromosome
-        # May reject negative weight
+        # May reject negative weight or division by 0
         try:
             self.population[n] = self.crossover_individual_impl(
                 self,
                 self.population[n],
                 best_chromosome,
-                min(0.25, (2*tol(n) - tol(j)) / tol(n))
+                min(0.25, 2 * tol_j / (tol(n) - tol_j))
             )
 
         # If negative weights can't be used,
@@ -188,17 +180,22 @@ def adapt_population(self):
             self.population[n] = self.crossover_individual_impl(
                 self,
                 self.population[n],
-                self.population[k],
+                self.population[j],
                 0.75
             )
 
         # Update fitnesses
         self.population[n].fitness = self.fitness_function_impl(self.population[n])
 
-        if self.target_fitness_type == 'max' and self.population[n].fitness > best_chromosome.fitness:
-            best_chromosome = self.population[n]
+        # Update best chromosome
+        if self.target_fitness_type == 'max':
+            cond = (self.population[n].fitness > best_chromosome.fitness)
 
-        elif self.target_fitness_type == 'min' and self.population[n].fitness < best_chromosome.fitness:
+        if self.target_fitness_type == 'min':
+            cond = (self.population[n].fitness < best_chromosome.fitness)
+
+        if cond:
+            tol_j = tol(j)
             best_chromosome = self.population[n]
 
     self.population.sort_by_best_fitness(self)
