@@ -9,6 +9,8 @@ Crossover is the process responsible for creating new chromosomes based on the m
 * [Arithmetic Methods](https://github.com/danielwilczak101/EasyGA/wiki/Crossover#arithmetic-methods). 
 * [Build your own](https://github.com/danielwilczak101/EasyGA/wiki/Crossover#build-your-own). 
 
+View the [source code here](https://github.com/danielwilczak101/EasyGA/blob/master/src/crossover/crossover_methods.py).
+
 <br />
 <br />
 
@@ -39,12 +41,14 @@ ga.crossover_individual_impl = EasyGA.Crossover_Methods.Individual.single_point 
 #ga.crossover_individual_impl = EasyGA.Crossover_Methods.Individual.Arithmetic.average
 #ga.crossover_individual_impl = EasyGA.Crossover_Methods.Individual.Arithmetic.extrapolate
 #ga.crossover_individual_impl = EasyGA.Crossover_Methods.Individual.Arithmetic.random
+#ga.crossover_individual_impl = EasyGA.Crossover_Methods.Individual.Permutation.ox1
 
 # Run everything.
 ga.evolve()
 ```
 
 ## Code for Crossover Methods
+View the [source code here](https://github.com/danielwilczak101/EasyGA/blob/master/src/crossover/crossover_methods.py).
 
 Crossover population methods work by selecting pairs parents from the mating pool and then crossing them. The new chromosome is made using the crossover individual methods and is saved in the next population. Crossover individual methods work by returning a new chromosome by crossing two parents.
 
