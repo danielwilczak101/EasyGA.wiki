@@ -96,7 +96,7 @@ def fill_in_random(ga):
     """Fills in the next population with random chromosomes from the last population"""
 
     needed_amount = len(ga.population) - len(ga.population.next_population)
-   return random.sample(ga.population, needed_amount)
+    return random.sample(ga.population, needed_amount)
 ```
 
 ### Fill in Parents then Random
