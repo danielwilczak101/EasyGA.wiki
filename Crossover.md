@@ -48,6 +48,14 @@ ga.evolve()
 
 Crossover population methods work by selecting pairs parents from the mating pool and then crossing them. The new chromosome is made using the crossover individual methods and is saved in the next population. Crossover individual methods work by returning a new chromosome by crossing two parents.
 
+A local helper function `randround` is used to round up or down randomly, depending on which is closer. These are used to keep integer genes in some methods.
+
+```python
+# Round to an integer near x with higher probability
+# the closer it is to that integer.
+randround = lambda x: int(x + random.random())
+```
+
 ### Decorators
 
 Decorators make it easier to write crossover methods. EasyGA comes with several built-in decorators.
@@ -173,10 +181,10 @@ def sequential_selection(ga, mating_pool):
 
     for index in range(len(mating_pool)):    # for each parent in the mating pool
         yield ga.crossover_individual_impl(  #     apply crossover to
-                  ga,                        # 
-                  mating_pool[index],        #         the parent and
-                  mating_pool[index-1]       #         the previous parent
-              )
+            ga,                              # 
+            mating_pool[index],              #         the parent and
+            mating_pool[index-1]             #         the previous parent
+        )
 ```
 
 #### Random Selection
@@ -198,10 +206,10 @@ def random_selection(ga, mating_pool):
 
     for parent in mating_pool:                # for each parent in the mating pool
         yield ga.crossover_individual_impl(   #     apply crossover to
-                  ga,                         # 
-                  parent,                     #         the parent and
-                  random.choice(mating_pool)  #         a random parent
-              )
+            ga,                               # 
+            parent,                           #         the parent and
+            random.choice(mating_pool)        #         a random parent
+        )
 ```
 
 ### Individual Methods
@@ -371,6 +379,57 @@ def random(ga, parent_1, parent_2, weight = 0.5):
             value = round(value + random.uniform(-0.5, 0.5))
 
         yield value
+```
+
+### Permutation Methods
+The individual crossover methods also contain the permutation methods. Permutation methods are specific to chromosomes based on permutating values e.g. a random shuffling of values.
+
+#### OX1
+OX1 is one type of crossover individual permutation method. A random segment of genes is taken from one parent and the remaining genes from the second parent are filled in sequentially.
+
+```python
+ga.crossover_individual_impl = EasyGA.Crossover_Methods.Individual.Permutation.ox1
+```
+
+Code:
+
+```python
+@_check_weight
+@_genes_to_chromosome
+def ox1(ga, parent_1, parent_2, weight = 0.5):
+    """Cross two parents by slicing out a random part of one parent
+    and then filling in the rest of the genes from the second parent."""
+
+    # Swap with weighted probability so that most of the genes
+    # are taken directly from parent 1.
+    if random.choices([0, 1], cum_weights = [weight, 1]) == 1:
+        parent_1, parent_2 = parent_2, parent_1
+
+    # Extract genes from parent 1 between two random indexes
+    index_2 = random.randrange(1, len(parent_1))
+    index_1 = random.randrange(index_2)
+
+    # Create copies of the gene lists
+    gene_list_1 = [None]*index_1 + parent_1[index_1:index_2] + [None]*(len(parent_1)-index_2)
+    gene_list_2 = list(parent_2)
+
+    input_index = 0
+
+    # For each gene from the second parent
+    for _ in range(len(gene_list_2)):
+
+        # Remove it if it is already used
+        if gene_list_2[-1] in gene_list_1:
+            gene_list_2.pop(-1)
+
+        # Add it if it has not been used
+        else:
+            if input_index == index_1:
+                input_index = index_2
+            gene_list_1[input_index] = gene_list_2.pop(-1)
+            input_index += 1
+
+    return gene_list_1
 ```
 
 ## Build your own
