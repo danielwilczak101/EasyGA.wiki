@@ -1,6 +1,6 @@
 # Ways to Run your Genetic Algorithm
-## ga.evolve()
-ga.evolve is the the easiest method to run the full genetic algorithm from start to the termination point. Of course this example only runs the default GA attributes so if you want to change them check out the [Basic Attributes](https://github.com/danielwilczak101/EasyGA/wiki/Basic-Setup#attributess) and [Advanced Attributes](https://github.com/danielwilczak101/EasyGA/wiki/Advanced-Attributes) section.
+## `ga.evolve(number_of_generations, consider_termination)`
+ga.evolve is the the easiest method to run the full genetic algorithm the specified number of generations or until termination if considered. If the number of generations is not specified, it runs indefinitely or until termination if considered. Of course this example only runs the default GA attributes so if you want to change them check out the [Basic Attributes](https://github.com/danielwilczak101/EasyGA/wiki/Basic-Setup#attributess) and [Advanced Attributes](https://github.com/danielwilczak101/EasyGA/wiki/Advanced-Attributes) section.
 ```Python
 import EasyGA
 
@@ -41,7 +41,7 @@ ga = EasyGA.GA()
 
 while ga.active():
     # Evolve only a certain number of generations
-    ga.evolve_generation(5)
+    ga.evolve(5)
     # Print the current generation
     ga.print_generation()
     # Print the best chromosome from that generations population
