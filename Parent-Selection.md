@@ -5,14 +5,10 @@ Parent selection is the process responsible for choosing chromosomes to add to t
 
 * [Use for Parent Selection](https://github.com/danielwilczak101/EasyGA/wiki/Initialization#use-for-initialization).
 * [Code for Parent Selection](https://github.com/danielwilczak101/EasyGA/wiki/Initialization#code-for-initialization).
-* [Methods](https://github.com/danielwilczak101/EasyGA/wiki/Initialization#methods).
-* [ - Rank Selection](https://github.com/danielwilczak101/EasyGA/wiki/Parent-Selection#rank-selection).
-* [ --- Tournament](https://github.com/danielwilczak101/EasyGA/wiki/Parent-Selection#tournament).
-* [ --- Stochastic Geometric](https://github.com/danielwilczak101/EasyGA/wiki/Parent-Selection#stochastic-geometric).
-* [ --- Stochastic Arithmetic](https://github.com/danielwilczak101/EasyGA/wiki/Parent-Selection#stochastic-arithmetic).
-* [ - Fitness Selection](https://github.com/danielwilczak101/EasyGA/wiki/Parent-Selection#fitness-selection).
-* [ --- Roulette](https://github.com/danielwilczak101/EasyGA/wiki/Parent-Selection#roulette).
-* [ --- Stochastic](https://github.com/danielwilczak101/EasyGA/wiki/Parent-Selection#stochastic).
+* [ - Decorators](https://github.com/danielwilczak101/EasyGA/wiki/Initialization#decorators).
+* [ - Methods](https://github.com/danielwilczak101/EasyGA/wiki/Initialization#methods).
+* [ --- Rank Selection](https://github.com/danielwilczak101/EasyGA/wiki/Parent-Selection#rank-selection).
+* [ --- Fitness Selection](https://github.com/danielwilczak101/EasyGA/wiki/Parent-Selection#fitness-selection).
 * [Build your own](https://github.com/danielwilczak101/EasyGA/wiki/Parent-Selection#build-your-own).
 
 View the [source code here](https://github.com/danielwilczak101/EasyGA/blob/master/src/parent_selection/parent_selection_methods.py).
