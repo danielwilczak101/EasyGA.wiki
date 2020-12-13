@@ -3,14 +3,16 @@
 Parent selection is the process responsible for choosing chromosomes to add to the mating pool, which will be used to create the next generation.
 
 
-* [Use for Parent Selection](https://github.com/danielwilczak101/EasyGA/wiki/Initialization#use-for-initialization). 
-* [Code for Parent Selection](https://github.com/danielwilczak101/EasyGA/wiki/Initialization#code-for-initialization). 
-* [Methods](https://github.com/danielwilczak101/EasyGA/wiki/Initialization#methods). 
-* [ - Rank Selection](https://github.com/danielwilczak101/EasyGA/wiki/Parent-Selection#rank-selection). 
-* [ --- Tournament](https://github.com/danielwilczak101/EasyGA/wiki/Parent-Selection#tournament)
+* [Use for Parent Selection](https://github.com/danielwilczak101/EasyGA/wiki/Initialization#use-for-initialization).
+* [Code for Parent Selection](https://github.com/danielwilczak101/EasyGA/wiki/Initialization#code-for-initialization).
+* [Methods](https://github.com/danielwilczak101/EasyGA/wiki/Initialization#methods).
+* [ - Rank Selection](https://github.com/danielwilczak101/EasyGA/wiki/Parent-Selection#rank-selection).
+* [ --- Tournament](https://github.com/danielwilczak101/EasyGA/wiki/Parent-Selection#tournament).
+* [ --- Tournament](https://github.com/danielwilczak101/EasyGA/wiki/Parent-Selection#stochastic-geometric).
+* [ --- Tournament](https://github.com/danielwilczak101/EasyGA/wiki/Parent-Selection#stochastic-arithmetic).
 * [ - Fitness Selection](https://github.com/danielwilczak101/EasyGA/wiki/Parent-Selection#fitness-selection).
-* [ --- Roulette](https://github.com/danielwilczak101/EasyGA/wiki/Parent-Selection#roulette) 
-* [ - Stochastic](https://github.com/danielwilczak101/EasyGA/wiki/Parent-Selection#stochastic). 
+* [ --- Roulette](https://github.com/danielwilczak101/EasyGA/wiki/Parent-Selection#roulette).
+* [ --- Stochastic](https://github.com/danielwilczak101/EasyGA/wiki/Parent-Selection#stochastic).
 * [Build your own](https://github.com/danielwilczak101/EasyGA/wiki/Parent-Selection#build-your-own).
 
 View the [source code here](https://github.com/danielwilczak101/EasyGA/blob/master/src/parent_selection/parent_selection_methods.py).
