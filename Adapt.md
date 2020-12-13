@@ -22,10 +22,10 @@ def adapt(self):
 
 ### Adapt Rate
 
-The adapt rate determines the frequency the ga will adapt. The default is `0.20`, or adapting for 20% of the generations (every 5th generation). An adapt rate of either `0` or `None` will disable adapting.
+The adapt rate determines the frequency the ga will adapt. The default is `0.05`, or adapting for 5% of the generations (every 20th generation). An adapt rate of either `0` or `None` will disable adapting.
 
 ```python
-ga.adapt_rate = 0.20  # Default
+ga.adapt_rate = 0.05  # Default
 ```
 
 ### Distance
@@ -107,7 +107,7 @@ def adapt_probabilities(self):
 The adapt probability rate determines how quickly the selection probability and mutation rates or modified. The smaller the value, the slower the probabilities are changed, and the higher the value, the faster the probabilities are changed. The adapt probability rate must be between 0 and 1. If the rate is set to 0 or `None` then nothing is changed.
 
 ```python
-ga.adapt_probability_rate = 0.15  # Default
+ga.adapt_probability_rate = 0.05  # Default
 ```
 
 ### Min/Max Rates
