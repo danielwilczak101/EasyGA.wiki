@@ -8,8 +8,8 @@ Parent selection is the process responsible for choosing chromosomes to add to t
 * [Methods](https://github.com/danielwilczak101/EasyGA/wiki/Initialization#methods).
 * [ - Rank Selection](https://github.com/danielwilczak101/EasyGA/wiki/Parent-Selection#rank-selection).
 * [ --- Tournament](https://github.com/danielwilczak101/EasyGA/wiki/Parent-Selection#tournament).
-* [ --- Tournament](https://github.com/danielwilczak101/EasyGA/wiki/Parent-Selection#stochastic-geometric).
-* [ --- Tournament](https://github.com/danielwilczak101/EasyGA/wiki/Parent-Selection#stochastic-arithmetic).
+* [ --- Stochastic Geometric](https://github.com/danielwilczak101/EasyGA/wiki/Parent-Selection#stochastic-geometric).
+* [ --- Stochastic Arithmetic](https://github.com/danielwilczak101/EasyGA/wiki/Parent-Selection#stochastic-arithmetic).
 * [ - Fitness Selection](https://github.com/danielwilczak101/EasyGA/wiki/Parent-Selection#fitness-selection).
 * [ --- Roulette](https://github.com/danielwilczak101/EasyGA/wiki/Parent-Selection#roulette).
 * [ --- Stochastic](https://github.com/danielwilczak101/EasyGA/wiki/Parent-Selection#stochastic).
