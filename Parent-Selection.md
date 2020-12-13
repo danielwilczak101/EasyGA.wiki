@@ -3,8 +3,8 @@
 Parent selection is the process responsible for choosing chromosomes to add to the mating pool, which will be used to create the next generation.
 
 
-* [Use for Parent Selection](https://github.com/danielwilczak101/EasyGA/wiki/Parent-Selection#use-for-initialization).
-* [Code for Parent Selection](https://github.com/danielwilczak101/EasyGA/wiki/Parent-Selection#code-for-initialization).
+* [Use for Parent Selection](https://github.com/danielwilczak101/EasyGA/wiki/Parent-Selection#use-for-parent-selection).
+* [Code for Parent Selection](https://github.com/danielwilczak101/EasyGA/wiki/Parent-Selection#code-for-parent-selection).
 * [ - Decorators](https://github.com/danielwilczak101/EasyGA/wiki/Parent-Selection#decorators).
 * [ - Methods](https://github.com/danielwilczak101/EasyGA/wiki/Parent-Selection#methods).
 * [ --- Rank Selection](https://github.com/danielwilczak101/EasyGA/wiki/Parent-Selection#rank-selection).
