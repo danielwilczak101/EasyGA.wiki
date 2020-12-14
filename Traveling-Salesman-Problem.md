@@ -2,7 +2,7 @@
 
 The [traveling salesman problem](https://en.wikipedia.org/wiki/Travelling_salesman_problem) is a famous computer science problem. The problem is to find the shortest path through a set of points. Although the problem is considered [NP-hard](https://en.wikipedia.org/wiki/NP-hardness), it is possible to find heuristic (estimated) solutions.
 
-## Solution
+## [Solution](https://github.com/SimpleArt/Traveling-Salesman-Problem-Using-EasyGA)
 
 One strategy for estimating solutions is the nearest neighbor strategy, which adds on the nearest point repeatedly until all of the points are used up.
 
