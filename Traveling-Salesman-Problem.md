@@ -9,6 +9,7 @@ One strategy for estimating solutions is the nearest neighbor strategy, which ad
 A similar but more efficient strategy would be to add points to the path randomly, but to insert them onto the path which adds as little as possible to the overall length of the path. We refer to this here as *greedy insertion*.
 
 ```python
+def greedy_insertion(chromosome, insertion_data):
     # Insert genes in a random order
     random.shuffle(insertion_data)
 
@@ -36,9 +37,8 @@ This was done by interpreting the path as a sequence of genes in a chromosome.
 def chromosome_impl():
     """Randomly shuffle the data points."""
 
-    new_data = list(data)
-    random.shuffle(new_data)
-    return new_data
+    random.shuffle(data)
+    return data
 
 ga.chromosome_impl = chromosome_impl
 ```
@@ -52,6 +52,11 @@ ga.permutation_chromosomes()
 The fitness function is just the length of the path.
 
 ```python
+# The distance between two genes
+# View the full code on the github linked above.
+dist = lambda gene_1, gene_2:\
+    pass
+
 # Fitness = distance traveling along the
 # points in the chromosome in the given order.
 ga.fitness_function_impl = lambda chromosome:\
