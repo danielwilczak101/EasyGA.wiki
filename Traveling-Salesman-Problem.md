@@ -133,4 +133,4 @@ Adapt rate : 0.1
 
 Output:
 
-![Traveling salesman problem example with 50 points](https://imgur.com/GjuKeSe)
+![Traveling salesman problem example with 50 points](https://i.imgur.com/GjuKeSe.jpg)
