@@ -89,7 +89,7 @@ The iter method allows directly iterating over chromosomes or casting them to ot
 >>> chromosome = ga.make_chromosome([0, 1, 4, 9, 16])
 >>> gene_list = list(chromosome)
 >>> print(gene_list)
-[0, 1, 4, 9, 16]
+[EasyGA.make_gene(0), EasyGA.make_gene(1), EasyGA.make_gene(4), EasyGA.make_gene(9), EasyGA.make_gene(16)]
 >>> for gene in chromosome:
 ...     print(gene.value)
 ... 
