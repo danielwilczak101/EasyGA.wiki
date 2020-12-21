@@ -19,7 +19,7 @@ The blue curve represents the line x^2 + y^2 = 10 while the orange curve represe
 
 #### [Traveling Salesman Problem](https://github.com/danielwilczak101/EasyGA/wiki/Traveling-Salesman-Problem):
 
-<img height="300px" align="left" src="https://i.imgur.com/GjuKeSe.jpg" />
+<img height="300px" align="left" src="https://i.imgur.com/OtFMzIT.png" />
 
 The [traveling salesman problem](https://en.wikipedia.org/wiki/Travelling_salesman_problem) is a famous computer science problem. The problem is to find the shortest path through a set of points. Although the problem is considered [NP-hard](https://en.wikipedia.org/wiki/NP-hardness), it is possible to find heuristic (estimated) solutions using genetic algorithms.
 
