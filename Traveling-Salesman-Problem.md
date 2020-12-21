@@ -13,10 +13,6 @@ def greedy_insertion(chromosome, insertion_data):
     # Insert genes in a random order
     random.shuffle(insertion_data)
 
-    # Add one gene if chromosome is empty
-    if len(chromosome) == 0 < len(insertion_data):
-        chromosome.add_gene(insertion_data.pop())
-
     for gene in insertion_data:
 
         # Add each gene to the chromosome
@@ -32,16 +28,6 @@ def greedy_insertion(chromosome, insertion_data):
 Using EasyGA, these estimating strategies can be further refined. The implementation may be found [here](https://github.com/SimpleArt/Traveling-Salesman-Problem-Using-EasyGA).
 
 This was done by interpreting the path as a sequence of genes in a chromosome.
-
-```python
-def chromosome_impl():
-    """Randomly shuffle the data points."""
-
-    random.shuffle(data)
-    return data
-
-ga.chromosome_impl = chromosome_impl
-```
 
 The standard permutation chromosome methods were applied.
 
@@ -88,54 +74,74 @@ def initialization_impl(ga):
 ga.initialization_impl = initialization_impl
 ```
 
-To improve the best path, the adapt population method was customized to create copies of the 1st, 3rd, and 5th best paths. 25% of their points were randomly removed and then re-inserted using greedy insertion.
+The crossover of two chromosomes was done by extracting segments of the paths they shared and then greedily inserting the remaining points.
 
 ```python
-def adapt_population():
-    """Adapt the population by optimizing the 1st, 3rd, and 4th chromosomes
-    by removing 25% of their genes and reinserting them greedily."""
+def crossover(ga, parent_1, parent_2, *args):
+    # Setup
+    # View full code on the linked github above.
+    pass
 
-    # For the 1st, 3rd, and 5th chromosomes:
-    for i in range(0, 5, 2):
+    # Check each gene from parent 1 in reversed order
+    # so that removing unmatched genes from the child
+    # does not cause re-indexing issues and becomes
+    # more efficient by potentially reducing the
+    # number of elements in the list being shifted by
+    # each gene removal.
+    for i in range([2, 0][int(cycle_flag)], len(parent_1)):
 
-        # Create a copy of the best chromosome
-        chromosome = ga.make_chromosome(ga.population[i])
-
-        # Randomly remove a random amount of the chromosome
-        # View the full source code in the github linked above.
+        # Find parent_1[i-1] in parent_2 and check if its surrounded by the same points
+        # View full code on the linked github above.
         pass
 
-        # Replace the worst chromosomes
-        # View the full source code in the github linked above.
-        pass
+        # If genes match, add it to the child
+        if cond_1 or cond_2:
+            child.add_gene(genes_1[1])
 
-# Custom adapt population method
-ga.adapt_population = adapt_population
+        # If genes don't match, remove them
+        else:
+            removed_genes.append(genes_1[1])
+
+    # Insert all of the removed points.
+    return greedy_insertion(
+        child,
+        removed_genes
+    )
 ```
+
+To mutate a chromosome, points were removed and then greedily inserted back.
+
+```python
+def mutate(ga, chromosome):
+    """Mutate a chromosome by randomly removing genes and re-inserting them."""
+
+    # Randomly remove genes
+    removed_genes = [
+        chromosome.remove_gene(index)
+        for index
+        in sorted(
+            random.sample(range(len(chromosome)), ceil(ga.gene_mutation_rate*len(chromosome))),
+            reverse = True
+        )
+    ]
+
+    # Reinsert genes
+    greedy_insertion(
+        chromosome,
+        removed_genes
+    )
+```
+
+Additionally, a custom adapt population method was used to occasionally check for possible improvements. Particularly, the [two-and-a-half-opt method](https://en.wikipedia.org/wiki/Travelling_salesman_problem#Heuristic_and_approximation_algorithms) was used.
 
 ## Example / Usage
 
-When running the provided code, several prompts are given.
-- The number of desired dimensions must be an integer greater than or equal to 2. If 2 or 3 are used, plots are produced.
-- The number of random points must be an integer greater than or equal to 2.
-- The number of chromosomes must be an integer greater than or equal to 5. This represents how many paths are stored in genetic algorithm at any given moment.
-- Whether a full cycle should be used or not must be True or False. This determines if the start and end points must be the same.
-- The number of generations without change before stopping must be an integer greater than or equal to 1. If the best path found so far does not improve after that many generations in a row, the genetic algorithm will terminate.
-- The adapt rate is a float between 0 and 1 which represents the probability that the greedy insertion method is reapplied. For example, an adapt rate of 0.1 will adapt every 10th generation.
+Example with 200 points: [View full results here](https://imgur.com/a/yFamYg4)
 
-In the worst case, the genetic algorithm is forcefully stopped after 10000 generations.
+<img height="300px" align="left" src="https://i.imgur.com/eMsFpNh.png" />
 
-Example with 50 points:
+<img height="300px" align="left" src="https://i.imgur.com/fUodcvS.png" />
 
-```bash
-Dimensions (note 2 or 3 are plottable) : 2
-Number of points : 50
-Number of chromosomes : 100
-Full cycle? (True/False) : True
-Number of generations without change before stopping : 100
-Adapt rate : 0.1
-```
+<img height="300px" align="left" src="https://i.imgur.com/OtFMzIT.png" />
 
-Output:
-
-![Traveling salesman problem example with 50 points](https://i.imgur.com/GjuKeSe.jpg)
+<img height="300px" align="left" src="https://i.imgur.com/mj8JqCS.png" />
