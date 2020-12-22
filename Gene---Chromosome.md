@@ -117,3 +117,5 @@ Chromosome - 3 [19][8.503058596284955][down] / Fitness = 0
 Chromosome - 4 [16][9.62605366279468][up] / Fitness = 0
 Chromosome - 5 [93][5.68751532740186][down] / Fitness = 0
 ```
+
+See how to setup the fitness function. There are two main ways [Maximize Fitness](https://github.com/danielwilczak101/EasyGA/wiki/Maximize-Fitness) or [Minimize Fitness](https://github.com/danielwilczak101/EasyGA/wiki/Minimize-Fitness) in your genetic algorithm.
