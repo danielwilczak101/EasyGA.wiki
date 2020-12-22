@@ -146,7 +146,8 @@ ga.gene_impl = lambda: random.randint(0, 10)
 ga.target_fitness_type = 'minimize'
 
 def user_def_fitness(chromosome):
-    """The sum of the gene values."""
+    """The sum of the gene values. Take each gene value
+     and add it to the chromosomes overall fitness."""
 
     fitness = 0
 
