@@ -26,6 +26,7 @@ def is_it_5(chromosome):
 #### Full Example:
 ```py
 import EasyGA
+import random
 
 # Create the Genetic algorithm
 ga = EasyGA.GA()
