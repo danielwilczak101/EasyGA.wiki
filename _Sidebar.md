@@ -8,12 +8,13 @@
   * [Gene / Chromosome](https://github.com/danielwilczak101/EasyGA/wiki/Gene---Chromosome)
   * [Maximize Fitness](https://github.com/danielwilczak101/EasyGA/wiki/Maximize-Fitness)
   * [Minimize Fitness](https://github.com/danielwilczak101/EasyGA/wiki/Minimize-Fitness)
-  * [Structure](https://github.com/danielwilczak101/EasyGA/wiki/Structure)
+
+  * [Ways to Run](https://github.com/danielwilczak101/EasyGA/wiki/Ways-to-Run)
+  * [Ways to Print](https://github.com/danielwilczak101/EasyGA/wiki/Ways-to-Print)
 
 ### Advanced Setup
   * [Attributes](https://github.com/danielwilczak101/EasyGA/wiki/Advanced-Attributes)
-  * [Ways to Run](https://github.com/danielwilczak101/EasyGA/wiki/Ways-to-Run)
-  * [Ways to Print](https://github.com/danielwilczak101/EasyGA/wiki/Ways-to-Print)
+  * [Structure](https://github.com/danielwilczak101/EasyGA/wiki/Structure)
   * [Adapt](https://github.com/danielwilczak101/EasyGA/wiki/Adapt)
 
 ### Built-in Methods
