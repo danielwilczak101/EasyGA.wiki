@@ -24,6 +24,7 @@ def user_def_fitness(chromosome):
 #### Full Example
 ```py
 import EasyGA
+import random
 
 # Create the Genetic algorithm
 ga = EasyGA.GA()
