@@ -8,7 +8,6 @@
   * [Gene / Chromosome](https://github.com/danielwilczak101/EasyGA/wiki/Gene---Chromosome)
   * [Maximize Fitness](https://github.com/danielwilczak101/EasyGA/wiki/Maximize-Fitness)
   * [Minimize Fitness](https://github.com/danielwilczak101/EasyGA/wiki/Minimize-Fitness)
-
   * [Ways to Run](https://github.com/danielwilczak101/EasyGA/wiki/Ways-to-Run)
   * [Ways to Print](https://github.com/danielwilczak101/EasyGA/wiki/Ways-to-Print)
 
