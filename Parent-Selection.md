@@ -386,6 +386,7 @@ Example:
 Using the example above with half of the mating pool as the best chromosomes in the population and the other half to be random chromosomes.
 
 ```python
+import random
 from math import ceil
 from EasyGA import GA
 
