@@ -53,7 +53,7 @@ Parent selection works by selecting parents from the population and adding them 
 Decorators make it easier to write parent selection methods. EasyGA comes with several built-in decorators.
 
 #### Check Selection Probability
-Checks to make sure the selection probability is between 0 and 1 before running the selection method. Throws an error otherwise.
+Checks to make sure the selection probability is between 0 and 1 before running the selection method. Raises a ValueError otherwise.
 
 ```python
 @Parent._check_selection_probability
@@ -72,13 +72,13 @@ def _check_selection_probability(selection_method):
         if 0 <= ga.selection_probability <= 1:
             selection_method(ga)
         else:
-            raise Exception("Selection probability must be between 0 and 1 to select parents.")
+            raise ValueError("Selection probability must be between 0 and 1 to select parents.")
 
     return new_method
 ```
 
 #### Check Positive Fitness
-Checks to make sure the (converted) fitness values are not negative and not all 0 before running. Throws an error otherwise. Useful for selection methods based on the fitness value of a chromosome.
+Checks to make sure the (converted) fitness values are not negative and not all 0 before running. Raises a `ValueError` otherwise. Useful for selection methods based on the fitness value of a chromosome.
 
 ```python
 @Parent._check_positive_fitness
@@ -97,7 +97,8 @@ def _check_positive_fitness(selection_method):
         if ga.get_chromosome_fitness(0) > 0 and ga.get_chromosome_fitness(-1) >= 0:
             selection_method(ga)
         else:
-            raise Exception("Converted fitness values must be all positive. Consider using rank selection instead.")
+            raise ValueError("Converted fitness values can't have negative values or be all 0."
+                             + " Consider using rank selection or stochastic selection instead.")
 
     return new_method
 ```
