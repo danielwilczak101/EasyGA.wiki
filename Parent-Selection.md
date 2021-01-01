@@ -27,6 +27,7 @@ ga = GA()
 #@Parent._check_selection_probability
 #@Parent._check_positive_fitness
 #@Parent._ensure_sorted
+#@Parent._compute_parent_amount
 
 # Built-in parent selection implementations:
 ga.parent_selection_impl = Parent.Rank.tournament  # Default
@@ -63,12 +64,12 @@ Code:
 ```python
 def _check_selection_probability(selection_method):
     """Raises an exception if the selection_probability
-    is not between 0 and 1. Otherwise runs the selection
-    method.
+    is not between 0 and 1 inclusively. Otherwise runs
+    the selection method.
     """
 
     def new_method(ga):
-        if 0 < ga.selection_probability < 1:
+        if 0 <= ga.selection_probability <= 1:
             selection_method(ga)
         else:
             raise Exception("Selection probability must be between 0 and 1 to select parents.")
@@ -117,8 +118,25 @@ def _ensure_sorted(selection_method):
     """
 
     def new_method(ga):
-        ga.population.sort_by_best_fitness(ga)
+        ga.sort_by_best_fitness()
         selection_method(ga)
+
+    return new_method
+```
+
+#### Compute Parent Amount
+Computes the size of the mating pool given the length of the current population and the parent ratio. Uses a minimum of two parents.
+
+```python
+def _compute_parent_amount(selection_method):
+    """Computes the amount of parents
+    needed to be selected, and passes it
+    as another argument for the method.
+    """
+
+    def new_method(ga):
+        parent_amount = max(2, round(len(ga.population)*ga.parent_ratio))
+        selection_method(ga, parent_amount)
 
     return new_method
 ```
