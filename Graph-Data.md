@@ -33,6 +33,12 @@ Current generation total fitness would be 15.
 <br />
 
 ```Python
+import EasyGA
+import random
+
+ga = EasyGA.GA()
+ga.evolve()
+
 ga.graph.highest_value_chromosome() 
 ga.graph.show()
 ```
@@ -40,10 +46,7 @@ ga.graph.show()
 Highest value chromosome is used to show the highest value chromosome of each generation. The [standard EasyGA](https://github.com/danielwilczak101/EasyGA/wiki/Getting-Started-Guide#easyga-example) fitness function was used with 100 generations and a population size of 50.
 <br />
 <br />
-<br />
-<br />
-<br />
-<br />
+
 
 #### Graphing lowest value chromosome:
 
@@ -53,16 +56,19 @@ Highest value chromosome is used to show the highest value chromosome of each ge
 <br />
 
 ```Python
+import EasyGA
+import random
+
+ga = EasyGA.GA()
+ga.evolve()
+
 ga.graph.lowest_value_chromosome() 
 ga.graph.show()
 ```
 
 Lowest value chromosome is used to show the lowest value chromosome of each generation. This can be useful when trying to reduce some type of error in your fitness function. The example graph uses the [minimize fitness sum](https://github.com/danielwilczak101/EasyGA/wiki/Fitness-Function-Examples#minimize-the-fitness-sum) example.
 <br />
-<br />
-<br />
-<br />
-<br />
+
 
 ### Want to see past runs?
 Check out the [ga.past_runs()](https://github.com/danielwilczak101/EasyGA/wiki/Config-Table#past-runs) function on the config page to see a summery of your past ga runs. 
