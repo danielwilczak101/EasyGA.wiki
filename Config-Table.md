@@ -1,45 +1,5 @@
 Here you can read about how we store the configuration data of the genetic algorithm data.
 
-## Data stored:
-All the data stored in the config table is basically all the variables that you can change using EasyGA.  
-```bash
-id ->>>> INTEGER PRIMARY KEY
-chromosome_length 
-population_size 
-chromosome_impl 
-gene_impl 
-population 
-target_fitness_type 
-update_fitness 
-parent_ratio 
-selection_probability 
-tournament_size_ratio 
-current_generation 
-current_fitness 
-generation_goal 
-fitness_goal 
-tolerance_goal 
-percent_converged 
-chromosome_mutation_rate 
-gene_mutation_rate 
-initialization_impl 
-fitness_function_impl 
-make_population 
-make_chromosome 
-make_gene 
-parent_selection_impl 
-crossover_individual_impl 
-crossover_population_impl 
-survivor_selection_impl 
-mutation_individual_impl 
-mutation_population_impl 
-termination_impl 
-database 
-database_name 
-sql_create_data_structure 
-graph
-```
-
 ### Acessing stored config variables for past runs
 ```Python
 import EasyGA
@@ -50,19 +10,51 @@ ga = EasyGA.GA()
 # Evolve the genetic algorithm
 ga.evolve()
 
-# Return all the id's (run id numbers)
-print(ga.database.query_one_item("SELECT COUNT(DISTINCT id) FROM config;"))
-# Return the id, chromosome length, population size and generation goal for each run in the config table
-print(ga.database.query_all("SELECT id,chromosome_length,population_size,generation_goal FROM config;"))
+# Print out all prior runs.
+ga.database.past_runs()
 ```
-#### Output:
+
+## Data stored:
+All the data stored in the config table is basically all the variables that you can change using EasyGA.  
+
 ```bash
-6
-[(1, '10', '75', '200'),
- (2, '10', '75', '200'),
- (3, '10', '10', '100'), 
- (4, '10', '10', '100'),
- (5, '10', '10', '100'),
- (6, '10', '10', '100')]
+  config_id  attribute_name                attribute_value
+-----------  ----------------------------  ---------------------------------------------------------------------
+          0  adapt_population_flag         True
+          0  adapt_probability_rate        0.05
+          0  adapt_rate                    0.05
+          0  chromosome_impl               None
+          0  chromosome_length             10
+          0  chromosome_mutation_rate      0.15
+          0  current_fitness               0
+          0  current_generation            0
+          0  database                      <database.sql_database.SQL_Database object at 0x7ffab02838e0>
+          0  database_name                 database.db
+          0  fitness_goal                  None
+          0  gene_mutation_rate            0.05
+          0  generation_goal               100
+          0  graph                         <database.matplotlib_graph.Matplotlib_Graph object at 0x7ffab028d1f0>
+          0  max_chromosome_mutation_rate  0.3
+          0  max_gene_mutation_rate        0.15
+          0  max_selection_probability     0.75
+          0  min_chromosome_mutation_rate  0.075
+          0  min_gene_mutation_rate        0.01
+          0  min_selection_probability     0.25
+          0  parent_ratio                  0.1
+          0  percent_converged             0.5
+          0  population_size               10
+          0  run                           0
+          0  selection_probability         0.5
+          0  sql_create_data_structure     CREATE TABLE IF NOT EXISTS data (
+                                                       id INTEGER PRIMARY KEY,
+                                                       config_id INTEGER DEFAULT NULL,
+                                                       generation INTEGER NOT NULL,
+                                                       fitness REAL,
+                                                       chromosome TEXT
+                                                       );
+          0  target_fitness_type           max
+          0  tolerance_goal                None
+          0  tournament_size_ratio         0.1
 ```
+
 
