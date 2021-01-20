@@ -9,6 +9,11 @@ Graphing is based on the **matplotlib** framework. The graph data is pulled usin
 <img height="310px" align="left" src="https://github.com/danielwilczak101/EasyGA/blob/media/images/total_fitness_generation.png" />
 
 ```Python
+import EasyGA
+
+ga = EasyGA.GA()
+ga.evolve()
+
 ga.graph.generation_total_fitness()
 ga.graph.show()
 ```
@@ -23,6 +28,9 @@ Chromosome - 1 [5][3][5][4][8][9][8][5][5][5] / Fitness = 5
 ```
 
 Current generation total fitness would be 15.
+<br />
+<br />
+<br />
 <br />
 
 #### Graphing highest value chromosome:
