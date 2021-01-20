@@ -6,7 +6,7 @@ Graphing is based on the **matplotlib** framework. The graph data is pulled usin
 
 #### Graphing all generations total fitness:
 
-<img height="360px" align="left" src="https://github.com/danielwilczak101/EasyGA/blob/media/images/total_fitness_generation.png" />
+<img height="380px" align="left" src="https://github.com/danielwilczak101/EasyGA/blob/media/images/total_fitness_generation.png" />
 
 ```Python
 import EasyGA
