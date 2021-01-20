@@ -10,6 +10,7 @@
   * [Minimize Fitness](https://github.com/danielwilczak101/EasyGA/wiki/Minimize-Fitness)
   * [Ways to Run](https://github.com/danielwilczak101/EasyGA/wiki/Ways-to-Run)
   * [Ways to Print](https://github.com/danielwilczak101/EasyGA/wiki/Ways-to-Print)
+  * [Graph Data](https://github.com/danielwilczak101/EasyGA/wiki/Graph-Data)
 
 ### Advanced Setup
   * [Attributes](https://github.com/danielwilczak101/EasyGA/wiki/Advanced-Attributes)
@@ -30,7 +31,6 @@
     * [Data Table](https://github.com/danielwilczak101/EasyGA/wiki/Data-Table)
     * [Config Table](https://github.com/danielwilczak101/EasyGA/wiki/Config-Table)
     * [Access Past Runs](https://github.com/danielwilczak101/EasyGA/wiki/Access-Past-Runs)
-  * [Graph Data](https://github.com/danielwilczak101/EasyGA/wiki/Graph-Data)
 
 ### Examples
 * [Fitness Function Examples](https://github.com/danielwilczak101/EasyGA/wiki/Fitness-Function-Examples)
