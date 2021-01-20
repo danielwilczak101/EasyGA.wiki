@@ -84,5 +84,7 @@ Then set the ga.fitness_impl to your function:
 ga.fitness_function_impl = user_def_fitness
 ```
 
-See the different ways to run your ga  [Ways to Run](https://github.com/danielwilczak101/EasyGA/wiki/Ways-to-Run)
-See the different things you can print [Ways to Print](https://github.com/danielwilczak101/EasyGA/wiki/Ways-to-Print)
+## Next Steps
+See the different ways to run your ga  [Ways to Run](https://github.com/danielwilczak101/EasyGA/wiki/Ways-to-Run)  
+
+See the different things you can print [Ways to Print](https://github.com/danielwilczak101/EasyGA/wiki/Ways-to-Print)  
