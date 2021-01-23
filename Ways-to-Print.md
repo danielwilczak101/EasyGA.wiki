@@ -19,7 +19,7 @@ ga = EasyGA.GA()
 
 while ga.active():
     # Evolve only a certain number of generations
-    ga.evolve_generation(5)
+    ga.evolve(5)
     # Print the current generation
     ga.print_generation()
     # Print the best chromosome from that generations population
