@@ -1,7 +1,7 @@
 If the fitness is to be maximized, which is also the default setting, then use any of the following:
 
 ```python
-ga.target_fitness_type = 'maximize'
+ga.target_fitness_type = 'max'
 ```
 
 #### The EasyGA default fitness function
