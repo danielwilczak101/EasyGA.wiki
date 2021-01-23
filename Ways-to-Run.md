@@ -44,7 +44,7 @@ while ga.active():
     # Print the current generation
     ga.print_generation()
     # Print the best chromosome from that generations population
-    ga.print_best()
+    ga.print_best_chromosome()
     # If you want to show each population
     #ga.print_population()
     # To divide the print to make it easier to look at
