@@ -10,6 +10,7 @@
   * [Minimize Fitness](https://github.com/danielwilczak101/EasyGA/wiki/Minimize-Fitness)
   * [Ways to Run](https://github.com/danielwilczak101/EasyGA/wiki/Ways-to-Run)
   * [Ways to Print](https://github.com/danielwilczak101/EasyGA/wiki/Ways-to-Print)
+  * [Ways to Setup](https://github.com/danielwilczak101/EasyGA/wiki/Ways-to-Setup)
 
 ### Advanced Setup
   * [Attributes](https://github.com/danielwilczak101/EasyGA/wiki/Advanced-Attributes)
