@@ -15,6 +15,9 @@
 ### Advanced Setup
   * [Attributes](https://github.com/danielwilczak101/EasyGA/wiki/Advanced-Attributes)
   * [Structure](https://github.com/danielwilczak101/EasyGA/wiki/Structure)
+    * [Gene](https://github.com/danielwilczak101/EasyGA/wiki/Gene)
+    * [Chromosome](https://github.com/danielwilczak101/EasyGA/wiki/Chromosome)
+    * [Population](https://github.com/danielwilczak101/EasyGA/wiki/Population)
   * [Adapt](https://github.com/danielwilczak101/EasyGA/wiki/Adapt)
 
 ### Built-in Methods
