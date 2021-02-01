@@ -92,6 +92,9 @@ ga.graph.generation_total_fitness("all")
 ga.graph.show()
 ```
 
+<br />
+<br />
+
 Each of the functions above have the ability to use the "all" parameter to graph each of the runs("Config_id") has in the database. Using ith different colors to show the lines apart.
 <br />
 <br />
