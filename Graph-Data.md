@@ -6,7 +6,7 @@ Graphing is based on the **matplotlib** framework. The graph data is pulled usin
 
 #### Graphing all generations total fitness:
 
-<img height="310px" align="left" src="https://raw.githubusercontent.com/danielwilczak101/EasyGA/media/images/graph_all_config_id.png" />
+<img height="310px" align="left" src="https://raw.githubusercontent.com/danielwilczak101/EasyGA/media/images/total_fitness_generation.png" />
 
 ```Python
 import EasyGA
@@ -75,7 +75,7 @@ Lowest value chromosome is used to show the lowest value chromosome of each gene
 
 #### Graphing all of the runs in the database:
 
-<img height="310px" align="left" src="https://raw.githubusercontent.com/danielwilczak101/EasyGA/media/images/graph_all_config.png" />
+<img height="310px" align="left" src="https://raw.githubusercontent.com/danielwilczak101/EasyGA/media/images/graph_all_config_id.png" />
 
 <br />
 <br />
