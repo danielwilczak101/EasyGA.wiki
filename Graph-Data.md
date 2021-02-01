@@ -73,6 +73,30 @@ Lowest value chromosome is used to show the lowest value chromosome of each gene
 <br />
 <br />
 
+#### Graphing all of the runs in the database:
+
+<img height="310px" align="left" src="https://raw.githubusercontent.com/danielwilczak101/EasyGA/media/images/graph_all_config.png" />
+
+<br />
+<br />
+<br />
+
+```Python
+import EasyGA
+
+for _ in range(5):
+    ga = EasyGA.GA()
+    ga.evolve()
+
+ga.graph.generation_total_fitness("all")
+ga.graph.show()
+```
+
+Each of the functions above have the ability to use the "all" parameter to graph each of the runs("Config_id") has in the database. Using ith different colors to show the lines apart.
+<br />
+<br />
+
+
 ### Want to see past runs?
 Check out the [ga.past_runs()](https://github.com/danielwilczak101/EasyGA/wiki/Config-Table#past-runs) function on the config page to see a summery of your past ga runs. 
 
