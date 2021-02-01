@@ -95,6 +95,8 @@ ga.graph.show()
 <br />
 <br />
 
+**This feature will be released on 02/02/2021 it is going through some testing.**
+
 Each of the functions above have the ability to use the "all" parameter to graph each of the runs("Config_id") has in the database. Using ith different colors to show the lines apart.
 <br />
 <br />
