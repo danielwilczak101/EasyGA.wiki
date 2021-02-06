@@ -65,3 +65,8 @@ Best Chromosome 	: [7][6][5][2][7][5][2][5][7][5]
 Best Fitness    	: 4
 ---------------------------------------------------------------------------
 ```
+
+## Next Steps
+  
+See the different things you can do with your ga [Ways to Print](https://github.com/danielwilczak101/EasyGA/wiki/Ways-to-Print), [Ways to Run](https://github.com/danielwilczak101/EasyGA/wiki/Ways-to-Run) and [Graph Data](https://github.com/danielwilczak101/EasyGA/wiki/Graph-Data)  
+
