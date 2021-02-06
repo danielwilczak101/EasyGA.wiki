@@ -3,7 +3,7 @@ Here you can learn about all the different ways you can change basic setup confi
 # Attributes
 ## Size Variables
 
-There are 2 variables that control the size of the GA.
+There are 2 basic variables that control the size of the GA. Keep in mind these are only basic attributes. To get a full list please see the [advanced setup attributes](https://github.com/danielwilczak101/EasyGA/wiki/Advanced-Attributes).
 ```Python
 ga.chromosome_length   = 10           # Number of genes per chromosome
 ga.population_size     = 10           # Number of chromosomes in the population
