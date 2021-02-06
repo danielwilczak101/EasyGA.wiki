@@ -2,18 +2,18 @@
 These functions are used to end the genetic algorithm when certain criteria are met.
 
 ```python
-import EasyGA
+from EasyGA import GA, Termination
 
 # Create the Genetic algorithm.
-ga = EasyGA.GA()
+ga = GA()
 
 # Built-in decorators for implementing custom crossover:
-#@EasyGA.Termination_Methods._add_by_fitness_goal
-#@EasyGA.Termination_Methods._add_by_generation_goal
-#@EasyGA.Termination_Methods._add_by_tolerance_goal
+#@Termination._add_by_fitness_goal
+#@Termination._add_by_generation_goal
+#@Termination._add_by_tolerance_goal
 
 # Built-in termination implementations:
-ga.termination_impl = EasyGA.Termination_Methods.fitness_generation_tolerance  # default
+ga.termination_impl = Termination.fitness_generation_tolerance  # default
 
 # Run everything.
 ga.evolve()
@@ -32,7 +32,7 @@ Decorators make it easier to write termination methods using the built-in attrib
 Checks if a fitness goal has been reached, if a fitness goal has been set and the population has been initialized. This is done by comparing the best chromosome's fitness to the fitness goal based on the target fitness type (min or max). If the fitness goal has not been reached, other checks are run.
 
 ```python
-@EasyGA.Termination_Methods._add_by_fitness_goal
+@Termination._add_by_fitness_goal
 ```
 
 Code:
@@ -65,7 +65,7 @@ def _add_by_fitness_goal(termination_impl):
 Checks if a generation goal has been reached, if a generation goal has been set. This is done by checking if the current generation is greater than or equal to the generation goal. If not, other checks are run.
 
 ```python
-@EasyGA.Termination_Methods._add_by_generation_goal
+@Termination._add_by_generation_goal
 ```
 
 Code:
@@ -91,7 +91,7 @@ def _add_by_generation_goal(termination_impl):
 Checks if a tolerance goal has been reached for the desired percent converged, if a tolerance goal is set. This is done by comparing the relative error between the fitness of the best chromosome and the fitness of the threshold chromosome. If the error is less than the tolerance goal, then the desired percent of the population has converged and the GA terminates. If not, other checks are run.
 
 ```python
-@EasyGA.Termination_Methods._add_by_tolerance_goal
+@Termination._add_by_tolerance_goal
 ```
 
 Code:
@@ -125,7 +125,7 @@ def _add_by_tolerance_goal(termination_impl):
 Terminates if any of the goals are met. Otherwise it keeps running.
 
 ```python
-@EasyGA.Termination_Methods.fitness_generation_tolerance
+@Termination.fitness_generation_tolerance
 ```
 
 ```python
