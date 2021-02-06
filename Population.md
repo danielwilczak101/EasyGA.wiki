@@ -17,11 +17,12 @@ Note: It is not necessary for the chromosomes to be provided as chromosome objec
 ...     [7, 8, 9]
 ... ])
 >>> print(population)
+```
+```
 Chromosome - 0 [1][2][3] / Fitness = None
 Chromosome - 1 [4][5][6] / Fitness = None
 Chromosome - 2 [7][8][9] / Fitness = None
 ```
-
 ## Attributes
 
 A population object has 3 attributes. The main chromosome list is given by `population.chromosome_list`. The chromosomes selected as parents are contained in `population.mating_pool`. The chromosomes selected to live on to the next generation are contained in `population.next_population`. The mating pool and next population are only non-empty during the `ga.evolve` method.
