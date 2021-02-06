@@ -10,10 +10,12 @@
   * [Minimize Fitness](https://github.com/danielwilczak101/EasyGA/wiki/Minimize-Fitness)
   * [Ways to Run](https://github.com/danielwilczak101/EasyGA/wiki/Ways-to-Run)
   * [Ways to Print](https://github.com/danielwilczak101/EasyGA/wiki/Ways-to-Print)
-  * [Ways to Setup](https://github.com/danielwilczak101/EasyGA/wiki/Ways-to-Setup)
+  * [Graph Data](https://github.com/danielwilczak101/EasyGA/wiki/Graph-Data)
 
 ### Advanced Setup
+
   * [Attributes](https://github.com/danielwilczak101/EasyGA/wiki/Advanced-Attributes)
+  * [Ways to Setup](https://github.com/danielwilczak101/EasyGA/wiki/Ways-to-Setup)
   * [Structure](https://github.com/danielwilczak101/EasyGA/wiki/Structure)
     * [Gene](https://github.com/danielwilczak101/EasyGA/wiki/Gene)
     * [Chromosome](https://github.com/danielwilczak101/EasyGA/wiki/Chromosome)
