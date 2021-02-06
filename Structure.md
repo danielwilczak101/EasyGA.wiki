@@ -32,6 +32,8 @@ Chromosome - 4 [5][5][5][4][2][5][5][5][5][2] / Fitness = 7
 etc.
 ```
 
+A more detailed description can be found on the [population page](https://github.com/danielwilczak101/EasyGA/wiki/Population).
+
 ## Chromosome:
 
 To get access to a chromosome in the population, one may use `ga.population[i]` or to loop over the population directly (`for chromosome in ga.population:`). As mentioned above, chromosomes may be used as a list of genes. The chromosome also includes additional attributes (such as its fitness) and methods related to various methods used within the ga, such as the ability to print a chromosome directly:
@@ -47,6 +49,8 @@ Output:
 [5][5][5][4][2][5][5][5][5][5]
 8
 ```
+
+A more detailed description can be found on the [chromosome page](https://github.com/danielwilczak101/EasyGA/wiki/Chromosome).
 
 ## Gene:
 
@@ -66,6 +70,8 @@ Output:
 [5]
 5
 ```
+
+A more detailed description can be found on the [gene page](https://github.com/danielwilczak101/EasyGA/wiki/Gene).
 
 ## Data Structure
 
