@@ -85,9 +85,7 @@ ga.fitness_function_impl = user_def_fitness
 ```
 
 ## Next Steps
-See the different ways to run your ga  [Ways to Run](https://github.com/danielwilczak101/EasyGA/wiki/Ways-to-Run)  
+  
 
-See the different things you can print [Ways to Print](https://github.com/danielwilczak101/EasyGA/wiki/Ways-to-Print)  
-
-See the different ways to graph your ga  [Graph Data](https://github.com/danielwilczak101/EasyGA/wiki/Graph-Data)  
+See the different things you can do with your ga [Ways to Print](https://github.com/danielwilczak101/EasyGA/wiki/Ways-to-Print), [Ways to Run](https://github.com/danielwilczak101/EasyGA/wiki/Ways-to-Run) and [Graph Data](https://github.com/danielwilczak101/EasyGA/wiki/Graph-Data)  
 
