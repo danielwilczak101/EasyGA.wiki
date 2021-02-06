@@ -22,9 +22,6 @@ from EasyGA import GA, Survivor
 # Create the Genetic algorithm.
 ga = GA()
 
-# Built-in decorator for implementing custom survivor selection:
-#@Survivor._append_to_next_population
-
 # Built-in survivor selection implementations:
 ga.survivor_selection_impl = Survivor.fill_in_best  # Default
 #ga.survivor_selection_impl = Survivor.fill_in_random
