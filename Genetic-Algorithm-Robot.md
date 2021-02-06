@@ -2,7 +2,7 @@ We use the EasyGA python package and some ardunio code to use the robot. Check o
 
 ## Genetic-Algorithm-Robot
 
-<img width="500px" src="https://github.com/danielwilczak101/Genetic-Algorithm-Robot/blob/media/images/two_robots.jpg">
+<img width="600px" src="https://github.com/danielwilczak101/Genetic-Algorithm-Robot/blob/media/images/two_robots.jpg">
 
 
 # Instructions
@@ -19,7 +19,7 @@ An initial population of 15 chromosomes and 100 generations were used during the
 #### Example Graphs:
 
 Total generation fitness per generation using 5 separate trials.
-<img width="500px" src="https://github.com/danielwilczak101/Genetic-Algorithm-Robot/blob/media/images/kyle_total.png">
+<img  src="https://github.com/danielwilczak101/Genetic-Algorithm-Robot/blob/media/images/kyle_total.png">
 
 Lowest/best fitness of each generation using 5 separate trials.
-<img width="500px" src="https://github.com/danielwilczak101/Genetic-Algorithm-Robot/blob/media/images/kyle_lowest.png">
+<img  src="https://github.com/danielwilczak101/Genetic-Algorithm-Robot/blob/media/images/kyle_lowest.png">
