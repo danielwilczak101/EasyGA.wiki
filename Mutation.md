@@ -16,24 +16,24 @@ Crossover is the process responsible for creating new chromosomes based on the m
 Mutation is broken down into population and individual methods. The population methods are used to select chromosomes to mutate. The individual methods are used to mutate the selected chromosomes.
 
 ```python
-import EasyGA
+from EasyGA import GA, Mutation
 
 # Create the Genetic algorithm.
-ga = EasyGA.GA()
+ga = GA()
 
 # Built-in decorators for implementing custom mutation:
-#@EasyGA.Mutation_Methods._check_chromosome_mutation_rate
-#@EasyGA.Mutation_Methods._check_gene_mutation_rate
-#@EasyGA.Mutation_Methods._loop_selections
-#@EasyGA.Mutation_Methods._loop_mutations
+#@Mutation._check_chromosome_mutation_rate
+#@Mutation._check_gene_mutation_rate
+#@Mutation._loop_selections
+#@Mutation._loop_mutations
 
 # Built-in mutation population implementations:
-ga.mutation_population_impl = EasyGA.Mutation_Methods.Population.random_avoid_best  # Default
-#ga.mutation_population_impl = EasyGA.Mutation_Methods.Population.random_selection
+ga.mutation_population_impl = Mutation.Population.random_avoid_best  # Default
+#ga.mutation_population_impl = Mutation.Population.random_selection
 
 # Built-in mutation individual implementations:
-ga.mutation_individual_impl = EasyGA.Mutation_Methods.Individual.individual_genes  # Default
-#ga.mutation_individual_impl = EasyGA.Mutation_Methods.Individual.Permutation.swap_genes
+ga.mutation_individual_impl = Mutation.Individual.individual_genes  # Default
+#ga.mutation_individual_impl = Mutation.Individual.Permutation.swap_genes
 
 # Run everything.
 ga.evolve()
@@ -50,7 +50,7 @@ Decorators make it easier to write mutation methods. EasyGA comes with several b
 Checks if the chromosome mutation rate is a float between 0 and 1 before running a mutation population method.
 
 ```python
-@EasyGA.Mutation_Methods._check_chromosome_mutation_rate
+@Mutation._check_chromosome_mutation_rate
 ```
 
 Code:
@@ -78,7 +78,7 @@ def _check_chromosome_mutation_rate(population_method):
 Checks if the gene mutation rate is a float between 0 and 1 before running a mutation individual method.
 
 ```python
-@EasyGA.Mutation_Methods._check_gene_mutation_rate
+@Mutation._check_gene_mutation_rate
 ```
 
 Code:
@@ -106,7 +106,7 @@ def _check_gene_mutation_rate(individual_method):
 Changes a population method selecting a single chromosome by index for mutations to a method selecting multiple chromosomes.
 
 ```python
-@EasyGA.Mutation_Methods._loop_selections
+@Mutation._loop_selections
 ```
 
 Code:
@@ -129,7 +129,7 @@ def _loop_selections(population_method):
 Changes a individual method mutating a chromosome by reference once to a method which mutates a chromosome by index multiple times.
 
 ```python
-@EasyGA.Mutation_Methods._loop_mutations
+@Mutation._loop_mutations
 ```
 
 Code:
@@ -159,7 +159,7 @@ Mutation Population methods are used to select chromosomes from the population b
 Random selection is one type of mutation population method. Random selection selects chromosomes randomly from the population for mutation.
 
 ```python
-ga.mutation_population_impl = EasyGA.Mutation_Methods.Population.random_avoid_best
+ga.mutation_population_impl = Mutation.Population.random_avoid_best
 ```
 
 Code:
@@ -179,7 +179,7 @@ def random_selection(ga):
 Random avoid best is another type of mutation population method. Random avoid best selects chromosomes randomly from the population for mutation but avoids selecting the best chromosomes. This is a part of elitism and guarantees the best chromosomes do not change between generations.
 
 ```python
-ga.mutation_population_impl = EasyGA.Mutation_Methods.Population.random_avoid_best
+ga.mutation_population_impl = Mutation.Population.random_avoid_best
 ```
 
 Code:
@@ -206,7 +206,7 @@ Mutation Individual methods are used to modify the genes of a selected chromosom
 Individual genes is one type of mutation individual method. It randomly selects genes to randomize according to the given chromosome or gene implementation.
 
 ```python
-ga.mutation_individual_impl = EasyGA.Mutation_Methods.Individual.individual_genes
+ga.mutation_individual_impl = Mutation.Individual.individual_genes
 ```
 
 ```python
@@ -239,7 +239,7 @@ Mutation permutation methods are special types of mutation individual methods. U
 Swap genes is one type of mutation individual permutation method. It randomly selects pairs genes to swap.
 
 ```python
-ga.mutation_individual_impl = EasyGA.Mutation_Methods.Individual.Permutation.swap_genes
+ga.mutation_individual_impl = Mutation.Individual.Permutation.swap_genes
 ```
 
 ```python
@@ -271,15 +271,15 @@ Using the above example, mutating the middle of the population can be done simil
 
 ```python
 import random
-import EasyGA
+from EasyGA import GA, Mutation
 
 # Create the Genetic algorithm.
-ga = EasyGA.GA()
+ga = GA()
 
 
 # Custom implementation of the mutation population method.
-@EasyGA.Mutation_Methods._check_chromosome_mutation_rate
-@EasyGA.Mutation_Methods._loop_selections
+@Mutation._check_chromosome_mutation_rate
+@Mutation._loop_selections
 
 def mutation_population_impl(ga):
 
@@ -292,8 +292,8 @@ def mutation_population_impl(ga):
 
 
 # Custom implementation of the mutation individual method.
-@EasyGA.Mutation_Methods._check_gene_mutation_rate
-@EasyGA.Mutation_Methods._loop_mutations
+@Mutation._check_gene_mutation_rate
+@Mutation._loop_mutations
 
 def mutation_individual_impl(ga, chromosome):
 
