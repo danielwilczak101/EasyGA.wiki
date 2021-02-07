@@ -6,7 +6,7 @@
 ### Basic Setup
   * [Attributes](https://github.com/danielwilczak101/EasyGA/wiki/Basic-Setup#attributess)
   * [Gene / Chromosome](https://github.com/danielwilczak101/EasyGA/wiki/Gene---Chromosome)
-  * [Max / Minimize Fitness](https://github.com/danielwilczak101/EasyGA/wiki/Max---Minimize-Fitness)
+  * [Max / Minimize Fitness](https://github.com/danielwilczak101/EasyGA/wiki/Maximize-&-Minimize-Fitness)
   * [Minimize Fitness](https://github.com/danielwilczak101/EasyGA/wiki/Minimize-Fitness)
   * [Ways to Run](https://github.com/danielwilczak101/EasyGA/wiki/Ways-to-Run)
   * [Ways to Print](https://github.com/danielwilczak101/EasyGA/wiki/Ways-to-Print)
