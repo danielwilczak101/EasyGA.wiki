@@ -1,8 +1,8 @@
 Fitness functions fall into two categories. 
 
-### [Maximize:](#)
+### [Maximize:](https://github.com/danielwilczak101/EasyGA/wiki/Maximize-&-Minimize-Fitness#maximize-fitness)
 Example what this means here
-### [Minimize:](#)
+### [Minimize:](https://github.com/danielwilczak101/EasyGA/wiki/Maximize-&-Minimize-Fitness#minimize-fitness)
 Example what this means here
 
 
