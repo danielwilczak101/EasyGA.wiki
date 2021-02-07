@@ -1,5 +1,12 @@
-If the fitness is to be maximized, which is also the default setting, then use any of the following:
+Fitness functions fall into two categories. 
 
+[Maximize:](#)
+Example what this means here
+[Minimize:](#)
+Example what this means here
+
+
+## Maximize Fitness
 ```python
 ga.target_fitness_type = 'max'
 ```
@@ -66,6 +73,77 @@ Chromosome - 0 [10][5][9][5][5][3][9][4][5][3] / Fitness = 4
 Chromosome - 1 [10][5][9][5][5][3][9][4][5][3] / Fitness = 4
 Chromosome - 2 [10][5][9][5][5][3][9][9][5][3] / Fitness = 4
 Chromosome - 3 [10][5][9][5][5][3][9][4][5][3] / Fitness = 4
+etc
+```
+
+# Minimize Fitness
+```python
+ga.target_fitness_type = 'min'
+```
+
+#### Fitness function
+The goal of this example fitness function is to get all the genes to the smallest number. The best case scenario would be to get a chromosome with [0,0,0,0,0,0,0,0,0,0] which would have a fitness of zero.
+```py
+def user_def_fitness(chromosome):
+    """The sum of the gene values. Take each gene value
+     and add it to the chromosomes overall fitness."""
+
+    fitness = 0
+    
+    # For each gene in the chromosome
+    for gene in chromosome:
+        
+        # Add the genes value to the overall fitness
+        fitness += gene.value
+
+    return fitness
+```
+#### Full Example
+```py
+import EasyGA
+import random
+
+# Create the Genetic algorithm
+ga = EasyGA.GA()
+
+# Create 25 chromosomes each with 10 genes and 200 generations
+ga.population_size = 25
+ga.chromosome_length = 10
+ga.generation_goal = 200
+
+# Create random genes from 0 to 10
+ga.gene_impl = lambda: random.randint(0, 10)
+
+# Make the package minimize the fitness
+ga.target_fitness_type = 'min'
+
+def user_def_fitness(chromosome):
+    """"The sum of the gene values. Take each gene value
+     and add it to the chromosomes overall fitness."""
+
+    fitness = 0
+
+    for gene in chromosome:
+        fitness += gene.value
+
+    return fitness
+
+ga.fitness_function_impl = user_def_fitness
+
+
+ga.evolve()
+
+# Print your default genetic algorithm
+ga.print_generation()
+ga.print_population()
+```
+Output
+```bash
+Current Generation: 200
+Current population:
+Chromosome - 0 [0][0][0][0][0][0][0][0][0][0] / Fitness = 0
+Chromosome - 1 [0][0][0][0][0][0][0][0][0][0] / Fitness = 0
+Chromosome - 2 [0][0][0][0][0][0][0][0][0][0] / Fitness = 0
 etc
 ```
 
