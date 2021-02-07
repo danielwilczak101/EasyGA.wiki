@@ -1,8 +1,8 @@
 Fitness functions fall into two categories. 
 
-[Maximize:](#)
+#### [Maximize:](#)
 Example what this means here
-[Minimize:](#)
+#### [Minimize:](#)
 Example what this means here
 
 
