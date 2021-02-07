@@ -7,6 +7,7 @@ Example what this means here
 
 
 ## Maximize Fitness
+If the fitness is to be Maximized, then then this is set by default for the EasyGA. But if you want to make it explicated in your code:
 ```python
 ga.target_fitness_type = 'max'
 ```
@@ -77,6 +78,7 @@ etc
 ```
 
 # Minimize Fitness
+If the fitness is to be minimized, then set it using the following:
 ```python
 ga.target_fitness_type = 'min'
 ```
