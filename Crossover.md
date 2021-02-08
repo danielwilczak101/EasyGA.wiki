@@ -11,7 +11,7 @@ Crossover is the process responsible for creating new chromosomes based on the m
 * [ --- Permutation Methods](https://github.com/danielwilczak101/EasyGA/wiki/Crossover#arithmetic-methods).
 * [Build your own](https://github.com/danielwilczak101/EasyGA/wiki/Crossover#build-your-own).
 
-View the [source code here](https://github.com/danielwilczak101/EasyGA/blob/master/src/crossover/crossover_methods.py).
+View the [source code here](https://github.com/danielwilczak101/EasyGA/blob/master/EasyGA/crossover/Crossover.py).
 
 <br />
 <br />
