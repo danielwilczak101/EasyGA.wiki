@@ -6,7 +6,7 @@ Maximizing the fitness is used if your problem requires your fitness to keep gro
 Minimizing your fitness is the inverse of maximizing but this is also very useful when your trying to reduce some type of error.
 
 ## Maximize Fitness
-If the fitness is to be Maximized, then then this is **set by default** for the EasyGA. But if you want to make it explicated in your code:
+If the fitness is to be Maximized, then this is **set by default** in EasyGA. But if you want to make it explicated in your code:
 ```python
 ga.target_fitness_type = 'max'
 ```
