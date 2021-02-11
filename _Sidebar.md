@@ -4,7 +4,7 @@
 * [Getting Started Guide](https://github.com/danielwilczak101/EasyGA/wiki/Getting-Started-Guide)
 
 ### Basic Setup
-  * [Attributes](https://github.com/danielwilczak101/EasyGA/wiki/Basic-Setup#attributess)
+  * [Attributes](https://github.com/danielwilczak101/EasyGA/wiki/Baisc-Attributes)
   * [Gene / Chromosome](https://github.com/danielwilczak101/EasyGA/wiki/Gene---Chromosome)
   * [Max / Minimize Fitness](https://github.com/danielwilczak101/EasyGA/wiki/Maximize-&-Minimize-Fitness)
   * [Ways to Run](https://github.com/danielwilczak101/EasyGA/wiki/Ways-to-Run)
