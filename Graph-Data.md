@@ -1,10 +1,12 @@
 Here you can find all the different methods to graph the progress of your genetic algorithm. 
 
-
-  * [Graphing functions](https://github.com/danielwilczak101/EasyGA/wiki/Structure)
-    * [Gene](https://github.com/danielwilczak101/EasyGA/wiki/Gene)
-    * [Chromosome](https://github.com/danielwilczak101/EasyGA/wiki/Chromosome)
-  * [something else](https://github.com/danielwilczak101/EasyGA/wiki/Advanced-Attributes)
+  * [Graphing functions](#)
+    * [All generations total fitness](#)
+    * [Highest value chromosome](#)
+    * [Lowest value chromosome](#)
+  * [All of the runs in the database](#)
+  * [See past runs](#)
+  * [Using matplotlib and EasyGA graphing](#)
 
 ### Graphing functions
 Graphing is based on the **matplotlib** framework. The graph data is pulled using prebuilt database functions that can be found on the [Store / Access page](https://github.com/danielwilczak101/EasyGA/wiki/Store---Access-Data).
@@ -101,7 +103,6 @@ ga.graph.show()
 <br />
 <br />
 
-**This feature will be released on 02/02/2021 it is going through some testing.**
 
 Each of the functions above have the ability to use the "all" parameter to graph each of the runs("Config_id") has in the database. Using ith different colors to show the lines apart.
 <br />
