@@ -1,8 +1,8 @@
 Fitness functions fall into two categories. 
 
-### [Maximize Fitness:](https://github.com/danielwilczak101/EasyGA/wiki/Maximize-&-Minimize-Fitness#maximize-fitness)
+### [Maximize Fitness:](https://github.com/danielwilczak101/EasyGA/wiki/Maximize-&-Minimize-Fitness#maximize-fitness-1)
 Maximizing the fitness is used if your problem requires your fitness to keep growing. 
-### [Minimize Fitness:](https://github.com/danielwilczak101/EasyGA/wiki/Maximize-&-Minimize-Fitness#minimize-fitness)
+### [Minimize Fitness:](https://github.com/danielwilczak101/EasyGA/wiki/Maximize-&-Minimize-Fitness#minimize-fitness-1)
 Minimizing your fitness is the inverse of maximizing but this is also very useful when your trying to reduce some type of error.
 
 ## Maximize Fitness
