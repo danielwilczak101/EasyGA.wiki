@@ -1,12 +1,13 @@
 Here you can find all the different methods to graph the progress of your genetic algorithm. 
 
-  * [Graphing functions](#)
-    * [All generations total fitness](#)
-    * [Highest value chromosome](#)
-    * [Lowest value chromosome](#)
-  * [All of the runs in the database](#)
-  * [See past runs](#)
-  * [Using matplotlib and EasyGA graphing](#)
+  * [Graphing functions](https://github.com/danielwilczak101/EasyGA/wiki/Graph-Data#graphing-functions)
+    * [All generations total fitness](https://github.com/danielwilczak101/EasyGA/wiki/Graph-Data#graphing-all-generations-total-fitness)
+    * [Highest value chromosome](https://github.com/danielwilczak101/EasyGA/wiki/Graph-Data#graphing-highest-value-chromosome)
+    * [Lowest value chromosome](https://github.com/danielwilczak101/EasyGA/wiki/Graph-Data#graphing-lowest-value-chromosome)
+  * [All of the runs in the database](https://github.com/danielwilczak101/EasyGA/wiki/Graph-Data#graphing-all-of-the-runs-in-the-database)
+  * [See past runs](https://github.com/danielwilczak101/EasyGA/wiki/Graph-Data#want-to-see-past-runs)
+  * [Change the graph](https://github.com/danielwilczak101/EasyGA/wiki/Graph-Data#change-the-graph)
+  * [Using matplotlib and EasyGA graphing](https://github.com/danielwilczak101/EasyGA/wiki/Graph-Data#create-your-own-using-matplotlib-and-easyga-graphing)
 
 ### Graphing functions
 Graphing is based on the **matplotlib** framework. The graph data is pulled using prebuilt database functions that can be found on the [Store / Access page](https://github.com/danielwilczak101/EasyGA/wiki/Store---Access-Data).
