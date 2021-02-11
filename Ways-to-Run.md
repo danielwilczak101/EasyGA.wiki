@@ -3,7 +3,7 @@ There is two main ways to run your genetic algorithm:
 ### [Run the full Genetic Algorithm](https://github.com/danielwilczak101/EasyGA/wiki/Ways-to-Run#gaevolvenumber_of_generations-consider_termination)
 ga.evolve is the the easiest method to run the full genetic algorithm the specified number of generations or until termination has been reached.
 ### [Run step by step](https://github.com/danielwilczak101/EasyGA/wiki/Ways-to-Run#while-gaactive-1)
-While ga.active() allows a user to not run the entire genetic algorithm at once but step by step and print or change anything within the termination window.
+While ga.active() allows a user to not run the entire genetic algorithm at once but step by step("generation by generation") and print or change anything within the termination window.
 
 ## ga.evolve(number_of_generations, consider_termination)
 ga.evolve is the the easiest method to run the full genetic algorithm the specified number of generations or until termination if considered. If the number of generations is not specified, it runs indefinitely or until termination if considered. Of course this example only runs the default GA attributes so if you want to change them check out the [Basic Attributes](https://github.com/danielwilczak101/EasyGA/wiki/Basic-Setup#attributess) and [Advanced Attributes](https://github.com/danielwilczak101/EasyGA/wiki/Advanced-Attributes) section.
