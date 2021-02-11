@@ -1,6 +1,6 @@
 Here you can find all the different methods to graph the progress of your genetic algorithm. To change what the graph looks like. Please see the [Change the Graph](https://github.com/danielwilczak101/EasyGA/wiki/Graph-Data#change-the-Graph) section to see how to manually configure your graph. 
 
-### Different graphing functions
+### Graphing functions
 Graphing is based on the **matplotlib** framework. The graph data is pulled using prebuilt database functions that can be found on the [Store / Access page](https://github.com/danielwilczak101/EasyGA/wiki/Store---Access-Data).
 
 
