@@ -37,7 +37,7 @@ Chromosome - 9 [7][2][8][10][3][5][5][8][1][7] / Fitness = 2
 ```
 
 ## while ga.active():
-While ga.active() allows a user to not run the entire genetic algorithm at once but step by step and print or change anything within the termination window.
+While ga.active() allows a user to not run the entire genetic algorithm at once but step by step and print or change anything within the termination window. Some of the different things you can print while evolving can be found on the [Ways to print](https://github.com/danielwilczak101/EasyGA/wiki/Ways-to-Print) page.
 
 ```Python
 import EasyGA
