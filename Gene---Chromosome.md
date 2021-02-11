@@ -1,8 +1,8 @@
 In this sections we will talk about how to create your genes and chromosomes.
 
-### [All genes the same range](#)
+### [All genes the same range](https://github.com/danielwilczak101/EasyGA/wiki/Gene---Chromosome#gagene_impl)
 ga.gene_impl is used if you want to set all the genes to the same range with one function. 
-### [Each gene to a different range](#)
+### [Each gene to a different range](https://github.com/danielwilczak101/EasyGA/wiki/Gene---Chromosome#gachromosome_impl)
 ga.chromosome_impl is used if you want to set each gene to a different range in the chromosome. 
 
 ## ga.gene_impl
