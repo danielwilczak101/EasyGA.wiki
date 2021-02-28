@@ -1,6 +1,6 @@
-Below is a complete tutorial on how to use EasyGA to solve your own problems. Further customization is discussed in another tutorial.
+Below is a complete tutorial on how to use EasyGA to solve your own problems. Further customization is discussed in the rest of the wiki.
 
-We will learn how to
+In this tutorial, we will learn how to
 1. use EasyGA's data structure.
 2. encode a problem into a fitness function.
 3. select methods appropriate for the problem.
