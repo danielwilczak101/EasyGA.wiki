@@ -64,13 +64,17 @@ import random
 from EasyGA import GA
 
 
+# Inherit the GA class to modify its methods
 class Assignment_Problem_GA(GA):
 
+    # initialize the ga with the costs matrix
     def __init__(ga, costs):
         super().__init__()
         ga.costs = costs
 
+    # initialize a random chromosome
     def chromosome_impl(ga):
+        # shuffle tasks around
         chromosome = list(range(len(ga.costs)))
         random.shuffle(chromosome)
         return chromosome
@@ -90,6 +94,7 @@ class Assignment_Problem_GA(GA):
     def __init__(ga, costs):
         super().__init__()
         ga.costs = costs
+        # our goal is to minimize the costs
         ga.target_fitness_type = 'min'
 
     def chromosome_impl(ga):
@@ -97,8 +102,10 @@ class Assignment_Problem_GA(GA):
         random.shuffle(chromosome)
         return chromosome
 
+    # the "value" of a chromosome is the total costs
     def fitness_function_impl(ga, chromosome):
         total_cost = 0
+        # for each worker, get the cost of their task
         for task_costs, task_chosen in zip(ga.costs, chromosome.gene_value_iter):
             total_cost += task_costs[task_chosen]
         return total_cost
@@ -109,6 +116,7 @@ costs = [[1, 2, 3],
          [3, 4, 7],
          [8, 1, 3]]
 
+# create the genetic algorithm
 ga = Assignment_Problem_GA(costs)
 ```
 
@@ -141,16 +149,17 @@ class Assignment_Problem_GA(GA):
             total_cost += task_costs[task_chosen]
         return total_cost
 
+    # we don't need to combine chromosomes
     def crossover_individual_impl(ga, parent1, parent2):
         pass
 
+    # randomly swap assigned tasks between two workers
     def mutation_individual_impl(ga, chromosome):
         chromosome.fitness = None
         index1, index2 = random.sample(range(len(chromosome)), 2)
         chromosome[index1], chromosome[index2] = chromosome[index2], chromosome[index1]
 
 
-# costs for worker 1 are [1, 2, 3] for each task
 costs = [[1, 2, 3],
          [3, 4, 7],
          [8, 1, 3]]
