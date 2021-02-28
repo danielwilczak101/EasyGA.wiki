@@ -116,7 +116,7 @@ To measure how good a chromosome is, a fitness function is called. In our Assign
 
 Since we want to find the minimum cost, `ga.target_fitness_type` is set to `'min'` in the `__init__`. If we wanted the maximum cost instead, we could set `ga.target_fitness_type` to `'max'` instead.
 
-### Selecting Appropriate Methods
+## Making Appropriate Methods
 
 ```python
 import random
