@@ -167,44 +167,6 @@ The `mutation_individual_impl` is for changing a chromosome. In the above exampl
 ## Running the GA and Showing Results
 
 ```python
-import random
-from EasyGA import GA
-
-
-class Assignment_Problem_GA(GA):
-
-    def __init__(ga, costs):
-        super().__init__()
-        ga.costs = costs
-        ga.target_fitness_type = 'min'
-
-    def chromosome_impl(ga):
-        chromosome = list(range(len(ga.costs)))
-        random.shuffle(chromosome)
-        return chromosome
-
-    def fitness_function_impl(ga, chromosome):
-        total_cost = 0
-        for task_costs, task_chosen in zip(ga.costs, chromosome.gene_value_iter):
-            total_cost += task_costs[task_chosen]
-        return total_cost
-
-    def crossover_individual_impl(ga, parent1, parent2, weight=0.5):
-        pass
-
-    def mutation_individual_impl(ga, chromosome):
-        chromosome.fitness = None
-        index1, index2 = random.sample(range(len(chromosome)), 2)
-        chromosome[index1], chromosome[index2] = chromosome[index2], chromosome[index1]
-
-
-# costs for worker 1 are [1, 2, 3] for each task
-costs = [[1, 2, 3],
-         [3, 4, 7],
-         [8, 1, 3]]
-
-ga = Assignment_Problem_GA(costs)
-
 ga.evolve()
 ga.print_best_chromosome()
 ```
