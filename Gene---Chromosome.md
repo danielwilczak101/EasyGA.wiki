@@ -90,6 +90,9 @@ ga = EasyGA.GA()
 ga.chromosome_length = 3
 ga.generation_goal = 0
 
+# If the user wants to construct whole chromosomes
+# simultaneously, or not all genes are created the
+# same way.
 def user_chromosome_function():
     """Return a list of data representing a chromosome"""
     chromosome_data = [
@@ -100,9 +103,6 @@ def user_chromosome_function():
     ]
     return chromosome_data
 
-# If the user wants to construct whole chromosomes
-# simultaneously, or not all genes are created the
-# same way.
 ga.chromosome_impl = user_chromosome_function
 
 ga.evolve()
