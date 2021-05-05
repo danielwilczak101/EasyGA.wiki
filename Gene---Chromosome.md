@@ -32,11 +32,12 @@ ga.print_population()
 
 ```bash
 Current population:
-Chromosome - 0 [10][1][9][5][5] / Fitness = None
-Chromosome - 1 [7][9][4][10][4] / Fitness = None
-Chromosome - 2 [1][3][4][5][3] / Fitness = None
-Chromosome - 3 [10][10][5][5][2] / Fitness = None
-Chromosome - 4 [2][8][2][3][1] / Fitness = None
+Chromosome - 0 [5][5][10][7][5] / Fitness = 3
+Chromosome - 1 [5][5][10][7][3] / Fitness = 2
+Chromosome - 2 [4][5][10][7][3] / Fitness = 1
+Chromosome - 3 [5][3][8][2][8] / Fitness = 1
+Chromosome - 4 [4][3][8][2][8] / Fitness = 0
+Chromosome - 5 [4][3][8][2][8] / Fitness = 0
 ```
 
 Using the random.randint function is built into the standard python library. EasyGA can accept any type of function. There is a lot of different types of functions but here are some commonly used functions. [A full list can be found here](https://www.w3schools.com/python/module_random.asp).
