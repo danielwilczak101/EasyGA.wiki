@@ -106,7 +106,7 @@ ga.graph.show()
 
 #### Graphing two plots:
 
-<img height="310px" align="left" src="https://github.com/danielwilczak101/EasyGA/blob/media/images/both_average_all.png" />
+<img height="330px" align="left" src="https://github.com/danielwilczak101/EasyGA/blob/media/images/both_average_all.png" />
 
 <br />
 <br />
