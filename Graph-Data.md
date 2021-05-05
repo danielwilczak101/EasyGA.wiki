@@ -5,7 +5,7 @@ Here you can find all the different methods to graph the progress of your geneti
     * [Highest value chromosome](https://github.com/danielwilczak101/EasyGA/wiki/Graph-Data#graphing-highest-value-chromosome)
     * [Lowest value chromosome](https://github.com/danielwilczak101/EasyGA/wiki/Graph-Data#graphing-lowest-value-chromosome)
     * [All of the runs in the database](https://github.com/danielwilczak101/EasyGA/wiki/Graph-Data#graphing-all-of-the-runs-in-the-database)
-    * [Average all of the runs in the database](#)
+    * [Average of all of the runs in the database](#)
   * [Two plots at same time](#)
   * [See past runs](https://github.com/danielwilczak101/EasyGA/wiki/Graph-Data#want-to-see-past-runs)
   * [Change the graph](https://github.com/danielwilczak101/EasyGA/wiki/Graph-Data#change-the-graph)
