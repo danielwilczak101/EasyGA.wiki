@@ -108,6 +108,30 @@ ga.graph.show()
 
 Each of the functions above have the ability to use the "all" parameter to graph each of the runs("Config_id") has in the database. Using different colors to show the lines apart.
 
+#### Average of all of the runs in the database
+
+<img height="310px" align="left" src="https://github.com/danielwilczak101/EasyGA/blob/media/images/Average_all.png" />
+
+<br />
+<br />
+<br />
+
+```Python
+import EasyGA
+
+for _ in range(5):
+    ga = EasyGA.GA()
+    ga.evolve()
+
+ga.graph.generation_total_fitness("average")
+ga.graph.show()
+```
+
+<br />
+<br />
+
+Sometimes showing all the run lines on one graph can get messy so showing an average of all of them can have great incite to your data.
+
 #### Show multiple plots at same time:
 
 <img height="350px" align="left" src="https://github.com/danielwilczak101/EasyGA/blob/media/images/both_average_all.png" />
