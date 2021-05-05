@@ -138,7 +138,7 @@ ga.evolve()
 ga.print_generation()
 ga.print_population()
 ```
-Output
+#### Output
 ```bash
 Current Generation: 200
 Current population:
