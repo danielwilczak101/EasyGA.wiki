@@ -108,9 +108,7 @@ ga.graph.show()
 
 <img height="330px" align="left" src="https://github.com/danielwilczak101/EasyGA/blob/media/images/both_average_all.png" />
 
-<br />
-<br />
-<br />
+To graph more than one graph at a time you can use matplotlib's sub plot feature with our graphing functions.
 
 ```Python
 import matplotlib.pyplot as plt
@@ -135,10 +133,7 @@ ga.graph.highest_value_chromosome("all")
 ga.graph.show()
 ```
 
-<br />
-<br />
-
-To graph more than one graph at a time you can use matplotlib's sub plot feature with our graphing functions. To quote [w3school documentation](https://www.w3schools.com/python/matplotlib_subplots.asp) because they explain it really well.
+To quote [w3school documentation](https://www.w3schools.com/python/matplotlib_subplots.asp) because they explain it really well.
 
 ```Python
 plt.subplot(1, 2, 1)
