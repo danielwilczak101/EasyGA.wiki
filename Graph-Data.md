@@ -106,6 +106,8 @@ ga.graph.show()
 <br />
 <br />
 
+Each of the functions above have the ability to use the "all" parameter to graph each of the runs("Config_id") has in the database. Using different colors to show the lines apart.
+
 #### Graphing two plots:
 
 <img height="330px" align="left" src="https://github.com/danielwilczak101/EasyGA/blob/media/images/both_average_all.png" />
