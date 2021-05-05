@@ -104,8 +104,50 @@ ga.graph.show()
 <br />
 <br />
 
+#### Graphing two plots:
 
-Each of the functions above have the ability to use the "all" parameter to graph each of the runs("Config_id") has in the database. Using ith different colors to show the lines apart.
+<img height="310px" align="left" src="https://github.com/danielwilczak101/EasyGA/blob/media/images/both_average_all.png" />
+
+<br />
+<br />
+<br />
+
+```Python
+import matplotlib.pyplot as plt
+
+import EasyGA
+
+for _ in range(2):
+    # Create a new genetic algorithm each.
+    ga = EasyGA.GA()
+    ga.evolve()
+    ga.print_population()
+
+# Graph the average of the two runs.
+plt.subplot(1, 2, 1)
+ga.graph.highest_value_chromosome("average")
+
+# Graph all the runs.
+plt.subplot(1, 2, 1)
+ga.graph.highest_value_chromosome("all")
+
+# Show the graph.
+ga.graph.show()
+```
+
+<br />
+<br />
+
+To graph more than one graph at a time you can use matplotlib's sub plot feature with our graphing functions. To quote [w3school documentation](https://www.w3schools.com/python/matplotlib_subplots.asp) because they explain it really well.
+
+```Python
+plt.subplot(1, 2, 1)
+#the figure has 1 row, 2 columns, and this plot is the first plot.
+
+plt.subplot(1, 2, 2)
+#the figure has 1 row, 2 columns, and this plot is the second plot. 
+```
+
 <br />
 <br />
 
