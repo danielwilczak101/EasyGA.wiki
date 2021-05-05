@@ -6,7 +6,7 @@ Here you can find all the different methods to graph the progress of your geneti
     * [Lowest value chromosome](https://github.com/danielwilczak101/EasyGA/wiki/Graph-Data#graphing-lowest-value-chromosome)
     * [All of the runs in the database](https://github.com/danielwilczak101/EasyGA/wiki/Graph-Data#graphing-all-of-the-runs-in-the-database)
     * [Average of all of the runs in the database](#)
-  * [Two plots at same time](#)
+  * [Showing multiple plots at same time](#)
   * [See past runs](https://github.com/danielwilczak101/EasyGA/wiki/Graph-Data#want-to-see-past-runs)
   * [Change the graph](https://github.com/danielwilczak101/EasyGA/wiki/Graph-Data#change-the-graph)
   * [Using matplotlib and EasyGA graphing](https://github.com/danielwilczak101/EasyGA/wiki/Graph-Data#create-your-own-using-matplotlib-and-easyga-graphing)
@@ -108,7 +108,7 @@ ga.graph.show()
 
 Each of the functions above have the ability to use the "all" parameter to graph each of the runs("Config_id") has in the database. Using different colors to show the lines apart.
 
-#### Graphing two plots:
+#### Showing multiple plots at same time:
 
 <img height="350px" align="left" src="https://github.com/danielwilczak101/EasyGA/blob/media/images/both_average_all.png" />
 
