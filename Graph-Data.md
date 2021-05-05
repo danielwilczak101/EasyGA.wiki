@@ -110,8 +110,8 @@ Each of the functions above have the ability to use the "all" parameter to graph
 
 #### Graphing two plots:
 
-<img height="330px" align="left" src="https://github.com/danielwilczak101/EasyGA/blob/media/images/both_average_all.png" />
-<br />
+<img height="350px" align="left" src="https://github.com/danielwilczak101/EasyGA/blob/media/images/both_average_all.png" />
+
 To graph more than one graph at a time you can use matplotlib's sub plot feature with our graphing functions.
 
 ```Python
