@@ -120,7 +120,7 @@ import matplotlib.pyplot as plt
 import EasyGA
 
 for _ in range(2):
-    # Create a new genetic algorithm each.
+    # Create a new genetic algorithm each loop.
     ga = EasyGA.GA()
     ga.evolve()
     ga.print_population()
