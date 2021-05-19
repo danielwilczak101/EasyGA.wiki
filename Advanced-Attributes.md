@@ -8,7 +8,7 @@ ga.population_size     = 10           # Number of chromosomes in the population
 ## Selection Variables
 There are 3 variables that affect the selection process.
 ```Python
-# Ratio of chromosomes selected (1.0 = 1 parent for every chromosome in pop.)
+# Ratio of chromosomes selected (1.0 = 1 parent for every chromosome in the population)
 ga.parent_ratio          = 0.1  
 # Probability that the best selected chromosome will be selected as a parent 
 ga.selection_probability = 0.75  
