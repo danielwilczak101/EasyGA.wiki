@@ -33,7 +33,8 @@ ga.gene_mutation_rate          = 0.05  # Rate at which genes in mutated chromoso
 
 ## Database Attributes
 ```Python
-# If you don't want to store all data coming from the GA set to false. This will also relieve some memory issues.
+# If you don't want to store all data coming from the GA set to 
+# false. This will also relieve some memory density issues.
 ga.save_data = True
 # Default file name
 ga.database_name = 'database.db'
