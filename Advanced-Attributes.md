@@ -1,8 +1,9 @@
 ## Size
 There are 2 variables that control the size of the GA.
 ```Python
-ga.chromosome_length   = 10           # Number of genes per chromosome
-ga.population_size     = 10           # Number of chromosomes in the population
+ga.chromosome_length   = 10     # Number of genes per chromosome
+ga.population_size     = 10     # Number of chromosomes in the population
+ga.generation_goal     = 100    # Number of generations the GA will run to before terminating
 ```
 
 ## Selection Variables
