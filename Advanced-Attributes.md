@@ -31,6 +31,14 @@ ga.chromosome_mutation_rate    = 0.15  # Rate at which chromosomes get mutated
 ga.gene_mutation_rate          = 0.05  # Rate at which genes in mutated chromosomes are mutated
 ```
 
+## Database Attributes
+```Python
+# If you don't want to store all data coming from the GA set to false. This will also relieve some memory issues.
+ga.save_data = True
+# Default file name
+ga.database_name = 'database.db'
+```
+
 ## Misc Variables
 These attributes don't fall under any category but allow for some functionality inside of EasyGA
 ```Python
