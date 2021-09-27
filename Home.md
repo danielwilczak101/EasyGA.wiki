@@ -11,9 +11,6 @@ Here you can learn all about the basics of getting started with EasyGA.
 * [Importing EasyGA](https://github.com/danielwilczak101/EasyGA/wiki/Getting-Started-Guide#Importing-EasyGA)
 * [EasyGA Example](https://github.com/danielwilczak101/EasyGA/wiki/Getting-Started-Guide#EasyGA-Example)
 
-### [Basic Setup](https://github.com/danielwilczak101/EasyGA/wiki/Basic-Setup)
-Here you can learn about all the different ways you can change basic setup configuration of EasyGA.
-
 ### [How to use the Built In Methods](https://github.com/danielwilczak101/EasyGA/wiki/Introduction)
 References for Built In Optimization methods for use in your genetic algorithm, and information for how to build your own. 
 
