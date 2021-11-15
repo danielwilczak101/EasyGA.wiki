@@ -34,7 +34,7 @@ This may be done by interpreting a path as a sequence of genes in the chromosome
 <br />
 <br />
 
-#### [Genetic Algorithm Robot](https://github.com/danielwilczak101/EasyGA/wiki/Genetic-Algorithm-Robot):
+#### [Genetic Algorithm Robot](https://github.com/danielwilczak101/Evolving-altitude-robot):
 
 <img height="200px" align="left" src="https://raw.githubusercontent.com/danielwilczak101/Genetic-Algorithm-Robot/media/images/two_robots.jpg" />
 
