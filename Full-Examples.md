@@ -42,7 +42,7 @@ An evolving altitude robot that was built off the EasyGA package.
 
 The purpose of the present study was to design a flight control system with no pre-determined mathematical model, but instead using a genetic algorithm to maintain the optimal altitude.
 
-[See full example here.](https://github.com/danielwilczak101/EasyGA/wiki/Genetic-Algorithm-Robot)
+[See full example here.](https://github.com/danielwilczak101/Evolving-altitude-robot)
 
 <br />
 <br />
